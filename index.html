@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معلّم أحكام التجويد | مركز التعليم والإرشاد النسوي - مسندم</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700&family=Amiri+Quran&family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--g1:#062412;--g2:#0a3d1f;--g3:#0f5c2e;--g4:#1a7a3e;--g5:#e8f5ec;--gold:#c9a542;--gold2:#f5e6b8;--gold3:#8a6f28;--cream:#fdf8ef;--wh:#fff;--td:#1a1a1a;--tm:#4a4a4a;--sh:0 4px 24px rgba(6,36,18,.14);--shl:0 8px 48px rgba(6,36,18,.2);--r:12px;--rl:18px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--cream);color:var(--td);direction:rtl;min-height:100vh;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:repeating-linear-gradient(60deg,transparent,transparent 40px,rgba(10,61,31,.025) 40px,rgba(10,61,31,.025) 41px),repeating-linear-gradient(120deg,transparent,transparent 40px,rgba(10,61,31,.025) 40px,rgba(10,61,31,.025) 41px)}
+/* NAV */
+#nav{position:fixed;top:0;inset-inline:0;z-index:999;background:linear-gradient(135deg,var(--g1) 0%,var(--g2) 55%,var(--g3) 100%);border-bottom:2.5px solid var(--gold);box-shadow:var(--shl)}
+.ni{max-width:1300px;margin:0 auto;padding:0 18px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.logo{display:flex;align-items:center;gap:9px;cursor:pointer;flex-shrink:0}
+.logo-ic{width:42px;height:42px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-size:20px;font-weight:700;color:var(--g2);flex-shrink:0}
+.logo-tx h1{font-size:14px;font-weight:700;color:#fff;line-height:1.2}
+.logo-tx p{font-size:10px;color:rgba(255,255,255,.6);font-weight:300}
+.nlinks{display:flex;gap:2px;align-items:center}
+.nb{padding:7px 12px;border:none;background:transparent;color:rgba(255,255,255,.82);cursor:pointer;border-radius:7px;font-family:'Cairo',sans-serif;font-size:13px;font-weight:600;transition:all .22s;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.nb:hover,.nb.on{background:rgba(201,165,66,.22);color:var(--gold)}
+.ndrop{position:relative}
+.ndm{position:absolute;top:calc(100% + 6px);right:0;background:var(--g1);border:1px solid rgba(201,165,66,.5);border-radius:var(--r);min-width:210px;padding:6px;display:none;box-shadow:var(--shl);z-index:2000}
+.ndrop:hover .ndm{display:block}
+.ndi{display:block;width:100%;padding:9px 13px;color:rgba(255,255,255,.82);cursor:pointer;border-radius:7px;font-size:12.5px;font-weight:500;transition:all .2s;border:none;background:none;text-align:right;font-family:'Cairo',sans-serif}
+.ndi:hover{background:rgba(201,165,66,.18);color:var(--gold)}
+.ndv{height:1px;background:rgba(201,165,66,.2);margin:4px 0}
+/* PAGES */
+.page{display:none;min-height:100vh;padding-top:84px;position:relative;z-index:1}
+.page.on{display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--g1) 0%,var(--g2) 50%,var(--g3) 100%);padding:64px 0 0;text-align:center;position:relative;overflow:hidden}
+.hbadge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,165,66,.18);border:1px solid rgba(201,165,66,.38);color:var(--gold2);padding:6px 16px;border-radius:50px;font-size:12px;font-weight:600;margin-bottom:18px}
+.bismillah{font-family:'Amiri',serif;font-size:36px;color:var(--gold);margin-bottom:22px}
+.hero h2{font-size:46px;font-weight:900;color:#fff;line-height:1.2;margin-bottom:12px}
+.hero h2 em{color:var(--gold);font-style:normal}
+.hero p{font-size:15px;color:rgba(255,255,255,.75);max-width:560px;margin:0 auto 32px;line-height:1.85;font-weight:300}
+.hbtns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.bp{background:var(--gold);color:var(--g2);padding:12px 28px;border:none;border-radius:50px;font-family:'Cairo',sans-serif;font-size:14px;font-weight:700;cursor:pointer;transition:all .28s;box-shadow:0 4px 16px rgba(201,165,66,.35)}
+.bp:hover{background:var(--gold2);transform:translateY(-2px)}
+.bo{background:transparent;color:#fff;padding:12px 28px;border:2px solid rgba(255,255,255,.38);border-radius:50px;font-family:'Cairo',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:all .28s}
+.bo:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.sbar{background:rgba(0,0,0,.28);padding:20px 0;border-top:1px solid rgba(201,165,66,.18);margin-top:44px}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);max-width:720px;margin:0 auto;text-align:center}
+.si{color:#fff;padding:0 16px}.si+.si{border-right:1px solid rgba(201,165,66,.28)}
+.sn{font-size:28px;font-weight:900;color:var(--gold);line-height:1}
+.sl{font-size:11px;opacity:.7;margin-top:3px;font-weight:300}
+/* sections */
+.fsec{padding:64px 0}.sh{text-align:center;margin-bottom:48px}
+.sbadge{display:inline-block;background:var(--g5);color:var(--g3);padding:5px 14px;border-radius:50px;font-size:12px;font-weight:700;margin-bottom:12px}
+.stitle{font-size:32px;font-weight:900;color:var(--g2);margin-bottom:8px}
+.ssub{font-size:14px;color:var(--tm);font-weight:300;line-height:1.7}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.fc{background:var(--wh);border-radius:var(--rl);padding:28px;border:1px solid rgba(10,61,31,.08);box-shadow:var(--sh);transition:all .28s;cursor:pointer}
+.fc:hover{transform:translateY(-5px);box-shadow:var(--shl);border-color:var(--gold)}
+.fi{width:58px;height:58px;background:var(--g5);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px}
+.ft{font-size:18px;font-weight:700;color:var(--g2);margin-bottom:6px}
+.fd{font-size:13px;color:var(--tm);line-height:1.8;font-weight:300}
+.rprv{background:linear-gradient(135deg,var(--g1),var(--g2));padding:64px 0}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.rc{background:rgba(255,255,255,.07);border:1px solid rgba(201,165,66,.28);border-radius:var(--rl);padding:20px;cursor:pointer;transition:all .28s}
+.rc:hover{background:rgba(201,165,66,.14);border-color:var(--gold);transform:scale(1.02)}
+.rcn{font-size:11px;color:var(--gold);font-weight:700;margin-bottom:5px}
+.rct{font-size:16px;font-weight:700;color:#fff;margin-bottom:5px}
+.rcd{font-size:12px;color:rgba(255,255,255,.6);line-height:1.7;font-weight:300}
+.rclb{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.lb{background:rgba(201,165,66,.18);border:1px solid rgba(201,165,66,.35);color:var(--gold2);width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-size:16px}
+/* TAJWEED PAGE */
+.phero{background:linear-gradient(135deg,var(--g1),var(--g2));padding:38px 0;border-bottom:2.5px solid var(--gold)}
+.phero h2{font-size:30px;font-weight:900;color:#fff;margin-bottom:5px}
+.phero p{color:rgba(255,255,255,.7);font-size:13px;font-weight:300}
+.rtabs{display:flex;gap:6px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid rgba(10,61,31,.1)}
+.rtab{padding:8px 16px;border:2px solid var(--g3);border-radius:50px;font-family:'Cairo',sans-serif;font-size:12.5px;font-weight:700;cursor:pointer;transition:all .2s;background:transparent;color:var(--g3);white-space:nowrap}
+.rtab.on,.rtab:hover{background:var(--g3);color:#fff}
+.rc2{display:none;animation:fi .35s ease}.rc2.on{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.rs{background:var(--wh);border-radius:var(--rl);padding:34px;margin:24px 0;box-shadow:var(--sh);border-right:5px solid var(--g3)}
+.rst{font-size:24px;font-weight:900;color:var(--g2);margin-bottom:5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rst small{font-size:12px;font-weight:400;color:var(--tm)}
+.rdef{background:var(--g5);border:1px solid rgba(15,92,46,.2);border-radius:var(--r);padding:16px 20px;margin:18px 0;font-size:14px;line-height:2;color:var(--g2);font-weight:500}
+.rdef::before{content:'📖 التعريف: ';font-weight:700}
+.lsec{margin:16px 0}.lsec h4{font-size:14px;font-weight:700;color:var(--g2);margin-bottom:10px}
+.lbox{display:flex;flex-wrap:wrap;gap:8px}
+.lch{background:var(--gold2);border:1px solid var(--gold);border-radius:8px;padding:6px 12px;font-family:'Amiri',serif;font-size:20px;color:var(--gold3);font-weight:700;text-align:center}
+.lch span{font-family:'Cairo',sans-serif;font-size:11px;color:var(--tm);display:block;margin-top:1px}
+.esec{margin:20px 0}.esec h4{font-size:14px;font-weight:700;color:var(--g2);margin-bottom:12px}
+.egrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ecard{background:var(--cream);border:1px solid rgba(10,61,31,.1);border-radius:var(--r);padding:12px;text-align:center}
+.earab{font-family:'Amiri Quran','Amiri',serif;font-size:24px;color:var(--g2);line-height:1.7;margin-bottom:5px}
+.earab .hl{font-weight:700;border-bottom:2px solid}
+.elb{font-size:11px;color:var(--tm)}.esrc{font-size:10px;color:var(--g3);font-weight:600;margin-top:2px}
+.rnote{background:var(--gold2);border-right:4px solid var(--gold);border-radius:8px;padding:12px 16px;margin:16px 0;font-size:13px;color:var(--gold3);line-height:1.8}
+.rnote::before{content:'⚠️ تنبيه: ';font-weight:700}
+.srules{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.srule{background:var(--cream);border:1px solid rgba(10,61,31,.1);border-radius:var(--r);padding:16px}
+.srule-t{font-size:14px;font-weight:700;color:var(--g2);margin-bottom:8px;border-bottom:2px solid var(--gold);padding-bottom:6px}
+.srule p{font-size:12.5px;color:var(--tm);line-height:1.85;font-weight:300}
+.srule strong{color:var(--g2)}
+/* QURAN GRID */
+.sqgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;padding:24px 0}
+.sqi{background:var(--wh);border:1px solid rgba(10,61,31,.09);border-radius:var(--r);padding:12px;cursor:pointer;transition:all .22s;display:flex;align-items:center;gap:9px}
+.sqi:hover{background:var(--g5);border-color:var(--g3)}
+.sqnum{width:32px;height:32px;background:var(--g5);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--g3);flex-shrink:0}
+.sqname{font-family:'Amiri',serif;font-size:16px;color:var(--g2);font-weight:700;line-height:1.3}
+.sqmeta{font-size:10.5px;color:var(--tm);font-weight:300}
+.sqi.has-tj{border-right:3px solid var(--gold)}
+
+/* ══ QURAN PAGE VIEW (BOOK) ══ */
+.sv-wrap{max-width:820px;margin:0 auto;padding:24px 20px}
+.back{display:inline-flex;align-items:center;gap:7px;padding:8px 16px;background:var(--g3);color:#fff;border:none;border-radius:50px;font-family:'Cairo',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s;margin-bottom:18px}
+.back:hover{background:var(--g2)}
+/* book frame */
+.book-header{background:linear-gradient(135deg,var(--g1),var(--g2));border-radius:var(--rl) var(--rl) 0 0;padding:28px 32px;text-align:center}
+.bh-name{font-family:'Amiri',serif;font-size:40px;color:var(--gold);margin-bottom:6px}
+.bh-meta{color:rgba(255,255,255,.7);font-size:13px}
+.bh-bsm{font-family:'Amiri Quran','Amiri',serif;font-size:26px;color:var(--gold2);margin-top:14px}
+.book-legend{background:var(--wh);border-inline:2px solid rgba(201,165,66,.3);padding:14px 20px}
+.bl-title{font-size:13px;font-weight:700;color:var(--g2);margin-bottom:10px}
+.bl-row{display:flex;flex-wrap:wrap;gap:9px}
+.bl-item{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tm)}
+.bl-dot{width:12px;height:12px;border-radius:50%;flex-shrink:0}
+/* page */
+.book-page{background:var(--wh);border-inline:2px solid rgba(201,165,66,.3);padding:32px 28px;min-height:380px;position:relative}
+.book-page::before{content:'';position:absolute;inset:8px;border:1px solid rgba(201,165,66,.15);border-radius:8px;pointer-events:none}
+.verse-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:22px;padding-bottom:20px;border-bottom:1px dashed rgba(10,61,31,.08)}
+.verse-row:last-child{border-bottom:none;margin-bottom:0}
+.vnum{min-width:36px;height:36px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-size:14px;color:var(--g2);font-weight:700;flex-shrink:0;margin-top:4px}
+.verse-text{font-family:'Amiri Quran','Amiri',serif;font-size:28px;line-height:2.6;color:var(--g2);flex:1;text-align:right}
+.vw{display:inline-block;cursor:pointer;position:relative;padding:2px 4px;border-radius:4px;transition:background .18s}
+.vw:hover{background:var(--gold2)}
+.vtt{position:absolute;bottom:calc(100% + 7px);left:50%;transform:translateX(-50%);background:var(--g1);color:#fff;padding:8px 13px;border-radius:8px;font-family:'Cairo',sans-serif;font-size:12px;font-weight:600;white-space:nowrap;z-index:200;pointer-events:none;opacity:0;transition:opacity .18s;box-shadow:var(--shl);min-width:150px;text-align:center;line-height:1.6}
+.vtt::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--g1)}
+.vw:hover .vtt{opacity:1}
+.vtt-sub{font-size:11px;opacity:.75;display:block;margin-top:2px}
+/* book nav */
+.book-nav{background:linear-gradient(to bottom,var(--wh),var(--cream));border-inline:2px solid rgba(201,165,66,.3);border-bottom:2px solid rgba(201,165,66,.3);border-radius:0 0 var(--rl) var(--rl);padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bnav-btn{display:flex;align-items:center;gap:7px;padding:9px 18px;border:2px solid var(--g3);border-radius:50px;font-family:'Cairo',sans-serif;font-size:13px;font-weight:700;cursor:pointer;transition:all .2s;background:transparent;color:var(--g3)}
+.bnav-btn:hover:not(:disabled){background:var(--g3);color:#fff}
+.bnav-btn:disabled{opacity:.3;cursor:default}
+.bnav-info{text-align:center}
+.bnav-page{font-size:15px;font-weight:700;color:var(--g2)}
+.bnav-dots{display:flex;gap:6px;justify-content:center;margin-top:6px}
+.bnav-dot{width:8px;height:8px;border-radius:50%;background:rgba(10,61,31,.15);transition:all .25s}
+.bnav-dot.on{background:var(--g3);transform:scale(1.3)}
+
+/* no-tj page */
+.no-tj{text-align:center;padding:48px 20px}
+.no-tj-icon{font-size:56px;margin-bottom:16px}
+.no-tj h3{font-family:'Amiri',serif;font-size:36px;color:var(--g2);margin-bottom:8px}
+.no-tj p{font-size:14px;color:var(--tm);line-height:2;max-width:500px;margin:0 auto 24px}
+.tj-list{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.tj-pill{background:var(--g5);border:1px solid rgba(15,92,46,.2);color:var(--g3);padding:5px 14px;border-radius:50px;font-size:12.5px;font-weight:700;cursor:pointer;transition:all .2s}
+.tj-pill:hover{background:var(--g3);color:#fff}
+
+/* QUIZ */
+.qsel{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:32px 0}
+.qcat{background:var(--wh);border-radius:var(--rl);padding:24px;cursor:pointer;transition:all .28s;border:2px solid transparent;box-shadow:var(--sh);text-align:center}
+.qcat:hover{border-color:var(--g3);transform:translateY(-4px);box-shadow:var(--shl)}
+.qcat.mx{border-color:var(--gold);background:linear-gradient(135deg,var(--gold2),var(--wh))}
+.qci{font-size:36px;margin-bottom:12px;font-family:'Amiri',serif}.qct{font-size:16px;font-weight:700;color:var(--g2);margin-bottom:5px}.qcc{font-size:12px;color:var(--tm)}
+#qwrap{display:none;max-width:760px;margin:0 auto;padding:32px 0}
+.qpbar{background:rgba(10,61,31,.1);border-radius:50px;height:7px;margin-bottom:26px}
+.qpfill{background:linear-gradient(to left,var(--g4),var(--g3));height:7px;border-radius:50px;transition:width .4s ease}
+.qinfo{display:flex;justify-content:space-between;margin-bottom:18px}
+.qnum{font-size:13px;font-weight:700;color:var(--g3)}.qsc{font-size:13px;font-weight:600;color:var(--tm)}
+.qcard{background:var(--wh);border-radius:var(--rl);padding:32px;box-shadow:var(--sh);margin-bottom:18px}
+.qtxt{font-size:18px;font-weight:700;color:var(--g2);margin-bottom:8px;line-height:1.6}
+.qarab{font-family:'Amiri Quran','Amiri',serif;font-size:28px;color:var(--g3);text-align:center;padding:16px;background:var(--g5);border-radius:var(--r);margin:12px 0;line-height:1.8}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.opt{padding:13px 16px;background:var(--cream);border:2px solid rgba(10,61,31,.14);border-radius:var(--r);font-family:'Cairo',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:all .2s;text-align:right;color:var(--td);display:flex;align-items:center;gap:9px}
+.opt:hover:not(:disabled){background:var(--g5);border-color:var(--g3);color:var(--g2)}
+.oi{width:24px;height:24px;border-radius:50%;border:2px solid rgba(10,61,31,.2);display:flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0;font-weight:700;transition:all .2s}
+.opt.cor{background:#e8f5e9;border-color:#43a047;color:#1b5e20}.opt.cor .oi{background:#43a047;border-color:#43a047;color:#fff}
+.opt.wrg{background:#ffebee;border-color:#e53935;color:#b71c1c}.opt.wrg .oi{background:#e53935;border-color:#e53935;color:#fff}
+.opt:disabled{cursor:default}
+.expbox{background:linear-gradient(135deg,var(--g5),#fff);border:1px solid rgba(15,92,46,.18);border-right:4px solid var(--g3);border-radius:9px;padding:14px 18px;margin-top:12px;font-size:13px;color:var(--g2);line-height:1.9;font-weight:500;display:none}
+.qnav{display:flex;gap:10px;justify-content:center;margin-top:4px}
+.qres{background:var(--wh);border-radius:var(--rl);padding:52px 36px;text-align:center;box-shadow:var(--shl);display:none}
+.rscr{font-size:72px;font-weight:900;color:var(--g3);line-height:1;margin:10px 0 5px}
+.rtot{font-size:18px;color:var(--tm);margin-bottom:6px}.rmsg{font-size:19px;font-weight:700;color:var(--g2);margin-bottom:26px}
+.rstars{font-size:40px;margin-bottom:8px;letter-spacing:4px}.rpct{font-size:13px;color:var(--tm);margin-bottom:26px}
+.rbtn{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--g1);color:rgba(255,255,255,.6);text-align:center;padding:24px;font-size:12px;line-height:1.8;margin-top:72px}
+footer b{color:var(--gold)}
+.mush-sim-body::before{content:'';position:absolute;inset:8px;border:1px solid rgba(201,165,66,.18);border-radius:8px;pointer-events:none}
+.no-ann-page h3{font-family:'Amiri',serif;font-size:32px;color:var(--g2);margin-bottom:8px}
+.no-ann-page p{font-size:14px;color:var(--tm);line-height:2;max-width:480px;margin:0 auto 20px}
+.surah-audio-bar{background:linear-gradient(135deg,var(--g5),#fff);border:1px solid rgba(15,92,46,.18);border-radius:var(--r);padding:13px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:12px 0;box-shadow:0 2px 8px rgba(10,61,31,.06)}
+.sab-left{flex:1;min-width:130px}
+.sab-label{font-size:11px;color:var(--g3);font-weight:700;display:block;margin-bottom:3px}
+.sab-name{font-family:'Amiri',serif;font-size:19px;color:var(--g2);font-weight:700}
+.sab-audio{height:36px;accent-color:var(--g3);min-width:200px;flex-shrink:0;border-radius:20px}
+@media(max-width:600px){.sab-audio{width:100%;min-width:unset}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.aex-section{background:var(--cream);border:1px solid rgba(15,92,46,.12);border-radius:var(--r);padding:18px;margin:18px 0}
+.aex-title{font-size:13px;font-weight:700;color:var(--g2);margin-bottom:12px;display:flex;align-items:center;gap:7px}
+.aex-card{background:var(--wh);border:1px solid rgba(15,92,46,.1);border-radius:9px;padding:12px 14px;margin:8px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.aex-info{flex:1;min-width:160px}
+.aex-arabic{font-family:'Amiri Quran','Amiri',serif;font-size:21px;color:var(--g2);line-height:1.7}
+.aex-hl{color:var(--g3);font-weight:700;border-bottom:2px solid var(--g3);padding-bottom:1px}
+.aex-label{font-size:11.5px;color:var(--g3);font-weight:700;margin-top:4px}
+.aex-src{font-size:10.5px;color:var(--tm);margin-top:2px}
+.aex-audio{flex-shrink:0}
+audio{height:34px;accent-color:var(--g3);min-width:180px;max-width:240px}
+@media(max-width:600px){.aex-card{flex-direction:column;align-items:flex-start}audio{width:100%;max-width:100%}}
+.page-mush{background:#fffef9;padding:28px 24px;direction:rtl;position:relative;border-inline:2px solid rgba(201,165,66,.25);border-bottom:2px solid rgba(201,165,66,.25)}
+.page-mush::before{content:'';position:absolute;inset:7px;border:1px solid rgba(201,165,66,.15);border-radius:6px;pointer-events:none}
+.surah-flow{font-family:'Amiri Quran','Amiri',serif;font-size:26px;line-height:3.2;text-align:justify;color:#1a1a1a;position:relative;z-index:1}
+.bsm-top{font-family:'Amiri Quran','Amiri',serif;font-size:24px;text-align:center;color:var(--g2);padding:12px 0 18px;border-bottom:1px dashed rgba(201,165,66,.3);margin-bottom:18px}
+.sm-w{display:inline;cursor:pointer;position:relative;padding:2px 3px;border-radius:4px;transition:background .15s}
+.sm-w:hover{background:rgba(201,165,66,.22)}
+.sm-tt{position:absolute;bottom:calc(100% + 8px);right:50%;transform:translateX(50%);background:#062412;color:#fff;padding:8px 14px;border-radius:9px;font-family:'Cairo',sans-serif;font-size:12px;font-weight:600;white-space:nowrap;z-index:300;pointer-events:none;opacity:0;transition:opacity .15s;box-shadow:0 6px 24px rgba(0,0,0,.35);min-width:130px;text-align:center;line-height:1.6}
+.sm-tt::after{content:'';position:absolute;top:100%;right:50%;transform:translateX(50%);border:5px solid transparent;border-top-color:#062412}
+.sm-w:hover .sm-tt{opacity:1}
+.sm-tt-s{font-size:11px;opacity:.75;display:block;margin-top:2px}
+.vnum-ink{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle,var(--gold2),#fff8e1);border:1.5px solid var(--gold);color:var(--gold3);font-family:'Amiri',serif;font-size:13px;font-weight:700;vertical-align:middle;margin:0 5px 0 8px;flex-shrink:0;box-shadow:0 1px 4px rgba(201,165,66,.2)}
+
+/* ══ WAQF SYMBOLS ══ */
+.waqf-sym{font-family:'Cairo','Arial',sans-serif;font-size:9px;font-weight:800;line-height:1;
+  padding:1px 4px;border-radius:3px;vertical-align:super;margin:0 2px;white-space:nowrap;cursor:default}
+.waqf-m{background:#ffebee;color:#b71c1c;border:1px solid #ffcdd2}
+.waqf-la{background:#fff3e0;color:#e65100;border:1px solid #ffe0b2}
+.waqf-j{background:#e8f5e9;color:#1b5e20;border:1px solid #c8e6c9}
+.waqf-q{background:#fce4ec;color:#880e4f;border:1px solid #f8bbd0}
+.waqf-s{background:#e3f2fd;color:#0d47a1;border:1px solid #bbdefb}
+.waqf-mu{background:#f3e5f5;color:#4a148c;border:1px solid #e1bee7}
+.waqf-aya{background:#fff8e1;color:#5d4037;border:1px solid rgba(201,165,66,.4)}
+.waqf-legend{background:#fffef5;border:1.5px solid rgba(201,165,66,.4);border-radius:8px;
+  padding:10px 14px;margin-bottom:14px;direction:rtl}
+.wl-title{font-size:12px;font-weight:700;color:var(--g2);margin-bottom:8px}
+.wl-row{display:flex;flex-wrap:wrap;gap:8px}
+.wl-item{font-size:12px;color:var(--tm);display:flex;align-items:center;gap:4px}
+/* ══ SIMPLE MUSHAF CARD ══ */
+.mushaf-card-simple{max-width:780px;margin:0 auto;border:2px solid rgba(180,120,40,.45);
+  border-radius:0 0 var(--rl) var(--rl);overflow:hidden;background:#fffef0;
+  box-shadow:0 4px 28px rgba(6,36,18,.12)}
+.mushaf-card-simple img{width:100%;display:block;pointer-events:none;user-select:none}
+.mushaf-card-simple img + img{border-top:1px dashed rgba(180,120,40,.35);margin-top:0}
+
+
+/* ══ IMAGE UPLOAD BUTTON ══ */
+.upload-zone{
+  max-width:780px;margin:10px auto 0;
+  display:flex;align-items:center;gap:10px;
+  background:var(--g5);
+  border:2px dashed rgba(15,92,46,.25);
+  border-radius:var(--r);
+  padding:10px 16px;
+  direction:rtl;
+}
+.upload-btn{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--g3);color:#fff;
+  border:none;border-radius:var(--r);
+  padding:8px 16px;font-size:13px;font-weight:700;
+  cursor:pointer;font-family:'Cairo',sans-serif;
+  transition:background .2s;white-space:nowrap;
+}
+.upload-btn:hover{background:var(--g2)}
+.upload-btn input[type=file]{display:none}
+.upload-hint{font-size:12px;color:var(--g3);opacity:.8}
+.upload-clear{
+  margin-right:auto;
+  background:none;border:1px solid rgba(198,40,40,.4);
+  color:#c62828;border-radius:20px;padding:4px 12px;
+  font-size:12px;cursor:pointer;font-family:'Cairo',sans-serif;
+  display:none;
+}
+.upload-clear.show{display:inline-block}
+
+::-webkit-scrollbar{width:7px}::-webkit-scrollbar-track{background:var(--cream)}::-webkit-scrollbar-thumb{background:var(--g3);border-radius:4px}
+@media(max-width:960px){.fgrid,.rgrid{grid-template-columns:repeat(2,1fr)}.sqgrid{grid-template-columns:repeat(3,1fr)}.srules,.egrid{grid-template-columns:1fr}.sgrid{grid-template-columns:repeat(2,1fr);gap:16px}.hero h2{font-size:30px}.qsel{grid-template-columns:repeat(2,1fr)}.verse-text{font-size:24px}}
+@media(max-width:600px){.fgrid,.rgrid,.sqgrid,.qsel,.opts{grid-template-columns:1fr}.hero h2{font-size:22px}.bismillah{font-size:24px}.nlinks{display:none}.rs{padding:16px}.verse-text{font-size:22px}.book-page{padding:20px 14px}}
+</style>
+</head>
+<body>
+<nav id="nav">
+<div class="ni">
+  <div class="logo" onclick="go('home')"><div class="logo-ic">ق</div><div class="logo-tx"><h1>معلّم أحكام التجويد</h1><p>مدارس القرآن · ولاية دبا · مسندم · وزارة الأوقاف</p></div></div>
+  <div class="nlinks">
+    <button class="nb on" id="n-home" onclick="go('home')">🏠 الرئيسية</button>
+    <div class="ndrop">
+      <button class="nb" id="n-tj" onclick="go('tj')">📖 أحكام التجويد ▾</button>
+      <div class="ndm">
+        <button class="ndi" onclick="goRule('noon')">① النون الساكنة والتنوين</button>
+        <button class="ndi" onclick="goRule('meem')">② الميم الساكنة</button>
+        <button class="ndi" onclick="goRule('madd')">③ المدود</button>
+        <button class="ndi" onclick="goRule('qalqala')">④ القلقلة</button>
+        <button class="ndi" onclick="goRule('ghunna')">⑤ الغنة</button>
+        <button class="ndi" onclick="goRule('lam')">⑥ لام التعريف</button>
+        <button class="ndi" onclick="goRule('tafkhim')">⑦ التفخيم والترقيق</button>
+        <button class="ndi" onclick="goRule('waqf')">⑧ الوقف والابتداء</button>
+        <div class="ndv"></div>
+        <button class="ndi" onclick="go('quran')">📋 فهرس سور القرآن</button>
+      </div>
+    </div>
+    <button class="nb" id="n-quran" onclick="go('quran')">🕮 فهرس السور</button>
+    <button class="nb" id="n-quiz" onclick="go('quiz')">✏️ الاختبارات</button>
+  </div>
+</div>
+</nav>
+
+<!-- HOME -->
+<div id="p-home" class="page on">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hbadge">🕌 وزارة الأوقاف والشؤون الدينية | مركز التعليم والإرشاد النسوي | محافظة مسندم</div>
+      <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+      <h2>معلّم أحكام <em>التجويد</em></h2>
+      <p>برنامج تعليمي متكامل لتعلّم أحكام تجويد القرآن الكريم بأسلوب تفاعلي حديث، مُصمَّم لمعلمات مركز التعليم والإرشاد النسوي في ولاية دبا</p>
+      <div class="hbtns">
+        <button class="bp" onclick="go('tj')">📚 ابدأ تعلّم الأحكام</button>
+        <button class="bo" onclick="go('quran')">🕮 تصفح سور القرآن</button>
+        <button class="bp" onclick="go('quiz')">✏️ اختبر معلوماتك</button>
+      </div>
+    </div>
+    <div class="sbar"><div class="wrap"><div class="sgrid">
+      <div class="si"><div class="sn">٨</div><div class="sl">أبواب تجويد</div></div>
+      <div class="si"><div class="sn">+٢٥</div><div class="sl">حكماً مفصلاً</div></div>
+      <div class="si"><div class="sn">٣٨</div><div class="sl">سورة مشروحة</div></div>
+      <div class="si"><div class="sn">+٧٠</div><div class="sl">سؤالاً تقييمياً</div></div>
+    </div></div></div>
+  </div>
+  <div class="fsec"><div class="wrap">
+    <div class="sh"><div class="sbadge">مميزات البرنامج</div><h2 class="stitle">كل ما تحتاجينه في مكان واحد</h2><p class="ssub">برنامج شامل يضم شرح أحكام التجويد مع أمثلة قرآنية وتطبيقات تفاعلية واختبارات تقييمية</p></div>
+    <div class="fgrid">
+      <div class="fc" onclick="go('tj')"><div class="fi">📚</div><div class="ft">شرح الأحكام</div><p class="fd">شرح مفصل لجميع أحكام التجويد الثمانية مع التعريف والحروف والأمثلة القرآنية التطبيقية</p></div>
+      <div class="fc" onclick="go('quran')"><div class="fi">🕮</div><div class="ft">القرآن التفاعلي</div><p class="fd">تصفح سور القرآن صفحةً صفحة، أحكام التجويد مُلوَّنة تفاعلية، مرري المؤشر على الكلمة لمعرفة حكمها</p></div>
+      <div class="fc" onclick="go('quiz')"><div class="fi">✏️</div><div class="ft">الاختبارات التقييمية</div><p class="fd">اختبارات خاصة بكل باب واختبار شامل، مع نتائج فورية وشرح مفصل للإجابات الصحيحة</p></div>
+    </div>
+  </div></div>
+  <div class="rprv"><div class="wrap">
+    <div class="sh"><div class="sbadge" style="background:rgba(201,165,66,.18);color:var(--gold)">الأبواب الثمانية</div><h2 class="stitle" style="color:#fff">أبواب علم التجويد</h2></div>
+    <div class="rgrid">
+      <div class="rc" onclick="goRule('noon')"><div class="rcn">الباب الأول</div><div class="rct">النون الساكنة والتنوين</div><p class="rcd">إظهار · إدغام · إقلاب · إخفاء حقيقي</p><div class="rclb"><span class="lb">ء</span><span class="lb">ي</span><span class="lb">ب</span><span class="lb">م</span></div></div>
+      <div class="rc" onclick="goRule('meem')"><div class="rcn">الباب الثاني</div><div class="rct">الميم الساكنة</div><p class="rcd">إخفاء شفوي · إدغام شفوي · إظهار شفوي</p><div class="rclb"><span class="lb">ب</span><span class="lb">م</span></div></div>
+      <div class="rc" onclick="goRule('madd')"><div class="rcn">الباب الثالث</div><div class="rct">المدود</div><p class="rcd">الطبيعي · المتصل · المنفصل · اللازم · العارض</p><div class="rclb"><span class="lb">ا</span><span class="lb">و</span><span class="lb">ي</span></div></div>
+      <div class="rc" onclick="goRule('qalqala')"><div class="rcn">الباب الرابع</div><div class="rct">القلقلة</div><p class="rcd">الصغرى · الكبرى · الكبرى جداً</p><div class="rclb"><span class="lb">ق</span><span class="lb">ط</span><span class="lb">ب</span><span class="lb">ج</span><span class="lb">د</span></div></div>
+      <div class="rc" onclick="goRule('ghunna')"><div class="rcn">الباب الخامس</div><div class="rct">الغنة</div><p class="rcd">صوت الخيشوم - مواضعه ومراتبه الثلاث</p><div class="rclb"><span class="lb">ن</span><span class="lb">م</span></div></div>
+      <div class="rc" onclick="goRule('lam')"><div class="rcn">الباب السادس</div><div class="rct">لام التعريف</div><p class="rcd">القمرية (إظهار) · الشمسية (إدغام)</p><div class="rclb"><span class="lb">ق</span><span class="lb">ش</span></div></div>
+      <div class="rc" onclick="goRule('tafkhim')"><div class="rcn">الباب السابع</div><div class="rct">التفخيم والترقيق</div><p class="rcd">حروف الاستعلاء · أحكام الراء · لفظ الجلالة</p><div class="rclb"><span class="lb">خ</span><span class="lb">ص</span><span class="lb">ط</span></div></div>
+      <div class="rc" onclick="goRule('waqf')"><div class="rcn">الباب الثامن</div><div class="rct">الوقف والابتداء</div><p class="rcd">التام · الكافي · الحسن · القبيح وعلاماتها</p><div class="rclb"><span class="lb">م</span><span class="lb">ج</span></div></div>
+      <div class="rc" onclick="go('quran')" style="background:rgba(201,165,66,.1);border-color:rgba(201,165,66,.4)"><div class="rcn">📋</div><div class="rct">فهرس القرآن الكريم</div><p class="rcd">٣٨ سورة مشروحة تجويدياً بشكل تفاعلي</p></div>
+    </div>
+  </div></div>
+  <footer><p><b>معلّم أحكام التجويد</b> | مركز التعليم والإرشاد النسوي - ولاية دبا، محافظة مسندم</p><p><b>وزارة الأوقاف والشؤون الدينية | سلطنة عُمان</b></p><p>فكرة وتصميم - عائشة بنت محمد بن علي الجرواني الشحي - معلمة قرآن كريم</p></footer>
+</div>
+
+<!-- TAJWEED -->
+<div id="p-tj" class="page">
+  <div class="phero"><div class="wrap"><h2>📖 أحكام التجويد</h2><p>شرح مفصل مع أمثلة قرآنية - اختاري الباب من القائمة</p></div></div>
+  <div class="wrap">
+    <div class="rtabs" style="margin-top:18px">
+      <button class="rtab on" onclick="goRule('noon',1)">① النون الساكنة</button>
+      <button class="rtab" onclick="goRule('meem',1)">② الميم الساكنة</button>
+      <button class="rtab" onclick="goRule('madd',1)">③ المدود</button>
+      <button class="rtab" onclick="goRule('qalqala',1)">④ القلقلة</button>
+      <button class="rtab" onclick="goRule('ghunna',1)">⑤ الغنة</button>
+      <button class="rtab" onclick="goRule('lam',1)">⑥ لام التعريف</button>
+      <button class="rtab" onclick="goRule('tafkhim',1)">⑦ التفخيم والترقيق</button>
+      <button class="rtab" onclick="goRule('waqf',1)">⑧ الوقف والابتداء</button>
+    </div>
+    <div id="r-noon" class="rc2 on"><div class="rs">
+      <div class="rst">النون الساكنة والتنوين <small>الباب الأول - أربعة أحكام</small></div>
+      <div class="rdef">النون الساكنة هي النون الخالية من الحركة الثابتة وصلاً ووقفاً. والتنوين نون ساكنة زائدة تلحق آخر الأسماء لفظاً لا خطاً.</div>
+      <div class="srules">
+        <div class="srule" style="border-right:4px solid #1565c0"><div class="srule-t" style="border-color:#1565c0;color:#1565c0">① الإظهار الحلقي</div><p><strong>حروفه الستة:</strong> ء هـ ع غ ح خ<br><strong>سببه:</strong> خروج هذه الحروف من الحلق<br><strong>حكمه:</strong> يُنطق واضحاً بلا غنة<br><strong>مثال:</strong> مَنْ آمَنَ - مَنْ عَمِلَ</p></div>
+        <div class="srule" style="border-right:4px solid #6a1b9a"><div class="srule-t" style="border-color:#6a1b9a;color:#6a1b9a">② الإدغام</div><p><strong>بغنة:</strong> ي ن م و → مِنْ يَقُولُ<br><strong>بدون غنة:</strong> ل ر → مِنْ رَبِّكَ<br><strong>شرطه:</strong> في كلمتين منفصلتين<br><strong>استثناء:</strong> دُنيا، بُنيان ← إظهار واجب</p></div>
+        <div class="srule" style="border-right:4px solid #b71c1c"><div class="srule-t" style="border-color:#b71c1c;color:#b71c1c">③ الإقلاب</div><p><strong>حرفه الوحيد:</strong> الباء (ب)<br><strong>كيفيته:</strong> تُقلب النون ميماً مع الغنة والإخفاء<br><strong>علامته:</strong> رسم (م) فوق النون في المصحف<br><strong>مثال:</strong> أَنْ بُورِكَ - سَمِيعٌ بَصِيرٌ</p></div>
+        <div class="srule" style="border-right:4px solid #e65100"><div class="srule-t" style="border-color:#e65100;color:#e65100">④ الإخفاء الحقيقي</div><p><strong>حروفه:</strong> ص ذ ث ك ج ش ق س د ط ز ف ت ض ظ (١٥ حرفاً)<br><strong>صفته:</strong> بين الإظهار والإدغام مع الغنة<br><strong>مثال:</strong> إِنْ كُنتُمْ - مَنْ كَانَ</p></div>
+      </div>
+      <div class="esec" style="margin-top:24px"><h4>📝 أمثلة تطبيقية</h4><div class="egrid">
+        <div class="ecard"><div class="earab"><span class="hl" style="color:#1565c0;border-color:#1565c0">مَنْ</span> آمَنَ</div><div class="elb">إظهار - الهمزة</div></div>
+        <div class="ecard"><div class="earab">مِنْ <span class="hl" style="color:#6a1b9a;border-color:#6a1b9a">يَّ</span>قُولُ</div><div class="elb">إدغام بغنة - الياء</div></div>
+        <div class="ecard"><div class="earab">أَنْ <span class="hl" style="color:#b71c1c;border-color:#b71c1c">بُ</span>ورِكَ</div><div class="elb">إقلاب - الباء</div></div>
+        <div class="ecard"><div class="earab">إِنْ <span class="hl" style="color:#e65100;border-color:#e65100">كُ</span>نتُمْ</div><div class="elb">إخفاء - الكاف</div></div>
+        <div class="ecard"><div class="earab">مِنْ <span class="hl" style="color:#6a1b9a;border-color:#6a1b9a">لَّ</span>دُنْهُ</div><div class="elb">إدغام بدون غنة - اللام</div></div>
+        <div class="ecard"><div class="earab">عَلِيمٌ <span class="hl" style="color:#1565c0;border-color:#1565c0">حَ</span>كِيمٌ</div><div class="elb">إظهار تنوين - الحاء</div></div>
+      </div></div>
+      
+<div class="aex-section"><div class="aex-title">🔊 أمثلة صوتية مع أحكام النون</div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">فَأَمَّا <span class="aex-hl">مَنْ أُوتِيَ</span> كِتَابَهُ بِيَمِينِهِ</div><div class="aex-label">إظهار حلقي — النون قبل الهمزة</div><div class="aex-src">سورة 84 · آية 7</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/5891.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">وَمِن شَرِّ <span class="aex-hl">حَاسِدٍ إِذَا</span> حَسَدَ</div><div class="aex-label">إظهار حلقي — تنوين قبل الهمزة</div><div class="aex-src">سورة 113 · آية 5</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6230.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">فَ<span class="aex-hl">مَن يَعْمَلْ</span> مِثْقَالَ ذَرَّةٍ</div><div class="aex-label">إدغام بغنة — النون قبل الياء</div><div class="aex-src">سورة 99 · آية 7</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6145.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">عَلِمَتْ <span class="aex-hl">نَفْسٌ مَّا</span> قَدَّمَتْ</div><div class="aex-label">إدغام بغنة — تنوين قبل الميم</div><div class="aex-src">سورة 82 · آية 5</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/5834.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">إِلَّا <span class="aex-hl">مِن بَعْدِ</span> مَا جَاءَتْهُمُ الْبَيِّنَةُ</div><div class="aex-label">إقلاب — النون قبل الباء</div><div class="aex-src">سورة 98 · آية 4</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6134.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic"><span class="aex-hl">مِن شَرِّ</span> مَا خَلَقَ</div><div class="aex-label">إخفاء حقيقي — النون قبل الشين</div><div class="aex-src">سورة 113 · آية 2</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6227.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div></div>
+<div style="text-align:center;margin-top:20px"><button class="bp" onclick="startQuiz('noon')">✏️ اختبر نفسك في هذا الباب</button></div>
+    </div></div>
+
+    <div id="r-meem" class="rc2"><div class="rs">
+      <div class="rst">الميم الساكنة <small>الباب الثاني - ثلاثة أحكام</small></div>
+      <div class="rdef">الميم الساكنة: هي الميم الخالية من الحركة في الأسماء والأفعال والحروف، ثابتة وصلاً ووقفاً.</div>
+      <div class="srules" style="grid-template-columns:1fr 1fr 1fr">
+        <div class="srule" style="border-right:4px solid #006064"><div class="srule-t" style="border-color:#006064;color:#006064">① الإخفاء الشفوي</div><p><strong>حرفه:</strong> الباء فقط<br><strong>كيفيته:</strong> إخفاء الميم مع الغنة<br><strong>سببه:</strong> الميم والباء من الشفتين<br><strong>مثال:</strong> هُمْ بِمُؤمِنِين</p></div>
+        <div class="srule" style="border-right:4px solid #4a148c"><div class="srule-t" style="border-color:#4a148c;color:#4a148c">② الإدغام الشفوي</div><p><strong>حرفه:</strong> الميم فقط<br><strong>اسمه:</strong> إدغام المثلين الصغير<br><strong>كيفيته:</strong> إدغام مع الغنة<br><strong>مثال:</strong> وَهُمْ مُهتَدُونَ</p></div>
+        <div class="srule" style="border-right:4px solid #1a5c3a"><div class="srule-t" style="border-color:#1a5c3a;color:#1a5c3a">③ الإظهار الشفوي</div><p><strong>حروفه:</strong> ٢٦ حرفاً ما عدا الباء والميم<br><strong>كيفيته:</strong> نطق الميم واضحة بلا غنة<br><strong>مثال:</strong> لَكُمْ دِينُكُمْ</p></div>
+      </div>
+      
+<div class="aex-section"><div class="aex-title">🔊 أمثلة صوتية — الميم الساكنة</div><div class="aex-card"><div class="aex-info"><div class="aex-arabic"><span class="aex-hl">تَرْمِيهِم بِحِجَارَةٍ</span> مِّن سِجِّيلٍ</div><div class="aex-label">إخفاء شفوي — الميم قبل الباء</div><div class="aex-src">سورة 105 · آية 4</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6192.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic"><span class="aex-hl">لَكُمْ دِينُكُمْ</span> وَلِيَ دِينِ</div><div class="aex-label">إظهار شفوي — الميم قبل غير الباء والميم</div><div class="aex-src">سورة 109 · آية 6</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6213.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div></div>
+<div style="text-align:center;margin-top:20px"><button class="bp" onclick="startQuiz('meem')">✏️ اختبر نفسك في هذا الباب</button></div>
+    </div></div>
+
+    <div id="r-madd" class="rc2"><div class="rs">
+      <div class="rst">المدود <small>الباب الثالث - أنواع وأحكام</small></div>
+      <div class="rdef">المد: إطالة الصوت بأحد الحروف الثلاثة (الألف الساكنة مفتوح ما قبلها - الواو الساكنة مضموم ما قبلها - الياء الساكنة مكسور ما قبلها).</div>
+      <div class="srules" style="grid-template-columns:1fr 1fr 1fr">
+        <div class="srule" style="border-right:4px solid #1b5e20"><div class="srule-t" style="border-color:#1b5e20;color:#1b5e20">① الطبيعي</div><p><strong>مقداره:</strong> حركتان<br><strong>مثال:</strong> قَالَ - يَقُولُ - قِيلَ</p></div>
+        <div class="srule" style="border-right:4px solid #0d47a1"><div class="srule-t" style="border-color:#0d47a1;color:#0d47a1">② الواجب المتصل</div><p><strong>شرطه:</strong> همزة بعد المد في كلمة واحدة<br><strong>مقداره:</strong> ٤ أو ٥ حركات<br><strong>مثال:</strong> جَاءَ - شَاءَ</p></div>
+        <div class="srule" style="border-right:4px solid #827717"><div class="srule-t" style="border-color:#827717;color:#827717">③ الجائز المنفصل</div><p><strong>شرطه:</strong> همزة في كلمة أخرى<br><strong>مقداره:</strong> ٤ أو ٥ حركات<br><strong>مثال:</strong> يَا أَيُّهَا</p></div>
+        <div class="srule" style="border-right:4px solid #b71c1c"><div class="srule-t" style="border-color:#b71c1c;color:#b71c1c">④ اللازم</div><p><strong>شرطه:</strong> سكون أصلي بعد المد<br><strong>مقداره:</strong> ٦ حركات وجوباً<br><strong>مثال:</strong> الصَّاخَّة</p></div>
+        <div class="srule" style="border-right:4px solid #37474f"><div class="srule-t" style="border-color:#37474f;color:#37474f">⑤ العارض للسكون</div><p><strong>شرطه:</strong> سكون عارض بالوقف<br><strong>مقداره:</strong> ٢ أو ٤ أو ٦ بالتخيير<br><strong>مثال:</strong> الرَّحِيمِ (وقف)</p></div>
+        <div class="srule" style="border-right:4px solid #4a148c"><div class="srule-t" style="border-color:#4a148c;color:#4a148c">⑥ البدل</div><p><strong>شرطه:</strong> حرف المد بعد همزة<br><strong>مقداره:</strong> حركتان<br><strong>مثال:</strong> آمَنَ - آدَم</p></div>
+      </div>
+      
+<div class="aex-section"><div class="aex-title">🔊 أمثلة صوتية — أنواع المدود</div><div class="aex-card"><div class="aex-info"><div class="aex-arabic"><span class="aex-hl">لِإِيلَٰفِ</span> قُرَيۡشٍ</div><div class="aex-label">مد طبيعي — ياء المد في (إِيلَٰفِ) لا تليها همزة في نفس الكلمة، مقداره حركتان</div><div class="aex-src">سورة 106 · آية 1</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6193.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">إِذَا <span class="aex-hl">جَاءَ</span> نَصْرُ اللَّهِ</div><div class="aex-label">مد واجب متصل — جَاءَ (ألف+همزة في كلمة واحدة)</div><div class="aex-src">سورة 110 · آية 1</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6214.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic"><span class="aex-hl">ءَامَنَ</span> ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ</div><div class="aex-label">مد بدل — ءَامَنَ أصلها (أَأْمَنَ) فأُبدلت الهمزة الثانية ألفاً مدّية، مقداره حركتان</div><div class="aex-src">سورة 2 · آية 285</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/285.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic"><span class="aex-hl">يَٰٓأَيُّهَا</span> ٱلَّذِينَ ءَامَنُوا</div><div class="aex-label">مد جائز منفصل — حرف المد (يا) في كلمة وبعده همزة (أَيُّهَا) في كلمة أخرى، مقداره ٢ أو ٤ حركات</div><div class="aex-src">سورة 49 · آية 1</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/4848.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">مِنَ الْجِنَّةِ <span class="aex-hl">وَالنَّاسِ</span></div><div class="aex-label">مد عارض للسكون — الوقف على النَّاسِ</div><div class="aex-src">سورة 114 · آية 6</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6236.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">لَكُمْ دِينُكُمْ وَلِيَ <span class="aex-hl">دِينِ</span></div><div class="aex-label">مد عارض للسكون — الوقف على دِينِ</div><div class="aex-src">سورة 109 · آية 6</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6213.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">فَإِذَا جَاءَتِ <span class="aex-hl">الصَّاخَّةُ</span></div><div class="aex-label">مد لازم — الصَّاخَّةُ (٦ حركات وجوباً)</div><div class="aex-src">سورة 80 · آية 33</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/5791.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div></div>
+</div>
+<div style="text-align:center;margin-top:20px"><button class="bp" onclick="startQuiz('madd')">✏️ اختبر نفسك في هذا الباب</button></div>
+    </div></div>
+
+    <div id="r-qalqala" class="rc2"><div class="rs">
+      <div class="rst">القلقلة <small>الباب الرابع - الاضطراب والتحريك</small></div>
+      <div class="rdef">القلقلة: اضطراب الصوت عند النطق بالحرف الساكن حتى يُسمع له نبرة قوية.</div>
+      <div class="lsec"><h4>حروف القلقلة الخمسة — قُطبُ جَدٍّ</h4><div class="lbox"><div class="lch">ق</div><div class="lch">ط</div><div class="lch">ب</div><div class="lch">ج</div><div class="lch">د</div></div></div>
+      <div class="srules" style="grid-template-columns:1fr 1fr 1fr;margin-top:16px">
+        <div class="srule" style="border-right:4px solid #880e4f"><div class="srule-t">الصغرى</div><p>السكون الأصلي وسط الكلمة<br><strong>مثال:</strong> يَقْطَعُونَ</p></div>
+        <div class="srule" style="border-right:4px solid #c62828"><div class="srule-t">الكبرى</div><p>الوقف على الحرف في آخر الكلمة<br><strong>مثال:</strong> الفَلَق (وقف)</p></div>
+        <div class="srule" style="border-right:4px solid #b71c1c"><div class="srule-t">الكبرى جداً</div><p>الوقف على المشدد في آخر الكلمة<br><strong>مثال:</strong> الحَجّ (وقف)</p></div>
+      </div>
+      
+<div class="aex-section"><div class="aex-title">🔊 أمثلة صوتية — القلقلة</div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">قُلْ أَعُوذُ بِرَبِّ <span class="aex-hl">الْفَلَقِ</span></div><div class="aex-label">قلقلة كبرى — الوقف على الْفَلَقِ</div><div class="aex-src">سورة 113 · آية 1</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6226.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">لَمْ <span class="aex-hl">يَلِدْ</span> وَلَمْ يُولَدْ</div><div class="aex-label">قلقلة صغرى — يَلِدْ (دال ساكنة وسط الكلام)</div><div class="aex-src">سورة 112 · آية 3</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6224.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic"><span class="aex-hl">تَبَّتۡ يَدَآ أَبِى لَهَبٍ وَتَبَّ</span></div><div class="aex-label">قلقلة كبرى جداً — الوقف على (وَتَبَّ) والباء مشددة، أقوى درجات القلقلة</div><div class="aex-src">سورة 111 · آية 1</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6217.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div></div>
+<div style="text-align:center;margin-top:20px"><button class="bp" onclick="startQuiz('qalqala')">✏️ اختبر نفسك في هذا الباب</button></div>
+    </div></div>
+
+    <div id="r-ghunna" class="rc2"><div class="rs">
+      <div class="rst">الغنة <small>الباب الخامس - صوت الخيشوم</small></div>
+      <div class="rdef">الغنة: صوت أغن لذيذ يخرج من الخيشوم (الأنف)، لا عمل للسان فيه. هي صفة لازمة للنون والميم.</div>
+      <div class="srules">
+        <div class="srule" style="border-right:4px solid #4a148c"><div class="srule-t">مراتب الغنة الثلاث</div><p><strong>① الأقوى:</strong> النون والميم المشددتان<br><strong>② المتوسطة:</strong> الساكنتان (في الإخفاء والإدغام بغنة)<br><strong>③ الأضعف:</strong> النون والميم المتحركتان<br><strong>مقدارها:</strong> حركتان في الحالتين الأوليين</p></div>
+        <div class="srule" style="border-right:4px solid #1a5c3a"><div class="srule-t">مواضع الغنة الكاملة</div><p>① النون والميم المشددتان<br>② الإدغام بغنة (ي ن م و)<br>③ الإخفاء الحقيقي للنون<br>④ الإخفاء الشفوي للميم<br>⑤ الإدغام الشفوي للميم</p></div>
+      </div>
+      
+<div class="aex-section"><div class="aex-title">🔊 أمثلة صوتية — الغنة</div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">قُلْ أَعُوذُ بِرَبِّ <span class="aex-hl">النَّاسِ</span></div><div class="aex-label">غنة النون المشددة — أعلى مراتبها</div><div class="aex-src">سورة 114 · آية 1</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6231.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic"><span class="aex-hl">إِنَّ</span> شَانِئَكَ هُوَ الْأَبْتَرُ</div><div class="aex-label">غنة في إِنَّ — حركتان</div><div class="aex-src">سورة 108 · آية 3</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6207.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">فَ<span class="aex-hl">مَن يَعْمَلْ</span> مِثْقَالَ ذَرَّةٍ</div><div class="aex-label">غنة الإدغام بغنة — النون + الياء</div><div class="aex-src">سورة 99 · آية 7</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6145.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div></div>
+<div style="text-align:center;margin-top:20px"><button class="bp" onclick="startQuiz('ghunna')">✏️ اختبر نفسك في هذا الباب</button></div>
+    </div></div>
+
+    <div id="r-lam" class="rc2"><div class="rs">
+      <div class="rst">لام التعريف <small>الباب السادس - الشمسية والقمرية</small></div>
+      <div class="rdef">لام التعريف: اللام الزائدة في أوائل الأسماء للتعريف، تقع بعد همزة الوصل. لها حكمان: الإظهار (القمرية) والإدغام (الشمسية).</div>
+      <div class="srules">
+        <div class="srule" style="border-right:4px solid #1565c0"><div class="srule-t" style="border-color:#1565c0;color:#1565c0">القمرية (إظهار)</div><p><strong>حروفها:</strong> ا ب غ ح ج ك و خ ف ع ق ي م هـ<br><em>(ابغ حجك وخف عقيمه)</em><br><strong>علامتها:</strong> سكون فوق اللام<br><strong>مثال:</strong> الْقَمَرُ - الْكِتَابُ - الْعَلِيمُ</p></div>
+        <div class="srule" style="border-right:4px solid #b71c1c"><div class="srule-t" style="border-color:#b71c1c;color:#b71c1c">الشمسية (إدغام)</div><p><strong>حروفها:</strong> ت ث د ذ ر ز س ش ص ض ط ظ ل ن<br><strong>علامتها:</strong> شدة على الحرف الذي بعد اللام<br><strong>مثال:</strong> الشَّمسُ - الرَّحمَن - النَّاس</p></div>
+      </div>
+      
+<div class="aex-section"><div class="aex-title">🔊 أمثلة صوتية — لام التعريف</div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">قُلْ يَا أَيُّهَا <span class="aex-hl">الْكَافِرُونَ</span></div><div class="aex-label">لام قمرية — الكاف (إظهار اللام)</div><div class="aex-src">سورة 109 · آية 1</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6208.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">قُلْ أَعُوذُ بِرَبِّ <span class="aex-hl">النَّاسِ</span></div><div class="aex-label">لام شمسية — النون (إدغام اللام)</div><div class="aex-src">سورة 114 · آية 1</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6231.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">اللَّهُ <span class="aex-hl">الصَّمَدُ</span></div><div class="aex-label">لام شمسية — الصاد في الصَّمَدُ</div><div class="aex-src">سورة 112 · آية 2</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6223.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div></div>
+<div style="text-align:center;margin-top:20px"><button class="bp" onclick="startQuiz('lam')">✏️ اختبر نفسك في هذا الباب</button></div>
+    </div></div>
+
+    <div id="r-tafkhim" class="rc2"><div class="rs">
+      <div class="rst">التفخيم والترقيق <small>الباب السابع</small></div>
+      <div class="rdef">التفخيم: سِمَن يدخل على الحرف يمتلئ به الفم. والترقيق: نحول لا يمتلئ به الفم.</div>
+      <div class="lsec"><h4>حروف الاستعلاء السبعة (دائماً مفخمة) — خُصَّ ضَغطٍ قِظ</h4><div class="lbox"><div class="lch">خ</div><div class="lch">ص</div><div class="lch">ض</div><div class="lch">غ</div><div class="lch">ط</div><div class="lch">ق</div><div class="lch">ظ</div></div></div>
+      <div class="srules" style="margin-top:16px">
+        <div class="srule" style="border-right:4px solid #e65100"><div class="srule-t">أحكام الراء</div><p><strong>تفخيم:</strong> الراء المفتوحة أو المضمومة - رَبَّنَا / رُزِقُوا<br><strong>ترقيق:</strong> الراء المكسورة - رِزْقاً<br>الراء الساكنة وما قبلها مكسور - فِرْعَوْن</p></div>
+        <div class="srule" style="border-right:4px solid #4a148c"><div class="srule-t">لفظ الجلالة</div><p><strong>تفخيم:</strong> بعد فتح أو ضم - قَالَ اللهُ<br><strong>ترقيق:</strong> بعد كسر - بِسمِ اللهِ<br>مستأنفاً - اللهُ لا إلهَ</p></div>
+      </div>
+      
+<div class="aex-section"><div class="aex-title">🔊 أمثلة صوتية — التفخيم والترقيق</div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">اهْدِنَا <span class="aex-hl">الصِّرَاطَ</span> الْمُسْتَقِيمَ</div><div class="aex-label">تفخيم الصاد — الصِّرَاطَ</div><div class="aex-src">سورة 1 · آية 6</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">إِذَا جَاءَ نَصْرُ <span class="aex-hl">اللَّهِ</span> وَالْفَتْحُ</div><div class="aex-label">لفظ الجلالة مفخم — بعد فتح</div><div class="aex-src">سورة 110 · آية 1</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6214.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic">الْحَمْدُ لِلَّهِ <span class="aex-hl">رَبِّ</span> الْعَالَمِينَ</div><div class="aex-label">الراء المفخمة — مفتوحة</div><div class="aex-src">سورة 1 · آية 2</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/2.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div><div class="aex-card"><div class="aex-info"><div class="aex-arabic"><span class="aex-hl">لَيۡلَةُ ٱلۡقَدۡرِ</span> خَيۡرٞ مِّنۡ أَلۡفِ شَهۡرٖ</div><div class="aex-label">الراء المرققة — (ٱلۡقَدۡرِ) راؤها مكسورة فترقَّق · والراء المفخمة — (شَهۡرٖ) راؤها مضمومة فتُفخَّم</div><div class="aex-src">سورة 97 · آية 3</div></div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6127.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div></div>
+<div style="text-align:center;margin-top:20px"><button class="bp" onclick="startQuiz('tafkhim')">✏️ اختبر نفسك في هذا الباب</button></div>
+    </div></div>
+
+    <div id="r-waqf" class="rc2"><div class="rs">
+      <div class="rst">الوقف والابتداء <small>الباب الثامن</small></div>
+      <div class="rdef">الوقف: قطع الصوت عن الكلمة زمناً يُتنفَّس فيه عادةً بنية استئناف القراءة.</div>
+      <div class="srules">
+        <div class="srule" style="border-right:4px solid #1a5c3a"><div class="srule-t">أنواع الوقف الاختياري</div><p><strong>التام:</strong> تم الكلام لفظاً ومعنى ← أولى<br><strong>الكافي:</strong> تم لفظاً لا معنى ← جائز<br><strong>الحسن:</strong> تم لفظاً مع تعلق معنى ← جائز لا يُبتدأ بما بعده<br><strong>القبيح:</strong> لم يتم الكلام ← لا يجوز</p></div>
+        <div class="srule" style="border-right:4px solid #0d47a1"><div class="srule-t">علامات الوقف في المصحف</div><p><span style="color:#b71c1c;font-weight:700">م</span> وقف لازم لا يجوز الوصل<br><span style="color:#b71c1c;font-weight:700">لا</span> وقف ممنوع يجب الوصل<br><span style="font-weight:700">ج</span> وقف جائز يجوز الوجهان<br><span style="font-weight:700">قلى</span> الوقف أولى<br><span style="font-weight:700">صلى</span> الوصل أولى<br><span style="font-weight:700">∴ ∴</span> معانقة (وقف على أحدهما)</p></div>
+      </div>
+      
+<div class="aex-section">
+<div class="aex-title">🔊 أمثلة على علامات الوقف والابتداء</div>
+
+<div class="waqf-legend">
+  <div class="wl-title">🔖 علامات الوقف في مصحف المدينة</div>
+  <div class="wl-row">
+    <span class="wl-item"><sup class="waqf-sym waqf-m">م</sup> وقف لازم</span>
+    <span class="wl-item"><sup class="waqf-sym waqf-la">لا</sup> لا يجوز الوقف</span>
+    <span class="wl-item"><sup class="waqf-sym waqf-j">ج</sup> وقف جائز</span>
+    <span class="wl-item"><sup class="waqf-sym waqf-q">قلى</sup> الوقف أولى</span>
+    <span class="wl-item"><sup class="waqf-sym waqf-s">صلى</sup> الوصل أولى</span>
+    <span class="wl-item"><sup class="waqf-sym waqf-mu">∴</sup> معانقة</span>
+    <span class="wl-item"><sup class="waqf-sym waqf-aya">۝</sup> رأس آية</span>
+  </div>
+</div>
+
+<div class="aex-card"><div class="aex-info">
+  <div class="aex-arabic">وَٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ <sup class="waqf-sym waqf-aya">۝</sup></div>
+  <div class="aex-label"><sup class="waqf-sym waqf-aya">۝</sup> رأس الآية — وقف تام مستحسَن عند نهاية كل آية</div>
+  <div class="aex-src">سورة 1 · آية 2</div>
+</div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/2.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div>
+
+<div class="aex-card"><div class="aex-info">
+  <div class="aex-arabic">وَمَا يَعۡلَمُ تَأۡوِيلَهُۥٓ إِلَّا ٱللَّهُ <sup class="waqf-sym waqf-m">م</sup> وَٱلرَّٰسِخُونَ فِي ٱلۡعِلۡمِ</div>
+  <div class="aex-label"><sup class="waqf-sym waqf-m">م</sup> وقف لازم — يجب الوقف عند (إِلَّا ٱللَّهُ) لأن الوصل يُفسد المعنى</div>
+  <div class="aex-src">سورة 3 · آية 7</div>
+</div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/463.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div>
+
+<div class="aex-card"><div class="aex-info">
+  <div class="aex-arabic">ذَٰلِكَ ٱلۡكِتَٰبُ <sup class="waqf-sym waqf-la">لا</sup> رَيۡبَ ۛ فِيهِ ۛ هُدٗى لِّلۡمُتَّقِينَ</div>
+  <div class="aex-label"><sup class="waqf-sym waqf-la">لا</sup> لا يجوز الوقف — يجب الوصل لأن الوقف يُفسد المعنى</div>
+  <div class="aex-src">سورة 2 · آية 2</div>
+</div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div>
+
+<div class="aex-card"><div class="aex-info">
+  <div class="aex-arabic">لَيۡلَةُ ٱلۡقَدۡرِ <sup class="waqf-sym waqf-j">ج</sup> خَيۡرٞ مِّنۡ أَلۡفِ شَهۡرٖ</div>
+  <div class="aex-label"><sup class="waqf-sym waqf-j">ج</sup> وقف جائز — يجوز الوقف أو الوصل والمعنى صحيح في الحالتين</div>
+  <div class="aex-src">سورة 97 · آية 3</div>
+</div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6127.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div>
+
+<div class="aex-card"><div class="aex-info">
+  <div class="aex-arabic">وَقَالُواْ ٱتَّخَذَ ٱللَّهُ وَلَدٗا <sup class="waqf-sym waqf-q">قلى</sup> سُبۡحَٰنَهُۥ</div>
+  <div class="aex-label"><sup class="waqf-sym waqf-q">قلى</sup> الوقف أولى — يُستحسَن الوقف تنزيهاً لله تعالى</div>
+  <div class="aex-src">سورة 2 · آية 116</div>
+</div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/116.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div>
+
+<div class="aex-card"><div class="aex-info">
+  <div class="aex-arabic">لَمَجۡنُونٞ <sup class="waqf-sym waqf-s">صلى</sup> وَمَا هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ</div>
+  <div class="aex-label"><sup class="waqf-sym waqf-s">صلى</sup> الوصل أولى — يُستحسَن الوصل لأن المعنى يكتمل مع ما بعده</div>
+  <div class="aex-src">سورة 68 · آية 51-52</div>
+</div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/3844.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div>
+
+<div class="aex-card"><div class="aex-info">
+  <div class="aex-arabic">لَا رَيۡبَ <sup class="waqf-sym waqf-mu">∴</sup> فِيهِ <sup class="waqf-sym waqf-mu">∴</sup> هُدٗى لِّلۡمُتَّقِينَ</div>
+  <div class="aex-label"><sup class="waqf-sym waqf-mu">∴</sup> المعانقة — قف على (لَا رَيۡبَ) أو (فِيهِ) ولا تقف على كليهما</div>
+  <div class="aex-src">سورة 2 · آية 2</div>
+</div><div class="aex-audio"><audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/6.mp3" onplay="document.querySelectorAll('audio').forEach(function(a){if(a!==this)a.pause()}.bind(this))"></audio></div></div>
+
+</div><div style="text-align:center;margin-top:20px"><button class="bp" onclick="startQuiz('waqf')">✏️ اختبر نفسك في هذا الباب</button></div>
+  </div>
+  </div>
+  <footer><p><b>معلّم أحكام التجويد</b> | مركز التعليم والإرشاد النسوي - ولاية دبا، محافظة مسندم</p><p><b>وزارة الأوقاف والشؤون الدينية | سلطنة عُمان</b></p></footer>
+</div>
+
+<!-- QURAN INDEX -->
+<div id="p-quran" class="page">
+  <div class="phero"><div class="wrap"><h2>📋 فهرس سور القرآن الكريم</h2><p>✨ السور بالإطار الذهبي تحتوي توضيحاً تجويدياً تفاعلياً كاملاً — اضغطي على أي سورة للقراءة</p></div></div>
+  <div class="wrap"><div class="sqgrid" id="sq-grid"></div></div>
+  <footer><p><b>معلّم أحكام التجويد</b> | مركز التعليم والإرشاد النسوي - ولاية دبا، محافظة مسندم</p></footer>
+</div>
+
+<!-- SURAH VIEW -->
+<div id="p-surah" class="page">
+  <div class="sv-wrap">
+    <button class="back" onclick="go('quran')">← العودة إلى فهرس السور</button>
+    <div id="sv-content"></div>
+  </div>
+</div>
+
+<!-- QUIZ -->
+<div id="p-quiz" class="page">
+  <div class="phero"><div class="wrap"><h2>✏️ الاختبارات التقييمية</h2><p>اختاري الباب لبدء الاختبار</p></div></div>
+  <div class="wrap">
+    <div class="qsel" id="q-sel">
+      <div class="qcat" onclick="startQuiz('noon')"><div class="qci">ن</div><div class="qct">النون الساكنة والتنوين</div><div class="qcc">١٠ أسئلة</div></div>
+      <div class="qcat" onclick="startQuiz('meem')"><div class="qci">م</div><div class="qct">الميم الساكنة</div><div class="qcc">٨ أسئلة</div></div>
+      <div class="qcat" onclick="startQuiz('madd')"><div class="qci">ا</div><div class="qct">المدود</div><div class="qcc">١٠ أسئلة</div></div>
+      <div class="qcat" onclick="startQuiz('qalqala')"><div class="qci">ق</div><div class="qct">القلقلة</div><div class="qcc">٨ أسئلة</div></div>
+      <div class="qcat" onclick="startQuiz('ghunna')"><div class="qci">غ</div><div class="qct">الغنة</div><div class="qcc">٨ أسئلة</div></div>
+      <div class="qcat" onclick="startQuiz('lam')"><div class="qci">ل</div><div class="qct">لام التعريف</div><div class="qcc">٨ أسئلة</div></div>
+      <div class="qcat" onclick="startQuiz('tafkhim')"><div class="qci">ط</div><div class="qct">التفخيم والترقيق</div><div class="qcc">٨ أسئلة</div></div>
+      <div class="qcat" onclick="startQuiz('waqf')"><div class="qci">و</div><div class="qct">الوقف والابتداء</div><div class="qcc">٧ أسئلة</div></div>
+      <div class="qcat mx" onclick="startQuiz('mixed')"><div class="qci">📋</div><div class="qct">الاختبار الشامل</div><div class="qcc">٢٠ سؤالاً من جميع الأبواب</div></div>
+    </div>
+    <div id="q-wrap">
+      <div class="qpbar"><div class="qpfill" id="q-pfill" style="width:0%"></div></div>
+      <div class="qinfo"><span class="qnum" id="q-num">السؤال ١ من ١٠</span><span class="qsc" id="q-sc">النقاط: ٠</span></div>
+      <div class="qcard" id="q-card"></div>
+      <div class="qnav"><button class="bp" id="q-next" onclick="nextQ()" style="display:none">السؤال التالي ←</button></div>
+      <div class="qres" id="q-res">
+        <div class="rstars" id="r-stars"></div>
+        <div class="rscr" id="r-scr">٠</div>
+        <div class="rtot" id="r-tot"></div>
+        <div class="rpct" id="r-pct"></div>
+        <div class="rmsg" id="r-msg"></div>
+        <div class="rbtn">
+          <button class="bp" onclick="retryQ()">🔁 إعادة الاختبار</button>
+          <button class="bo" onclick="go('quiz')" style="border-color:var(--g3);color:var(--g3)">📋 اختبار آخر</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer style="margin-top:40px"><p><b>معلّم أحكام التجويد</b> | مركز التعليم والإرشاد النسوي - ولاية دبا، محافظة مسندم</p><p><b>وزارة الأوقاف والشؤون الدينية | سلطنة عُمان</b></p></footer>
+</div>
+
+<script>
+// ══════════════════════════════════════════════════════════════════
+//  ⚙️ إعدادات مجلد صور السور — يمكنكِ تعديلها حسب مجلدكِ
+// ══════════════════════════════════════════════════════════════════
+//
+//  ▸ IMG_FOLDER: اسم المجلد الذي يحتوي على صور السور
+//                (يجب أن يكون في نفس مكان ملف HTML)
+//
+//  ▸ IMG_EXT:    امتداد صور السور (jpg / png / webp)
+//
+//  ▸ صيغة تسمية الملفات المدعومة تلقائياً:
+//     • للسورة ذات الصورة الواحدة:   1.jpg   أو   001.jpg
+//     • للسورة ذات صورتين أو ثلاث:   2-1.jpg, 2-2.jpg, 2-3.jpg
+//                                     أو  002-1.jpg, 002-2.jpg, 002-3.jpg
+//                                     أو  2 (1).jpg, 2 (2).jpg, 2 (3).jpg
+//     • البرنامج يجرّب كل الصيغ تلقائياً ويعرض الموجود منها
+//
+// ══════════════════════════════════════════════════════════════════
+const IMG_FOLDER = 'صور_السور';   // ← اسم المجلد
+const IMG_EXT    = 'jpg';          // ← امتداد الصور
+
+// ══════════════════════════════════════
+//  SURAHS LIST
+// ══════════════════════════════════════
+const SURAHS=[
+{n:1,nm:'الفاتحة',t:'مكية',a:7},{n:2,nm:'البقرة',t:'مدنية',a:286},{n:3,nm:'آل عمران',t:'مدنية',a:200},{n:4,nm:'النساء',t:'مدنية',a:176},{n:5,nm:'المائدة',t:'مدنية',a:120},{n:6,nm:'الأنعام',t:'مكية',a:165},{n:7,nm:'الأعراف',t:'مكية',a:206},{n:8,nm:'الأنفال',t:'مدنية',a:75},{n:9,nm:'التوبة',t:'مدنية',a:129},{n:10,nm:'يونس',t:'مكية',a:109},{n:11,nm:'هود',t:'مكية',a:123},{n:12,nm:'يوسف',t:'مكية',a:111},{n:13,nm:'الرعد',t:'مدنية',a:43},{n:14,nm:'إبراهيم',t:'مكية',a:52},{n:15,nm:'الحجر',t:'مكية',a:99},{n:16,nm:'النحل',t:'مكية',a:128},{n:17,nm:'الإسراء',t:'مكية',a:111},{n:18,nm:'الكهف',t:'مكية',a:110},{n:19,nm:'مريم',t:'مكية',a:98},{n:20,nm:'طه',t:'مكية',a:135},{n:21,nm:'الأنبياء',t:'مكية',a:112},{n:22,nm:'الحج',t:'مدنية',a:78},{n:23,nm:'المؤمنون',t:'مكية',a:118},{n:24,nm:'النور',t:'مدنية',a:64},{n:25,nm:'الفرقان',t:'مكية',a:77},{n:26,nm:'الشعراء',t:'مكية',a:227},{n:27,nm:'النمل',t:'مكية',a:93},{n:28,nm:'القصص',t:'مكية',a:88},{n:29,nm:'العنكبوت',t:'مكية',a:69},{n:30,nm:'الروم',t:'مكية',a:60},{n:31,nm:'لقمان',t:'مكية',a:34},{n:32,nm:'السجدة',t:'مكية',a:30},{n:33,nm:'الأحزاب',t:'مدنية',a:73},{n:34,nm:'سبأ',t:'مكية',a:54},{n:35,nm:'فاطر',t:'مكية',a:45},{n:36,nm:'يس',t:'مكية',a:83},{n:37,nm:'الصافات',t:'مكية',a:182},{n:38,nm:'ص',t:'مكية',a:88},{n:39,nm:'الزمر',t:'مكية',a:75},{n:40,nm:'غافر',t:'مكية',a:85},{n:41,nm:'فصلت',t:'مكية',a:54},{n:42,nm:'الشورى',t:'مكية',a:53},{n:43,nm:'الزخرف',t:'مكية',a:89},{n:44,nm:'الدخان',t:'مكية',a:59},{n:45,nm:'الجاثية',t:'مكية',a:37},{n:46,nm:'الأحقاف',t:'مكية',a:35},{n:47,nm:'محمد',t:'مدنية',a:38},{n:48,nm:'الفتح',t:'مدنية',a:29},{n:49,nm:'الحجرات',t:'مدنية',a:18},{n:50,nm:'ق',t:'مكية',a:45},{n:51,nm:'الذاريات',t:'مكية',a:60},{n:52,nm:'الطور',t:'مكية',a:49},{n:53,nm:'النجم',t:'مكية',a:62},{n:54,nm:'القمر',t:'مكية',a:55},{n:55,nm:'الرحمن',t:'مدنية',a:78},{n:56,nm:'الواقعة',t:'مكية',a:96},{n:57,nm:'الحديد',t:'مدنية',a:29},{n:58,nm:'المجادلة',t:'مدنية',a:22},{n:59,nm:'الحشر',t:'مدنية',a:24},{n:60,nm:'الممتحنة',t:'مدنية',a:13},{n:61,nm:'الصف',t:'مدنية',a:14},{n:62,nm:'الجمعة',t:'مدنية',a:11},{n:63,nm:'المنافقون',t:'مدنية',a:11},{n:64,nm:'التغابن',t:'مدنية',a:18},{n:65,nm:'الطلاق',t:'مدنية',a:12},{n:66,nm:'التحريم',t:'مدنية',a:12},{n:67,nm:'الملك',t:'مكية',a:30},{n:68,nm:'القلم',t:'مكية',a:52},{n:69,nm:'الحاقة',t:'مكية',a:52},{n:70,nm:'المعارج',t:'مكية',a:44},{n:71,nm:'نوح',t:'مكية',a:28},{n:72,nm:'الجن',t:'مكية',a:28},{n:73,nm:'المزمل',t:'مكية',a:20},{n:74,nm:'المدثر',t:'مكية',a:56},{n:75,nm:'القيامة',t:'مكية',a:40},{n:76,nm:'الإنسان',t:'مدنية',a:31},{n:77,nm:'المرسلات',t:'مكية',a:50},{n:78,nm:'النبأ',t:'مكية',a:40},{n:79,nm:'النازعات',t:'مكية',a:46},{n:80,nm:'عبس',t:'مكية',a:42},{n:81,nm:'التكوير',t:'مكية',a:29},{n:82,nm:'الانفطار',t:'مكية',a:19},{n:83,nm:'المطففين',t:'مكية',a:36},{n:84,nm:'الانشقاق',t:'مكية',a:25},{n:85,nm:'البروج',t:'مكية',a:22},{n:86,nm:'الطارق',t:'مكية',a:17},{n:87,nm:'الأعلى',t:'مكية',a:19},{n:88,nm:'الغاشية',t:'مكية',a:26},{n:89,nm:'الفجر',t:'مكية',a:30},{n:90,nm:'البلد',t:'مكية',a:20},{n:91,nm:'الشمس',t:'مكية',a:15},{n:92,nm:'الليل',t:'مكية',a:21},{n:93,nm:'الضحى',t:'مكية',a:11},{n:94,nm:'الشرح',t:'مكية',a:8},{n:95,nm:'التين',t:'مكية',a:8},{n:96,nm:'العلق',t:'مكية',a:19},{n:97,nm:'القدر',t:'مكية',a:5},{n:98,nm:'البينة',t:'مدنية',a:8},{n:99,nm:'الزلزلة',t:'مدنية',a:8},{n:100,nm:'العاديات',t:'مكية',a:11},{n:101,nm:'القارعة',t:'مكية',a:11},{n:102,nm:'التكاثر',t:'مكية',a:8},{n:103,nm:'العصر',t:'مكية',a:3},{n:104,nm:'الهمزة',t:'مكية',a:9},{n:105,nm:'الفيل',t:'مكية',a:5},{n:106,nm:'قريش',t:'مكية',a:4},{n:107,nm:'الماعون',t:'مكية',a:7},{n:108,nm:'الكوثر',t:'مكية',a:3},{n:109,nm:'الكافرون',t:'مكية',a:6},{n:110,nm:'النصر',t:'مدنية',a:3},{n:111,nm:'المسد',t:'مكية',a:5},{n:112,nm:'الإخلاص',t:'مكية',a:4},{n:113,nm:'الفلق',t:'مكية',a:5},{n:114,nm:'الناس',t:'مكية',a:6}
+];
+
+// ══════════════════════════════════════
+//  COLOUR MAP
+// ══════════════════════════════════════
+const C={iz:'#1565c0',id:'#6a1b9a',iq:'#b71c1c',ix:'#e65100',md:'#1b5e20',ql:'#880e4f',gh:'#4a148c',tf:'#bf360c',ot:'#37474f'};
+const LEGEND=[{c:C.md,l:'المد'},{c:C.iz,l:'الإظهار / لام قمرية'},{c:C.id,l:'الإدغام'},{c:C.ix,l:'الإخفاء'},{c:C.iq,l:'الإقلاب / لام شمسية'},{c:C.gh,l:'الغنة'},{c:C.ql,l:'القلقلة'},{c:C.tf,l:'التفخيم'},{c:C.ot,l:'أحكام أخرى'}];
+
+// ══════════════════════════════════════
+//  ANNOTATED SURAHS
+// ══════════════════════════════════════
+const A={};
+// helpers
+const w=(t,r,c,nt='')=>({w:t,r,c,nt});
+const iz=(t,nt='')=>w(t,'إظهار',C.iz,nt);
+const id=(t,nt='')=>w(t,'إدغام',C.id,nt);
+const iq2=(t,nt='')=>w(t,'إقلاب',C.iq,nt);
+const ix=(t,nt='')=>w(t,'إخفاء',C.ix,nt);
+const md=(t,nt='')=>w(t,'مد',C.md,nt);
+const ql=(t,nt='')=>w(t,'قلقلة',C.ql,nt);
+const gh=(t,nt='')=>w(t,'غنة',C.gh,nt);
+const tf=(t,nt='')=>w(t,'تفخيم',C.tf,nt);
+const sh=(t,nt='')=>w(t,'لام شمسية',C.iq,nt);
+const qm=(t,nt='')=>w(t,'لام قمرية',C.iz,nt);
+const ot=(t,nt='')=>w(t,'',C.ot,nt);
+const v=(n,...ws)=>({n,ws});
+
+A[78]={nm:'النبأ',vs:[
+  v(1, gh('عَمَّ','غنة الميم المشددة'), md('يَتَسَاءَلُونَ','مد طبيعي')),
+  v(2, iz('عَنِ','العين حلقية - إظهار'), sh('النَّبَإِ','لام شمسية + غنة'), qm('الْعَظِيمِ','لام قمرية + مد')),
+  v(3, sh('الَّذِي','لام شمسية'), md('هُمْ',''), md('فِيهِ',''), md('مُخْتَلِفُونَ','مد طبيعي')),
+  v(4, md('كَلَّا',''), md('سَيَعْلَمُونَ','مد طبيعي')),
+  v(5, gh('ثُمَّ','غنة الميم المشددة'), md('كَلَّا',''), md('سَيَعْلَمُونَ','')),
+  v(6, md('أَلَمْ',''), ql('نَجْعَلِ','قلقلة الجيم - صغرى'), qm('الْأَرْضَ','لام قمرية'), md('مِهَادًا','مد')),
+  v(7, qm('وَالْجِبَالَ','لام قمرية'), md('أَوْتَادًا','مد')),
+  v(8, md('وَخَلَقْنَاكُمْ',''), md('أَزْوَاجًا','مد')),
+  v(9, md('وَجَعَلْنَا',''), md('نَوْمَكُمْ',''), md('سُبَاتًا','مد')),
+  v(10, md('وَجَعَلْنَا',''), sh('اللَّيْلَ','لام شمسية + لفظ الجلالة'), md('لِبَاسًا','مد')),
+  v(11, md('وَجَعَلْنَا',''), sh('النَّهَارَ','لام شمسية + غنة'), md('مَعَاشًا','مد')),
+  v(12, md('وَبَنَيْنَا',''), md('فَوْقَكُمْ',''), ix('سَبْعًا شِدَادًا','إخفاء التنوين عند الشين')),
+  v(13, md('وَجَعَلْنَا',''), tf('سِرَاجًا','راء مفخمة'), gh('وَهَّاجًا','غنة الهاء؟ لا - مد')),
+  v(14, ix('وَأَنزَلْنَا','إخفاء النون عند الزاي'), id('مِنَ',''), qm('الْمُعْصِرَاتِ','لام قمرية'), md('مَاءً','مد متصل - الهمزة بعد الألف'), gh('ثَجَّاجًا','غنة + مد')),
+  v(15, md('لِنُخْرِجَ',''), md('بِهِ',''), ix('حَبًّا','إخفاء التنوين عند الواو... وقف هنا'), md('وَنَبَاتًا','مد')),
+  v(16, id('وَجَنَّاتٍ','إدغام التنوين'), md('أَلْفَافًا','مد')),
+  v(17, gh('إِنَّ','غنة النون المشددة'), md('يَوْمَ',''), qm('الْفَصْلِ','لام قمرية'), md('كَانَ',''), md('مِيقَاتًا','مد')),
+  v(18, md('يَوْمَ',''), ix('يُنفَخُ','إخفاء النون عند الفاء'), md('فِي',''), tf('الصُّورِ','الصاد استعلاء + راء مفخمة'), md('فَتَأْتُونَ','مد'), md('أَفْوَاجًا','مد')),
+  v(19, md('وَفُتِحَتِ',''), sh('السَّمَاءُ','لام شمسية + مد متصل'), md('فَكَانَتْ',''), md('أَبْوَابًا','مد')),
+  v(20, md('وَسُيِّرَتِ',''), qm('الْجِبَالُ','لام قمرية'), md('فَكَانَتْ',''), tf('سَرَابًا','راء مفخمة + مد')),
+  v(21, gh('إِنَّ','غنة'), ql('جَهَنَّمَ','قلقلة الجيم - صغرى'), md('كَانَتْ',''), tf('مِرْصَادًا','راء مفخمة + الصاد استعلاء + مد')),
+  v(22, sh('لِلطَّاغِينَ','لام شمسية - الطاء'), md('مَآبًا','مد')),
+  v(23, md('لَابِثِينَ','مد'), md('فِيهَا',''), md('أَحْقَابًا','مد')),
+  v(24, md('لَّا',''), md('يَذُوقُونَ','مد'), md('فِيهَا',''), md('بَرْدًا',''), md('وَلَا',''), tf('شَرَابًا','مد')),
+  v(25, md('إِلَّا',''), md('حَمِيمًا','مد'), gh('وَغَسَّاقًا','غنة + مد')),
+  v(26, md('جَزَاءً','مد متصل - الهمزة'), md('وِفَاقًا','مد')),
+  v(27, gh('إِنَّهُمْ','غنة'), md('كَانُوا','مد'), md('لَا',''), md('يَرْجُونَ','راء مفخمة + مد'), md('حِسَابًا','مد')),
+  v(28, md('وَكَذَّبُوا',''), ql('بِآيَاتِنَا','قلقلة الباء - صغرى'), md('كِذَّابًا','مد')),
+  v(29, md('وَكُلَّ',''), ix('شَيْءٍ','إخفاء التنوين؟'), md('أَحْصَيْنَاهُ',''), md('كِتَابًا','مد')),
+  v(30, md('فَذُوقُوا','مد'), id('فَلَن نَّزِيدَكُمْ','إدغام النون في النون بغنة'), md('إِلَّا',''), md('عَذَابًا','مد')),
+  v(31, gh('إِنَّ','غنة'), qm('لِلْمُتَّقِينَ','لام قمرية + مد'), md('مَفَازًا','مد')),
+  v(32, md('حَدَائِقَ','مد'), md('وَأَعْنَابًا','مد')),
+  v(33, md('وَكَوَاعِبَ',''), md('أَتْرَابًا','مد')),
+  v(34, md('وَكَأْسًا',''), md('دِهَاقًا','مد')),
+  v(35, md('لَّا',''), md('يَسْمَعُونَ',''), md('فِيهَا',''), md('لَغْوًا',''), md('وَلَا',''), md('كِذَّابًا','مد')),
+  v(36, md('جَزَاءً','مد متصل'), id('مِّن رَّبِّكَ','إدغام بدون غنة + راء مفخمة'), md('عَطَاءً','مد متصل'), md('حِسَابًا','مد')),
+  v(37, tf('رَّبِّ','راء مفخمة'), sh('السَّمَاوَاتِ','لام شمسية + مد'), qm('وَالْأَرْضِ','لام قمرية'), tf('الرَّحْمَنِ','راء مفخمة'), md('لَا',''), md('يَمْلِكُونَ',''), ix('مِنْهُ','إخفاء النون عند الهاء؟ لا: الهاء حلقية = إظهار'), md('خِطَابًا','مد')),
+  v(38, md('يَوْمَ',''), md('يَقُومُ',''), sh('الرُّوحُ','لام شمسية + راء مضمومة مفخمة'), qm('وَالْمَلَائِكَةُ','لام قمرية + مد متصل'), tf('صَفًّا','الصاد استعلاء'), sh('لَّا يَتَكَلَّمُونَ',''), md('إِلَّا',''), id('مَنْ أَذِنَ','إظهار - الهمزة حلقية'), tf('الرَّحْمَنُ','راء مفخمة'), md('وَقَالَ',''), md('صَوَابًا','مد')),
+  v(39, sh('ذَلِكَ الْيَوْمُ',''), qm('الْحَقُّ','لام قمرية + قلقلة القاف'), id('فَمَن شَاءَ','إخفاء النون عند الشين'), ot('اتَّخَذَ',''), md('إِلَى',''), tf('رَبِّهِ','راء مفخمة'), md('مَآبًا','مد')),
+  v(40, gh('إِنَّا','غنة'), ix('أَنذَرْنَاكُمْ','إخفاء النون عند الذال'), md('عَذَابًا',''), md('قَرِيبًا','راء مفخمة + مد'), md('يَوْمَ',''), md('يَنظُرُ','راء مفخمة'), qm('الْمَرْءُ','لام قمرية'), md('مَا',''), md('قَدَّمَتْ',''), md('يَدَاهُ','مد'), md('وَيَقُولُ','مد'), qm('الْكَافِرُ','لام قمرية + راء مفخمة'), md('يَا',''), md('لَيْتَنِي',''), md('كُنتُ',''), md('تُرَابًا','مد'))
+]};
+A[79]={nm:'النازعات',vs:[
+  v(1, sh('وَالنَّازِعَاتِ','لام شمسية + غنة + مد'), md('غَرْقًا','راء مفخمة')),
+  v(2, sh('وَالنَّاشِطَاتِ','لام شمسية + غنة + مد'), md('نَشْطًا','')),
+  v(3, sh('وَالسَّابِحَاتِ','لام شمسية + مد'), md('سَبْحًا','')),
+  v(4, id('فَالسَّابِقَاتِ',''), md('سَبْقًا','')),
+  v(5, id('فَالْمُدَبِّرَاتِ','لام قمرية'), md('أَمْرًا','راء مفخمة')),
+  v(6, md('يَوْمَ',''), md('تَرْجُفُ','راء مفخمة'), tf('الرَّاجِفَةُ','راء مفخمة')),
+  v(7, md('تَتْبَعُهَا',''), tf('الرَّادِفَةُ','راء مفخمة')),
+  v(8, md('قُلُوبٌ',''), md('يَوْمَئِذٍ',''), md('وَاجِفَةٌ','مد')),
+  v(9, md('أَبْصَارُهَا','مد'), md('خَاشِعَةٌ','مد')),
+  v(10, md('يَقُولُونَ','مد'), md('أَإِنَّا','مد'), md('لَمَرْدُودُونَ','راء مفخمة + مد')),
+  v(11, md('أَإِذَا','مد'), md('كُنَّا',''), md('عِظَامًا','مد'), md('نَّخِرَةً','راء مفخمة + مد')),
+  v(12, md('قَالُوا','مد'), md('تِلْكَ',''), md('إِذًا',''), md('كَرَّةٌ','راء مفخمة + مد'), md('خَاسِرَةٌ','راء مفخمة + مد')),
+  v(13, md('فَإِنَّمَا',''), md('هِيَ',''), md('زَجْرَةٌ','راء مفخمة'), md('وَاحِدَةٌ','مد')),
+  v(14, md('فَإِذَا',''), md('هُمْ',''), md('بِالسَّاهِرَةِ','لام شمسية + راء مفخمة')),
+  v(15, md('هَلْ',''), md('أَتَاكَ','مد'), md('حَدِيثُ',''), md('مُوسَى','مد')),
+  v(16, md('إِذْ',''), md('نَادَاهُ','مد'), tf('رَبُّهُ','راء مفخمة'), ql('بِالْوَادِ','لام قمرية + قلقلة الدال - صغرى'), qm('الْمُقَدَّسِ','لام قمرية'), md('طُوًى','مد')),
+  v(17, ot('اذْهَبْ',''), md('إِلَى',''), tf('فِرْعَوْنَ','راء مفخمة'), gh('إِنَّهُ','غنة'), md('طَغَى','')),
+  v(18, md('فَقُلْ',''), md('هَلْ',''), md('لَكَ',''), md('إِلَى',''), md('أَن',''), md('تَزَكَّى','')),
+  v(19, md('وَأَهْدِيَكَ',''), md('إِلَى',''), tf('رَبِّكَ','راء مفخمة'), md('فَتَخْشَى','')),
+  v(20, md('فَأَرَاهُ',''), qm('الْآيَةَ','لام قمرية + مد'), qm('الْكُبْرَى','لام قمرية + مد')),
+  v(21, md('فَكَذَّبَ',''), md('وَعَصَى','')),
+  v(22, gh('ثُمَّ','غنة'), md('أَدْبَرَ',''), md('يَسْعَى','')),
+  v(23, md('فَحَشَرَ',''), md('فَنَادَى','مد')),
+  v(24, ot('فَقَالَ',''), md('أَنَا',''), tf('رَبُّكُمُ','راء مفخمة'), qm('الْأَعْلَى','لام قمرية + مد')),
+  v(25, md('فَأَخَذَهُ',''), tf('اللَّهُ','لفظ الجلالة'), md('نَكَالَ',''), qm('الْآخِرَةِ','لام قمرية + مد'), qm('وَالْأُولَى','لام قمرية + مد')),
+  v(26, gh('إِنَّ','غنة'), md('فِي',''), md('ذَلِكَ',''), md('لَعِبْرَةً','مد'), id('لِّمَن يَخْشَى','إدغام النون في الياء بغنة')),
+  v(27, md('أَأَنتُمْ',''), md('أَشَدُّ',''), md('خَلْقًا',''), md('أَمِ',''), sh('السَّمَاءُ','لام شمسية + مد متصل'), md('بَنَاهَا','')),
+  v(28, md('رَفَعَ','راء مفخمة'), md('سَمْكَهَا',''), md('فَسَوَّاهَا','')),
+  v(29, md('وَأَغْطَشَ',''), md('لَيْلَهَا',''), md('وَأَخْرَجَ',''), md('ضُحَاهَا','مد')),
+  v(30, qm('وَالْأَرْضَ','لام قمرية'), md('بَعْدَ',''), md('ذَلِكَ',''), md('دَحَاهَا','مد')),
+  v(31, md('أَخْرَجَ',''), md('مِنْهَا',''), md('مَاءَهَا','مد متصل'), md('وَمَرْعَاهَا','مد')),
+  v(32, qm('وَالْجِبَالَ','لام قمرية'), md('أَرْسَاهَا','راء مفخمة')),
+  v(33, md('مَتَاعًا','مد'), md('لَّكُمْ',''), md('وَلِأَنْعَامِكُمْ','مد')),
+  v(34, md('فَإِذَا',''), md('جَاءَتِ','مد متصل'), sh('الطَّامَّةُ','لام شمسية + الطاء استعلاء'), qm('الْكُبْرَى','لام قمرية + مد')),
+  v(35, md('يَوْمَ',''), md('يَتَذَكَّرُ','راء مفخمة'), qm('الْإِنسَانُ','لام قمرية'), md('مَا',''), md('سَعَى','')),
+  v(36, md('وَبُرِّزَتِ',''), qm('الْجَحِيمُ','لام قمرية + مد'), id('لِمَن يَرَى','إدغام في الياء')),
+  v(37, md('فَأَمَّا',''), id('مَن طَغَى','إخفاء النون عند الطاء')),
+  v(38, md('وَآثَرَ','مد بدل'), qm('الْحَيَاةَ','لام قمرية + مد'), sh('الدُّنْيَا','لام شمسية + مد')),
+  v(39, gh('فَإِنَّ','غنة'), qm('الْجَحِيمَ','لام قمرية + مد'), md('هِيَ',''), qm('الْمَأْوَى','لام قمرية + مد')),
+  v(40, md('وَأَمَّا',''), id('مَنْ خَافَ','إخفاء النون عند الخاء'), md('مَقَامَ',''), tf('رَبِّهِ','راء مفخمة'), md('وَنَهَى',''), sh('النَّفْسَ','لام شمسية + غنة'), iz('عَنِ','العين حلقية - إظهار'), md('الْهَوَى','')),
+  v(41, gh('فَإِنَّ','غنة'), qm('الْجَنَّةَ','لام قمرية'), md('هِيَ',''), qm('الْمَأْوَى','لام قمرية + مد')),
+  v(42, md('يَسْأَلُونَكَ',''), iz('عَنِ',''), sh('السَّاعَةِ','لام شمسية + مد'), md('أَيَّانَ','مد'), md('مُرْسَاهَا','راء مفخمة')),
+  v(43, md('فِيمَ',''), md('أَنتَ',''), id('مِن ذِكْرَاهَا','إخفاء النون عند الذال')),
+  v(44, md('إِلَى',''), tf('رَبِّكَ','راء مفخمة'), md('مُنتَهَاهَا','مد')),
+  v(45, gh('إِنَّمَا','غنة'), md('أَنتَ',''), md('مُنذِرُ',''), id('مَن يَخْشَاهَا','إدغام في الياء')),
+  v(46, md('كَأَنَّهُمْ',''), md('يَوْمَ',''), md('يَرَوْنَهَا','راء مفخمة + مد'), md('لَمْ',''), md('يَلْبَثُوا',''), md('إِلَّا',''), md('عَشِيَّةً','مد'), md('أَوْ',''), md('ضُحَاهَا','مد'))
+]};
+A[80]={nm:'عبس',vs:[
+  v(1, ot('عَبَسَ',''), md('وَتَوَلَّى','مد')),
+  v(2, md('أَن',''), md('جَاءَهُ','مد متصل'), qm('الْأَعْمَى','لام قمرية + مد')),
+  v(3, md('وَمَا',''), md('يُدْرِيكَ','راء مفخمة'), md('لَعَلَّهُ','مد')),
+  v(4, md('يَزَّكَّى','مد')),
+  v(5, md('أَوْ',''), md('يَذَّكَّرُ','راء مفخمة'), md('فَتَنفَعَهُ',''), sh('الذِّكْرَى','لام شمسية + مد')),
+  v(6, md('أَمَّا',''), id('مَنِ اسْتَغْنَى','إدغام التنوين في الهمزة؟ لا: إظهار')),
+  v(7, md('فَأَنتَ',''), md('لَهُ',''), md('تَصَدَّى','مد')),
+  v(8, md('وَمَا',''), md('عَلَيْكَ',''), md('أَلَّا',''), md('يَزَّكَّى','')),
+  v(9, md('وَأَمَّا',''), id('مَن جَاءَكَ','إخفاء النون عند الجيم')),
+  v(10, md('وَهُوَ',''), md('يَخْشَى','')),
+  v(11, md('فَأَنتَ',''), iz('عَنْهُ','إظهار النون عند الهاء'), md('تَلَهَّى','مد')),
+  v(12, md('كَلَّا',''), gh('إِنَّهَا','غنة'), md('تَذْكِرَةٌ','راء مفخمة + مد')),
+  v(13, id('فَمَن شَاءَ','إخفاء النون عند الشين'), md('ذَكَرَهُ','')),
+  v(14, md('فِي',''), md('صُحُفٍ',''), md('مُّكَرَّمَةٍ','راء مفخمة + مد')),
+  v(15, md('مَرْفُوعَةٍ','راء مفخمة + مد'), md('مُّطَهَّرَةٍ','مد')),
+  v(16, ql('بِأَيْدِي','قلقلة الدال - صغرى'), md('سَفَرَةٍ','راء مفخمة')),
+  v(17, md('كِرَامٍ','راء مفخمة'), md('بَرَرَةٍ','راء مفخمة')),
+  v(18, ot('قُتِلَ',''), qm('الْإِنسَانُ','لام قمرية'), md('مَا',''), md('أَكْفَرَهُ','راء مفخمة')),
+  v(19, id('مِن نُّطْفَةٍ','إدغام النون في النون بغنة'), md('خَلَقَهُ',''), md('فَقَدَّرَهُ','راء مفخمة')),
+  v(20, gh('ثُمَّ','غنة'), sh('السَّبِيلَ','لام شمسية'), md('يَسَّرَهُ','راء مفخمة')),
+  v(21, gh('ثُمَّ','غنة'), md('أَمَاتَهُ','مد'), md('فَأَقْبَرَهُ','راء مفخمة')),
+  v(22, gh('ثُمَّ','غنة'), md('إِذَا',''), md('شَاءَ','مد متصل'), md('أَنشَرَهُ','راء مفخمة')),
+  v(23, md('كَلَّا',''), md('لَمَّا',''), md('يَقْضِ',''), md('مَا',''), tf('أَمَرَهُ','راء مفخمة')),
+  v(24, md('فَلْيَنظُرِ',''), qm('الْإِنسَانُ','لام قمرية'), md('إِلَى',''), md('طَعَامِهِ','')),
+  v(25, gh('أَنَّا','غنة'), md('صَبَبْنَا',''), qm('الْمَاءَ','لام قمرية + مد متصل'), md('صَبًّا','')),
+  v(26, gh('ثُمَّ','غنة'), md('شَقَقْنَا',''), qm('الْأَرْضَ','لام قمرية'), md('شَقًّا','')),
+  v(27, md('فَأَنبَتْنَا',''), md('فِيهَا',''), md('حَبًّا','')),
+  v(28, md('وَعِنَبًا',''), md('وَقَضْبًا','')),
+  v(29, md('وَزَيْتُونًا','مد'), md('وَنَخْلًا','')),
+  v(30, md('وَحَدَائِقَ','مد'), md('غُلْبًا','')),
+  v(31, md('وَفَاكِهَةً','مد'), md('وَأَبًّا','')),
+  v(32, md('مَّتَاعًا','مد'), md('لَّكُمْ',''), md('وَلِأَنْعَامِكُمْ','مد')),
+  v(33, md('فَإِذَا',''), md('جَاءَتِ','مد متصل'), tf('الصَّاخَّةُ','الصاد استعلاء')),
+  v(34, md('يَوْمَ',''), md('يَفِرُّ','راء مفخمة مشددة'), qm('الْمَرْءُ','لام قمرية'), id('مِنْ أَخِيهِ','إظهار - الهمزة حلقية')),
+  v(35, md('وَأُمِّهِ',''), md('وَأَبِيهِ','مد')),
+  v(36, md('وَصَاحِبَتِهِ',''), md('وَبَنِيهِ','مد')),
+  v(37, md('لِكُلِّ',''), md('امْرِئٍ',''), id('مِّنْهُمْ','إظهار - الهاء حلقية'), md('يَوْمَئِذٍ',''), md('شَأْنٌ',''), md('يُغْنِيهِ','مد')),
+  v(38, md('وُجُوهٌ',''), md('يَوْمَئِذٍ',''), md('مُّسْفِرَةٌ','راء مفخمة + مد')),
+  v(39, md('ضَاحِكَةٌ','مد'), md('مُّسْتَبْشِرَةٌ','راء مفخمة + مد')),
+  v(40, md('وَوُجُوهٌ',''), md('يَوْمَئِذٍ',''), md('عَلَيْهَا',''), md('غَبَرَةٌ','راء مفخمة + مد')),
+  v(41, md('تَرْهَقُهَا','راء مفخمة'), md('قَتَرَةٌ','راء مفخمة + مد')),
+  v(42, md('أُولَئِكَ','مد'), md('هُمُ',''), qm('الْكَفَرَةُ','لام قمرية + راء مفخمة'), qm('الْفَجَرَةُ','لام قمرية + راء مفخمة'))
+]};
+A[81]={nm:'التكوير',vs:[
+  v(1, md('إِذَا',''), sh('الشَّمْسُ','لام شمسية'), md('كُوِّرَتْ','راء مفخمة')),
+  v(2, md('وَإِذَا',''), sh('النُّجُومُ','لام شمسية + غنة'), md('انكَدَرَتْ','راء مفخمة')),
+  v(3, md('وَإِذَا',''), qm('الْجِبَالُ','لام قمرية'), md('سُيِّرَتْ','راء مفخمة')),
+  v(4, md('وَإِذَا',''), qm('الْعِشَارُ','لام قمرية + مد'), md('عُطِّلَتْ','')),
+  v(5, md('وَإِذَا',''), qm('الْوُحُوشُ','لام قمرية'), md('حُشِرَتْ','راء مفخمة')),
+  v(6, md('وَإِذَا',''), qm('الْبِحَارُ','لام قمرية + مد'), md('سُجِّرَتْ','راء مفخمة')),
+  v(7, md('وَإِذَا',''), sh('النُّفُوسُ','لام شمسية + غنة'), md('زُوِّجَتْ','')),
+  v(8, md('وَإِذَا',''), qm('الْمَوْءُودَةُ','لام قمرية'), md('سُئِلَتْ','')),
+  v(9, ql('بِأَيِّ','قلقلة الباء'), iz('ذَنبٍ','إظهار التنوين'), md('قُتِلَتْ','')),
+  v(10, md('وَإِذَا',''), tf('الصُّحُفُ','الصاد استعلاء'), md('نُشِرَتْ','راء مفخمة')),
+  v(11, md('وَإِذَا',''), sh('السَّمَاءُ','لام شمسية + مد متصل'), md('كُشِطَتْ','')),
+  v(12, md('وَإِذَا',''), qm('الْجَحِيمُ','لام قمرية + مد'), md('سُعِّرَتْ','راء مفخمة')),
+  v(13, md('وَإِذَا',''), qm('الْجَنَّةُ','لام قمرية'), md('أُزْلِفَتْ','')),
+  v(14, md('عَلِمَتْ',''), md('نَفْسٌ',''), md('مَّا',''), md('أَحْضَرَتْ','راء مفخمة')),
+  v(15, md('فَلَا',''), md('أُقْسِمُ',''), ql('بِالْخُنَّسِ','لام قمرية + قلقلة الباء')),
+  v(16, qm('الْجَوَارِ','لام قمرية + راء مفخمة'), qm('الْكُنَّسِ','لام قمرية')),
+  v(17, sh('وَاللَّيْلِ','لام شمسية'), md('إِذَا',''), md('عَسْعَسَ','')),
+  v(18, sh('وَالصُّبْحِ','لام شمسية + الصاد استعلاء'), md('إِذَا',''), md('تَنَفَّسَ','')),
+  v(19, gh('إِنَّهُ','غنة'), md('لَقَوْلُ','مد'), tf('رَسُولٍ','راء مفخمة + مد'), md('كَرِيمٍ','راء مفخمة + مد')),
+  v(20, id('ذِي قُوَّةٍ',''), iz('عِندَ',''), id('ذِي الْعَرْشِ',''), md('مَكِينٍ','مد')),
+  v(21, md('مُّطَاعٍ','مد'), gh('ثَمَّ','غنة'), md('أَمِينٍ','مد')),
+  v(22, md('وَمَا',''), tf('صَاحِبُكُم','الصاد استعلاء'), ql('بِمَجْنُونٍ','قلقلة الباء + مد')),
+  v(23, md('وَلَقَدْ',''), md('رَآهُ','راء مفخمة + مد متصل'), ql('بِالْأُفُقِ','قلقلة القاف'), qm('الْمُبِينِ','لام قمرية + مد')),
+  v(24, md('وَمَا',''), md('هُوَ',''), md('عَلَى',''), qm('الْغَيْبِ','لام قمرية'), ql('بِضَنِينٍ','قلقلة الباء + مد')),
+  v(25, md('وَمَا',''), md('هُوَ',''), ql('بِقَوْلِ','قلقلة الباء'), md('شَيْطَانٍ','مد'), tf('رَّجِيمٍ','راء مفخمة + مد')),
+  v(26, md('فَأَيْنَ',''), md('تَذْهَبُونَ','مد')),
+  v(27, md('إِنْ',''), md('هُوَ',''), md('إِلَّا',''), md('ذِكْرٌ',''), qm('لِّلْعَالَمِينَ','لام قمرية + مد')),
+  v(28, id('لِمَن شَاءَ','إخفاء'), id('مِنكُمْ','إخفاء النون عند الكاف'), md('أَن',''), md('يَسْتَقِيمَ','مد')),
+  v(29, md('وَمَا',''), md('تَشَاءُونَ','مد متصل'), md('إِلَّا',''), md('أَن',''), md('يَشَاءَ','مد متصل'), tf('اللَّهُ','لفظ الجلالة'), tf('رَبُّ','راء مفخمة'), qm('الْعَالَمِينَ','لام قمرية + مد'))
+]};
+A[82]={nm:'الانفطار',vs:[
+  v(1, md('إِذَا',''), sh('السَّمَاءُ','لام شمسية + مد متصل'), md('انفَطَرَتْ','راء مفخمة')),
+  v(2, md('وَإِذَا',''), qm('الْكَوَاكِبُ','لام قمرية'), md('انتَثَرَتْ','راء مفخمة')),
+  v(3, md('وَإِذَا',''), qm('الْبِحَارُ','لام قمرية + مد'), md('فُجِّرَتْ','راء مفخمة')),
+  v(4, md('وَإِذَا',''), qm('الْقُبُورُ','لام قمرية + مد'), md('بُعْثِرَتْ','راء مفخمة')),
+  v(5, md('عَلِمَتْ',''), md('نَفْسٌ',''), md('مَّا',''), md('قَدَّمَتْ',''), md('وَأَخَّرَتْ','راء مفخمة')),
+  v(6, md('يَا',''), md('أَيُّهَا',''), qm('الْإِنسَانُ','لام قمرية'), md('مَا',''), tf('غَرَّكَ','غين استعلاء + راء مفخمة'), ql('بِرَبِّكَ','قلقلة الباء + راء مفخمة'), qm('الْكَرِيمِ','لام قمرية + راء مفخمة + مد')),
+  v(7, sh('الَّذِي','لام شمسية'), md('خَلَقَكَ',''), md('فَسَوَّاكَ',''), md('فَعَدَلَكَ','')),
+  v(8, md('فِي',''), md('أَيِّ',''), md('صُورَةٍ','راء مفخمة + مد'), md('مَّا',''), md('شَاءَ','مد متصل'), md('رَكَّبَكَ','راء مفخمة')),
+  v(9, md('كَلَّا',''), ql('بَلْ',''), md('تُكَذِّبُونَ',''), sh('بِالدِّينِ','لام شمسية + مد')),
+  v(10, md('وَإِنَّ',''), md('عَلَيْكُمْ',''), md('لَحَافِظِينَ','مد')),
+  v(11, md('كِرَامًا','راء مفخمة + مد'), md('كَاتِبِينَ','مد')),
+  v(12, md('يَعْلَمُونَ',''), md('مَا',''), md('تَفْعَلُونَ','مد')),
+  v(13, gh('إِنَّ','غنة'), qm('الْأَبْرَارَ','لام قمرية + راء مفخمة'), md('لَفِي',''), md('نَعِيمٍ','مد')),
+  v(14, gh('وَإِنَّ','غنة'), qm('الْفُجَّارَ','لام قمرية + راء مفخمة'), md('لَفِي',''), md('جَحِيمٍ','مد')),
+  v(15, md('يَصْلَوْنَهَا',''), md('يَوْمَ',''), sh('الدِّينِ','لام شمسية + مد')),
+  v(16, md('وَمَا',''), md('هُمْ',''), iz('عَنْهَا','إظهار النون عند الهاء'), md('بِغَائِبِينَ','مد')),
+  v(17, md('وَمَا',''), md('أَدْرَاكَ','مد'), md('مَا',''), md('يَوْمُ',''), sh('الدِّينِ','لام شمسية + مد')),
+  v(18, gh('ثُمَّ','غنة'), md('مَا',''), md('أَدْرَاكَ','مد'), md('مَا',''), md('يَوْمُ',''), sh('الدِّينِ','لام شمسية + مد')),
+  v(19, md('يَوْمَ',''), md('لَا',''), md('تَمْلِكُ',''), md('نَفْسٌ',''), id('لِنَفْسٍ',''), md('شَيْئًا','مد'), qm('وَالْأَمْرُ','لام قمرية'), md('يَوْمَئِذٍ',''), tf('لِلَّهِ','لفظ الجلالة + راء مفخمة'))
+]};
+A[83]={nm:'المطففين',vs:[
+  v(1, md('وَيْلٌ',''), qm('لِّلْمُطَفِّفِينَ','لام قمرية + مد')),
+  v(2, sh('الَّذِينَ','لام شمسية'), md('إِذَا',''), qm('اكْتَالُوا',''), md('عَلَى',''), sh('النَّاسِ','لام شمسية + غنة'), md('يَسْتَوْفُونَ','مد')),
+  v(3, md('وَإِذَا',''), md('كَالُوهُمْ',''), md('أَو',''), md('وَّزَنُوهُمْ',''), md('يُخْسِرُونَ','راء مفخمة + مد')),
+  v(4, md('أَلَا',''), md('يَظُنُّ',''), md('أُولَئِكَ','مد'), md('أَنَّهُم',''), md('مَّبْعُوثُونَ','مد')),
+  v(5, md('لِيَوْمٍ',''), md('عَظِيمٍ','مد')),
+  v(6, md('يَوْمَ',''), md('يَقُومُ','مد'), sh('النَّاسُ','لام شمسية + غنة'), tf('لِرَبِّ','راء مفخمة'), qm('الْعَالَمِينَ','لام قمرية + مد')),
+  v(7, md('كَلَّا',''), gh('إِنَّ','غنة'), md('كِتَابَ',''), qm('الْفُجَّارِ','لام قمرية + راء مفخمة'), md('لَفِي',''), md('سِجِّينٍ','مد')),
+  v(8, md('وَمَا',''), md('أَدْرَاكَ','مد'), md('مَا',''), md('سِجِّينٌ','')),
+  v(9, md('كِتَابٌ',''), md('مَّرْقُومٌ','راء مفخمة + مد')),
+  v(10, md('وَيْلٌ',''), md('يَوْمَئِذٍ',''), qm('لِّلْمُكَذِّبِينَ','لام قمرية + مد')),
+  v(11, sh('الَّذِينَ','لام شمسية'), md('يُكَذِّبُونَ','مد'), ql('بِيَوْمِ','قلقلة الباء'), sh('الدِّينِ','لام شمسية + مد')),
+  v(12, md('وَمَا',''), md('يُكَذِّبُ',''), ql('بِهِ','قلقلة الباء'), md('إِلَّا',''), md('كُلُّ',''), md('مُعْتَدٍ',''), md('أَثِيمٍ','مد')),
+  v(13, md('إِذَا',''), md('تُتْلَى','مد'), md('عَلَيْهِ',''), md('آيَاتُنَا','مد بدل'), md('قَالَ',''), md('أَسَاطِيرُ','مد'), qm('الْأَوَّلِينَ','لام قمرية + مد')),
+  v(14, md('كَلَّا',''), ql('بَلْ',''), tf('رَانَ','راء مفخمة'), md('عَلَى',''), md('قُلُوبِهِم',''), md('مَّا',''), md('كَانُوا','مد'), md('يَكْسِبُونَ','مد')),
+  v(15, md('كَلَّا',''), gh('إِنَّهُمْ','غنة'), iz('عَن',''), tf('رَبِّهِمْ','راء مفخمة'), md('يَوْمَئِذٍ',''), qm('لَّمَحْجُوبُونَ','لام قمرية + مد')),
+  v(16, gh('ثُمَّ','غنة'), gh('إِنَّهُمْ','غنة'), md('لَصَالُوا','مد'), qm('الْجَحِيمِ','لام قمرية + مد')),
+  v(17, gh('ثُمَّ','غنة'), md('يُقَالُ','مد'), md('هَذَا',''), sh('الَّذِي','لام شمسية'), md('كُنتُم',''), ql('بِهِ','قلقلة الباء'), md('تُكَذِّبُونَ','مد')),
+  v(18, md('كَلَّا',''), gh('إِنَّ','غنة'), md('كِتَابَ',''), qm('الْأَبْرَارِ','لام قمرية + راء مفخمة'), md('لَفِي',''), md('عِلِّيِّينَ','مد')),
+  v(19, md('وَمَا',''), md('أَدْرَاكَ','مد'), md('مَا',''), md('عِلِّيُّونَ','')),
+  v(20, md('كِتَابٌ',''), md('مَّرْقُومٌ','راء مفخمة + مد')),
+  v(21, md('يَشْهَدُهُ',''), qm('الْمُقَرَّبُونَ','لام قمرية + راء مفخمة + مد')),
+  v(22, gh('إِنَّ','غنة'), qm('الْأَبْرَارَ','لام قمرية + راء مفخمة'), md('لَفِي',''), md('نَعِيمٍ','مد')),
+  v(23, md('عَلَى',''), qm('الْأَرَائِكِ','لام قمرية + مد متصل'), md('يَنظُرُونَ','راء مفخمة + مد')),
+  v(24, md('تَعْرِفُ','راء مفخمة'), md('فِي',''), md('وُجُوهِهِمْ',''), md('نَضْرَةَ','راء مفخمة'), sh('النَّعِيمِ','لام شمسية + غنة + مد')),
+  v(25, md('يُسْقَوْنَ','مد'), id('مِن رَّحِيقٍ','إدغام بدون غنة + راء مفخمة'), md('مَّخْتُومٍ','مد')),
+  v(26, md('خِتَامُهُ','مد'), md('مِسْكٌ',''), md('وَفِي',''), md('ذَلِكَ',''), id('فَلْيَتَنَافَسِ الْمُتَنَافِسُونَ','إدغام'), md('الْمُتَنَافِسُونَ','مد')),
+  v(27, md('وَمِزَاجُهُ',''), id('مِن تَسْنِيمٍ','إخفاء النون عند التاء')),
+  v(28, md('عَيْنًا','مد'), md('يَشْرَبُ',''), md('بِهَا',''), qm('الْمُقَرَّبُونَ','لام قمرية + راء مفخمة + مد')),
+  v(29, gh('إِنَّ','غنة'), sh('الَّذِينَ','لام شمسية'), md('أَجْرَمُوا','راء مفخمة'), md('كَانُوا','مد'), id('مِنَ الَّذِينَ',''), md('آمَنُوا','مد بدل'), md('يَضْحَكُونَ','مد')),
+  v(30, md('وَإِذَا',''), md('مَرُّوا','راء مفخمة مشددة'), ql('بِهِمُ','قلقلة الباء'), md('يَتَغَامَزُونَ','مد')),
+  v(31, md('وَإِذَا',''), qm('انقَلَبُوا',''), md('إِلَى',''), md('أَهْلِهِمُ',''), qm('انقَلَبُوا',''), md('فَكِهِينَ','مد')),
+  v(32, md('وَإِذَا',''), md('رَأَوْهُمْ','راء مفخمة'), md('قَالُوا','مد'), gh('إِنَّ','غنة'), md('هَؤُلَاءِ','مد متصل'), md('لَضَالُّونَ','مد')),
+  v(33, md('وَمَا',''), md('أُرْسِلُوا','راء مفخمة'), md('عَلَيْهِمْ',''), md('حَافِظِينَ','مد')),
+  v(34, md('فَالْيَوْمَ','مد'), sh('الَّذِينَ','لام شمسية'), md('آمَنُوا','مد بدل'), id('مِنَ الْكُفَّارِ','لام قمرية + راء مفخمة'), md('يَضْحَكُونَ','مد')),
+  v(35, md('عَلَى',''), qm('الْأَرَائِكِ','لام قمرية + مد متصل'), md('يَنظُرُونَ','راء مفخمة + مد')),
+  v(36, md('هَلْ',''), md('ثُوِّبَ',''), qm('الْكُفَّارُ','لام قمرية + راء مفخمة'), md('مَا',''), md('كَانُوا','مد'), md('يَفْعَلُونَ','مد'))
+]};
+A[84]={nm:'الانشقاق',vs:[
+  v(1, md('إِذَا',''), sh('السَّمَاءُ','لام شمسية + مد متصل'), md('انشَقَّتْ','')),
+  v(2, md('وَأَذِنَتْ',''), tf('لِرَبِّهَا','راء مفخمة'), md('وَحُقَّتْ','')),
+  v(3, md('وَإِذَا',''), qm('الْأَرْضُ','لام قمرية'), md('مُدَّتْ','')),
+  v(4, md('وَأَلْقَتْ',''), md('مَا',''), md('فِيهَا',''), md('وَتَخَلَّتْ','')),
+  v(5, md('وَأَذِنَتْ',''), tf('لِرَبِّهَا','راء مفخمة'), md('وَحُقَّتْ','')),
+  v(6, md('يَا',''), md('أَيُّهَا',''), qm('الْإِنسَانُ','لام قمرية'), gh('إِنَّكَ','غنة'), md('كَادِحٌ','مد'), md('إِلَى',''), tf('رَبِّكَ','راء مفخمة'), md('كَدْحًا',''), md('فَمُلَاقِيهِ','مد')),
+  v(7, md('فَأَمَّا',''), id('مَنْ أُوتِيَ','إظهار - الهمزة حلقية'), md('كِتَابَهُ',''), ql('بِيَمِينِهِ','قلقلة الباء + مد')),
+  v(8, md('فَسَوْفَ',''), md('يُحَاسَبُ','مد'), md('حِسَابًا','مد'), md('يَسِيرًا','راء مفخمة + مد')),
+  v(9, md('وَيَنقَلِبُ',''), md('إِلَى',''), md('أَهْلِهِ',''), md('مَسْرُورًا','راء مفخمة + مد')),
+  v(10, md('وَأَمَّا',''), id('مَنْ أُوتِيَ','إظهار'), md('كِتَابَهُ',''), md('وَرَاءَ','راء مفخمة + مد متصل'), md('ظَهْرِهِ','راء مفخمة')),
+  v(11, md('فَسَوْفَ',''), md('يَدْعُو','مد'), md('ثُبُورًا','مد')),
+  v(12, md('وَيَصْلَى',''), md('سَعِيرًا','راء مفخمة + مد')),
+  v(13, gh('إِنَّهُ','غنة'), md('كَانَ',''), md('فِي',''), md('أَهْلِهِ',''), md('مَسْرُورًا','راء مفخمة + مد')),
+  v(14, gh('إِنَّهُ','غنة'), md('ظَنَّ',''), md('أَن',''), id('لَّن يَحُورَ','إدغام النون في الياء'), md('يَحُورَ','راء مفخمة')),
+  v(15, md('بَلَى','مد'), gh('إِنَّ','غنة'), tf('رَبَّهُ','راء مفخمة'), md('كَانَ',''), ql('بِهِ','قلقلة الباء'), md('بَصِيرًا','مد')),
+  v(16, md('فَلَا',''), md('أُقْسِمُ',''), ql('بِالشَّفَقِ','قلقلة الباء + لام شمسية')),
+  v(17, sh('وَاللَّيْلِ','لام شمسية'), md('وَمَا',''), md('وَسَقَ','')),
+  v(18, qm('وَالْقَمَرِ','لام قمرية + راء مفخمة'), md('إِذَا',''), md('اتَّسَقَ','')),
+  v(19, md('لَتَرْكَبُنَّ','راء مفخمة'), md('طَبَقًا',''), iz('عَن طَبَقٍ','إخفاء النون عند الطاء')),
+  v(20, md('فَمَا',''), md('لَهُمْ',''), md('لَا',''), md('يُؤْمِنُونَ','مد')),
+  v(21, md('وَإِذَا',''), md('قُرِئَ','راء مفخمة'), md('عَلَيْهِمُ',''), qm('الْقُرْآنُ','لام قمرية + مد'), md('لَا',''), md('يَسْجُدُونَ','مد')),
+  v(22, ql('بَلِ',''), sh('الَّذِينَ','لام شمسية'), md('كَفَرُوا','راء مفخمة'), md('يُكَذِّبُونَ','مد')),
+  v(23, md('وَاللَّهُ','لفظ الجلالة'), md('أَعْلَمُ',''), ql('بِمَا','قلقلة الباء'), md('يُوعُونَ','مد')),
+  v(24, md('فَبَشِّرْهُم','راء مفخمة'), ql('بِعَذَابٍ','قلقلة الباء'), md('أَلِيمٍ','مد')),
+  v(25, md('إِلَّا',''), sh('الَّذِينَ','لام شمسية'), md('آمَنُوا','مد بدل'), md('وَعَمِلُوا',''), tf('الصَّالِحَاتِ','الصاد استعلاء'), md('لَهُمْ',''), md('أَجْرٌ',''), tf('غَيْرُ','الغين استعلاء'), md('مَمْنُونٍ','مد'))
+]};
+A[85]={nm:'البروج',vs:[
+  v(1, sh('وَالسَّمَاءِ','لام شمسية + مد متصل'), id('ذَاتِ',''), qm('الْبُرُوجِ','لام قمرية + مد')),
+  v(2, qm('وَالْيَوْمِ','لام قمرية'), qm('الْمَوْعُودِ','لام قمرية + مد')),
+  v(3, md('وَشَاهِدٍ','مد'), md('وَمَشْهُودٍ','مد')),
+  v(4, ot('قُتِلَ',''), md('أَصْحَابُ',''), qm('الْأُخْدُودِ','لام قمرية + مد')),
+  v(5, sh('النَّارِ','لام شمسية + غنة + راء مفخمة'), id('ذَاتِ',''), md('الْوَقُودِ','مد')),
+  v(6, md('إِذْ',''), md('هُمْ',''), md('عَلَيْهَا',''), md('قُعُودٌ','')),
+  v(7, md('وَهُمْ',''), md('عَلَى',''), md('مَا',''), md('يَفْعَلُونَ','مد'), ql('بِالْمُؤْمِنِينَ','قلقلة الباء + لام قمرية + مد'), md('شُهُودٌ','مد')),
+  v(8, md('وَمَا',''), md('نَقَمُوا',''), id('مِنْهُمْ','إظهار - الهاء حلقية'), md('إِلَّا',''), md('أَن',''), md('يُؤْمِنُوا','مد'), ql('بِاللَّهِ','قلقلة الباء + لفظ الجلالة'), qm('الْعَزِيزِ','لام قمرية + مد'), qm('الْحَمِيدِ','لام قمرية + مد')),
+  v(9, sh('الَّذِي','لام شمسية'), md('لَهُ',''), md('مُلْكُ',''), sh('السَّمَاوَاتِ','لام شمسية + مد'), qm('وَالْأَرْضِ','لام قمرية'), md('وَاللَّهُ',''), md('عَلَى',''), md('كُلِّ',''), md('شَيْءٍ',''), md('شَهِيدٌ','مد')),
+  v(10, gh('إِنَّ','غنة'), sh('الَّذِينَ','لام شمسية'), md('فَتَنُوا','مد'), qm('الْمُؤْمِنِينَ','لام قمرية + مد'), qm('وَالْمُؤْمِنَاتِ','لام قمرية + مد'), gh('ثُمَّ','غنة'), md('لَمْ',''), md('يَتُوبُوا','مد'), md('فَلَهُمْ',''), md('عَذَابُ',''), qm('جَهَنَّمَ',''), md('وَلَهُمْ',''), md('عَذَابُ',''), qm('الْحَرِيقِ','لام قمرية + مد')),
+  v(11, gh('إِنَّ','غنة'), sh('الَّذِينَ','لام شمسية'), md('آمَنُوا','مد بدل'), md('وَعَمِلُوا',''), tf('الصَّالِحَاتِ','الصاد استعلاء'), md('لَهُمْ',''), md('جَنَّاتٌ',''), md('تَجْرِي','راء مفخمة'), id('مِن تَحْتِهَا','إخفاء النون عند التاء'), qm('الْأَنْهَارُ','لام قمرية + مد'), md('ذَلِكَ',''), qm('الْفَوْزُ','لام قمرية'), qm('الْكَبِيرُ','لام قمرية + مد')),
+  v(12, gh('إِنَّ','غنة'), md('بَطْشَ',''), tf('رَبِّكَ','راء مفخمة'), md('لَشَدِيدٌ','مد')),
+  v(13, gh('إِنَّهُ','غنة'), md('هُوَ',''), md('يُبْدِئُ','مد'), md('وَيُعِيدُ','مد')),
+  v(14, md('وَهُوَ',''), qm('الْغَفُورُ','لام قمرية + راء مفخمة + مد'), md('الْوَدُودُ','مد')),
+  v(15, ot('ذُو',''), qm('الْعَرْشِ','لام قمرية'), qm('الْمَجِيدُ','لام قمرية + مد')),
+  v(16, md('فَعَّالٌ','مد'), id('لِّمَا',''), md('يُرِيدُ','راء مفخمة + مد')),
+  v(17, md('هَلْ',''), md('أَتَاكَ','مد'), md('حَدِيثُ',''), qm('الْجُنُودِ','لام قمرية + مد')),
+  v(18, md('فِرْعَوْنَ','راء مفخمة'), md('وَثَمُودَ','مد')),
+  v(19, ql('بَلِ',''), sh('الَّذِينَ','لام شمسية'), md('كَفَرُوا','راء مفخمة'), md('فِي',''), md('تَكْذِيبٍ','مد')),
+  v(20, md('وَاللَّهُ','لفظ الجلالة'), id('مِن وَرَائِهِم','إدغام في الواو بغنة + راء مفخمة'), md('مُّحِيطٌ','مد')),
+  v(21, ql('بَلْ',''), md('هُوَ',''), md('قُرْآنٌ','راء مفخمة + مد'), md('مَّجِيدٌ','مد')),
+  v(22, md('فِي',''), md('لَوْحٍ',''), md('مَّحْفُوظٍ','مد'))
+]};
+A[86]={nm:'الطارق',vs:[
+  v(1, sh('وَالسَّمَاءِ','لام شمسية + مد متصل'), sh('وَالطَّارِقِ','لام شمسية + الطاء استعلاء + راء مفخمة')),
+  v(2, md('وَمَا',''), md('أَدْرَاكَ','مد'), md('مَا',''), sh('الطَّارِقُ','لام شمسية + الطاء استعلاء + راء مفخمة')),
+  v(3, sh('النَّجْمُ','لام شمسية + غنة'), sh('الثَّاقِبُ','لام شمسية')),
+  v(4, gh('إِن كُلُّ','إخفاء النون عند الكاف'), md('نَفْسٍ',''), md('لَّمَّا',''), md('عَلَيْهَا',''), md('حَافِظٌ','مد')),
+  v(5, md('فَلْيَنظُرِ',''), qm('الْإِنسَانُ','لام قمرية'), md('مِمَّ',''), md('خُلِقَ','')),
+  v(6, md('خُلِقَ',''), id('مِن مَّاءٍ','إدغام النون في الميم بغنة + مد متصل'), md('دَافِقٍ','مد')),
+  v(7, md('يَخْرُجُ','راء مفخمة'), id('مِن بَيْنِ','إقلاب النون عند الباء'), sh('الصُّلْبِ','لام شمسية + الصاد استعلاء'), sh('وَالتَّرَائِبِ','لام شمسية + مد')),
+  v(8, gh('إِنَّهُ','غنة'), md('عَلَى',''), md('رَجْعِهِ','راء مفخمة'), md('لَقَادِرٌ','مد')),
+  v(9, md('يَوْمَ',''), md('تُبْلَى','مد'), sh('السَّرَائِرُ','لام شمسية + راء مفخمة + مد')),
+  v(10, md('فَمَا',''), md('لَهُ',''), id('مِن قُوَّةٍ','إخفاء النون عند القاف + القاف استعلاء'), md('وَلَا',''), md('نَاصِرٍ','راء مفخمة + مد')),
+  v(11, sh('وَالسَّمَاءِ','لام شمسية + مد متصل'), id('ذَاتِ',''), tf('الرَّجْعِ','راء مفخمة')),
+  v(12, qm('وَالْأَرْضِ','لام قمرية'), id('ذَاتِ',''), tf('الصَّدْعِ','الصاد استعلاء')),
+  v(13, gh('إِنَّهُ','غنة'), md('لَقَوْلٌ','مد'), md('فَصْلٌ','')),
+  v(14, md('وَمَا',''), md('هُوَ',''), ql('بِالْهَزْلِ','قلقلة الباء + لام قمرية')),
+  v(15, gh('إِنَّهُمْ','غنة'), md('يَكِيدُونَ','مد'), md('كَيْدًا','مد')),
+  v(16, md('وَأَكِيدُ','مد'), md('كَيْدًا','مد')),
+  v(17, id('فَمَهِّلِ الْكَافِرِينَ','لام قمرية + راء مفخمة'), md('أَمْهِلْهُمْ',''), md('رُوَيْدًا','راء مفخمة + مد'))
+]};
+A[87]={nm:'الأعلى',vs:[
+  v(1, ql('سَبِّحِ','قلقلة الباء - صغرى'), ot('اسْمَ','همزة وصل'), tf('رَبِّكَ','راء مفتوحة مفخمة'), qm('الْأَعْلَى','لام قمرية + مد')),
+  v(2, sh('الَّذِي','لام شمسية'), md('خَلَقَ',''), md('فَسَوَّى','')),
+  v(3, sh('وَالَّذِي','لام شمسية'), md('قَدَّرَ',''), md('فَهَدَى','')),
+  v(4, sh('وَالَّذِي','لام شمسية'), md('أَخْرَجَ',''), qm('الْمَرْعَى','لام قمرية + مد')),
+  v(5, md('فَجَعَلَهُ',''), md('غُثَاءً','مد متصل'), md('أَحْوَى','')),
+  v(6, md('سَنُقْرِئُكَ','مد متصل'), md('فَلَا',''), ix('تَنسَى','إخفاء النون عند السين')),
+  v(7, md('إِلَّا',''), md('مَا',''), md('شَاءَ','مد متصل'), tf('اللَّهُ','لفظ الجلالة'), gh('إِنَّهُ','غنة'), md('يَعْلَمُ',''), qm('الْجَهْرَ','لام قمرية + راء مفخمة'), md('وَمَا',''), md('يَخْفَى','')),
+  v(8, md('وَنُيَسِّرُكَ','راء مفخمة'), md('لِلْيُسْرَى','مد')),
+  v(9, tf('فَذَكِّرْ','راء مفخمة'), gh('إِن نَّفَعَتِ','إخفاء النون عند النون الأخرى + غنة'), sh('الذِّكْرَى','لام شمسية + مد')),
+  v(10, md('سَيَذَّكَّرُ','راء مفخمة'), id('مَن يَخْشَى','إدغام النون في الياء بغنة')),
+  v(11, md('وَيَتَجَنَّبُهَا',''), qm('الْأَشْقَى','لام قمرية + مد')),
+  v(12, sh('الَّذِي','لام شمسية'), md('يَصْلَى',''), sh('النَّارَ','لام شمسية + غنة'), qm('الْكُبْرَى','لام قمرية + مد')),
+  v(13, gh('ثُمَّ','غنة الميم المشددة'), md('لَا',''), md('يَمُوتُ',''), md('فِيهَا',''), md('وَلَا',''), md('يَحْيَى','')),
+  v(14, ql('قَدْ','قلقلة الدال - صغرى'), md('أَفْلَحَ',''), id('مَن تَزَكَّى','إخفاء النون عند التاء')),
+  v(15, md('وَذَكَرَ',''), ot('اسْمَ',''), tf('اللَّهِ','لفظ الجلالة'), tf('فَصَلَّى','الصاد استعلاء + مد')),
+  v(16, md('بَلْ',''), md('تُؤْثِرُونَ','مد'), qm('الْحَيَاةَ','لام قمرية + مد'), sh('الدُّنْيَا','لام شمسية + مد')),
+  v(17, qm('وَالْآخِرَةُ','لام قمرية + مد متصل'), md('خَيْرٌ',''), md('وَأَبْقَى','مد')),
+  v(18, gh('إِنَّ','غنة'), md('هَذَا',''), md('لَفِي',''), tf('الصُّحُفِ','الصاد استعلاء'), qm('الْأُولَى','لام قمرية + مد')),
+  v(19, tf('صُحُفِ','الصاد استعلاء'), md('إِبْرَاهِيمَ','مد'), md('وَمُوسَى','مد'))
+]};
+A[88]={nm:'الغاشية',vs:[
+  v(1, md('هَلْ',''), md('أَتَاكَ','مد'), md('حَدِيثُ',''), qm('الْغَاشِيَةِ','لام قمرية + مد')),
+  v(2, md('وُجُوهٌ',''), md('يَوْمَئِذٍ',''), md('خَاشِعَةٌ','مد')),
+  v(3, md('عَامِلَةٌ','مد'), gh('نَّاصِبَةٌ','غنة النون المشددة + مد')),
+  v(4, md('تَصْلَى','مد'), md('نَارًا',''), md('حَامِيَةً','مد')),
+  v(5, md('تُسْقَى','مد'), id('مِنْ عَيْنٍ','إظهار - العين حلقية'), md('آنِيَةٍ','مد بدل')),
+  v(6, md('لَّيْسَ',''), md('لَهُمْ',''), md('طَعَامٌ',''), md('إِلَّا',''), id('مِن ضَرِيعٍ','إخفاء النون عند الضاد + الضاد استعلاء')),
+  v(7, md('لَّا',''), md('يُسْمِنُ',''), md('وَلَا',''), md('يُغْنِي',''), id('مِن جُوعٍ','إخفاء النون عند الجيم')),
+  v(8, md('وُجُوهٌ',''), md('يَوْمَئِذٍ',''), md('نَّاعِمَةٌ','مد')),
+  v(9, md('لِّسَعْيِهَا',''), md('رَاضِيَةٌ','راء مفخمة + مد')),
+  v(10, md('فِي',''), md('جَنَّةٍ',''), md('عَالِيَةٍ','مد')),
+  v(11, md('لَّا',''), md('تَسْمَعُ',''), md('فِيهَا',''), md('لَاغِيَةً','مد')),
+  v(12, md('فِيهَا',''), md('عَيْنٌ',''), md('جَارِيَةٌ','راء مفخمة + مد')),
+  v(13, md('فِيهَا',''), md('سُرُرٌ','راء مفخمة مشددة'), md('مَّرْفُوعَةٌ','راء مفخمة + مد')),
+  v(14, md('وَأَكْوَابٌ','مد'), md('مَّوْضُوعَةٌ','مد')),
+  v(15, md('وَنَمَارِقُ','راء مفخمة'), md('مَصْفُوفَةٌ','مد')),
+  v(16, md('وَزَرَابِيُّ','راء مفخمة + مد'), md('مَبْثُوثَةٌ','مد')),
+  v(17, md('أَفَلَا','مد'), md('يَنظُرُونَ','راء مفخمة + مد'), md('إِلَى',''), qm('الْإِبِلِ','لام قمرية'), md('كَيْفَ',''), md('خُلِقَتْ','')),
+  v(18, md('وَإِلَى',''), sh('السَّمَاءِ','لام شمسية + مد متصل'), md('كَيْفَ',''), md('رُفِعَتْ','راء مفخمة')),
+  v(19, md('وَإِلَى',''), qm('الْجِبَالِ','لام قمرية'), md('كَيْفَ',''), md('نُصِبَتْ','')),
+  v(20, md('وَإِلَى',''), qm('الْأَرْضِ','لام قمرية'), md('كَيْفَ',''), md('سُطِحَتْ','')),
+  v(21, tf('فَذَكِّرْ',''), gh('إِنَّمَا','غنة'), md('أَنتَ',''), md('مُذَكِّرٌ','مد')),
+  v(22, md('لَّسْتَ',''), md('عَلَيْهِم',''), ql('بِمُصَيْطِرٍ','قلقلة الباء + الصاد استعلاء + راء مفخمة')),
+  v(23, md('إِلَّا',''), id('مَن تَوَلَّى','إخفاء النون عند التاء'), md('وَكَفَرَ','راء مفخمة')),
+  v(24, md('فَيُعَذِّبُهُ',''), tf('اللَّهُ','لفظ الجلالة'), md('الْعَذَابَ',''), qm('الْأَكْبَرَ','لام قمرية + راء مفخمة')),
+  v(25, gh('إِنَّ','غنة'), md('إِلَيْنَا','مد'), md('إِيَابَهُمْ','مد')),
+  v(26, gh('ثُمَّ','غنة'), gh('إِنَّ','غنة'), md('عَلَيْنَا',''), md('حِسَابَهُمْ','مد'))
+]};
+A[89]={nm:'الفجر',vs:[
+  v(1, qm('وَالْفَجْرِ','لام قمرية + راء مفخمة')),
+  v(2, md('وَلَيَالٍ','مد'), md('عَشْرٍ','راء مفخمة')),
+  v(3, sh('وَالشَّفْعِ','لام شمسية'), md('وَالْوَتْرِ','راء مفخمة')),
+  v(4, sh('وَاللَّيْلِ','لام شمسية'), md('إِذَا',''), md('يَسْرِ','راء مفخمة')),
+  v(5, md('هَلْ',''), md('فِي',''), md('ذَلِكَ',''), md('قَسَمٌ',''), md('لِّذِي',''), md('حِجْرٍ','راء مفخمة')),
+  v(6, md('أَلَمْ',''), md('تَرَ','راء مفخمة'), md('كَيْفَ',''), md('فَعَلَ',''), tf('رَبُّكَ','راء مفخمة'), ql('بِعَادٍ','قلقلة الباء')),
+  v(7, md('إِرَمَ','راء مفخمة'), id('ذَاتِ',''), qm('الْعِمَادِ','لام قمرية + مد')),
+  v(8, sh('الَّتِي','لام شمسية'), md('لَمْ',''), md('يُخْلَقْ',''), md('مِثْلُهَا',''), md('فِي',''), qm('الْبِلَادِ','لام قمرية + مد')),
+  v(9, md('وَثَمُودَ','مد'), sh('الَّذِينَ','لام شمسية'), ql('جَابُوا','قلقلة الباء + مد'), tf('الصَّخْرَ','الصاد استعلاء + راء مفخمة'), ql('بِالْوَادِ','قلقلة الباء + لام قمرية + مد')),
+  v(10, md('وَفِرْعَوْنَ','راء مفخمة'), id('ذِي الْأَوْتَادِ','لام قمرية + مد')),
+  v(11, sh('الَّذِينَ','لام شمسية'), md('طَغَوْا','مد'), md('فِي',''), qm('الْبِلَادِ','لام قمرية + مد')),
+  v(12, md('فَأَكْثَرُوا','راء مفخمة'), md('فِيهَا',''), qm('الْفَسَادَ','لام قمرية')),
+  v(13, md('فَصَبَّ',''), md('عَلَيْهِمْ',''), tf('رَبُّكَ','راء مفخمة'), md('سَوْطَ',''), md('عَذَابٍ','')),
+  v(14, gh('إِنَّ','غنة'), tf('رَبَّكَ','راء مفخمة'), md('لَبِالْمِرْصَادِ','مد')),
+  v(15, md('فَأَمَّا',''), qm('الْإِنسَانُ','لام قمرية'), md('إِذَا',''), md('مَا',''), md('ابْتَلَاهُ',''), tf('رَبُّهُ','راء مفخمة'), md('فَأَكْرَمَهُ','راء مفخمة'), md('وَنَعَّمَهُ',''), md('فَيَقُولُ','مد'), tf('رَبِّي','راء مفخمة'), md('أَكْرَمَنِ','راء مفخمة')),
+  v(16, md('وَأَمَّا',''), md('إِذَا',''), md('مَا',''), md('ابْتَلَاهُ',''), md('فَقَدَرَ',''), md('عَلَيْهِ',''), md('رِزْقَهُ','راء مفخمة مكسورة = مرققة'), md('فَيَقُولُ','مد'), tf('رَبِّي','راء مفخمة'), md('أَهَانَنِ','مد')),
+  v(17, md('كَلَّا',''), ql('بَل',''), md('لَّا',''), md('تُكْرِمُونَ','راء مفخمة + مد'), qm('الْيَتِيمَ','لام قمرية + مد')),
+  v(18, md('وَلَا',''), md('تَحَاضُّونَ','مد'), md('عَلَى',''), md('طَعَامِ',''), qm('الْمِسْكِينِ','لام قمرية + مد')),
+  v(19, md('وَتَأْكُلُونَ','مد'), sh('التُّرَاثَ','لام شمسية + مد'), md('أَكْلًا',''), md('لَّمًّا','')),
+  v(20, md('وَتُحِبُّونَ','مد'), qm('الْمَالَ','لام قمرية + مد'), md('حُبًّا',''), md('جَمًّا','')),
+  v(21, md('كَلَّا',''), md('إِذَا',''), md('دُكَّتِ',''), qm('الْأَرْضُ','لام قمرية'), md('دَكًّا',''), md('دَكًّا','')),
+  v(22, md('وَجَاءَ','مد متصل'), tf('رَبُّكَ','راء مفخمة'), qm('وَالْمَلَكُ','لام قمرية'), tf('صَفًّا','الصاد استعلاء'), tf('صَفًّا','الصاد استعلاء')),
+  v(23, md('وَجِيءَ','مد'), md('يَوْمَئِذٍ',''), ql('بِجَهَنَّمَ','قلقلة الباء'), md('يَوْمَئِذٍ',''), md('يَتَذَكَّرُ','راء مفخمة'), qm('الْإِنسَانُ','لام قمرية'), md('وَأَنَّى',''), md('لَهُ',''), sh('الذِّكْرَى','لام شمسية + مد')),
+  v(24, md('يَقُولُ','مد'), md('يَا',''), md('لَيْتَنِي',''), md('قَدَّمْتُ',''), md('لِحَيَاتِي','مد')),
+  v(25, md('فَيَوْمَئِذٍ',''), md('لَّا',''), md('يُعَذِّبُ',''), md('عَذَابَهُ',''), md('أَحَدٌ','')),
+  v(26, md('وَلَا',''), md('يُوثِقُ','مد'), md('وَثَاقَهُ','مد'), md('أَحَدٌ','')),
+  v(27, md('يَا',''), md('أَيَّتُهَا',''), sh('النَّفْسُ','لام شمسية + غنة'), qm('الْمُطْمَئِنَّةُ','لام قمرية + مد')),
+  v(28, md('ارْجِعِي','راء مفخمة + مد'), md('إِلَى',''), tf('رَبِّكِ','راء مفخمة'), md('رَاضِيَةً','راء مفخمة + مد'), md('مَّرْضِيَّةً','راء مفخمة + مد')),
+  v(29, md('فَادْخُلِي','مد'), md('فِي',''), md('عِبَادِي','مد')),
+  v(30, md('وَادْخُلِي','مد'), md('جَنَّتِي','مد'))
+]};
+A[90]={nm:'البلد',vs:[
+  v(1, md('لَا',''), md('أُقْسِمُ',''), ql('بِهَذَا','قلقلة الباء'), qm('الْبَلَدِ','لام قمرية')),
+  v(2, md('وَأَنتَ',''), md('حِلٌّ',''), ql('بِهَذَا','قلقلة الباء'), qm('الْبَلَدِ','لام قمرية')),
+  v(3, md('وَوَالِدٍ','مد'), md('وَمَا',''), md('وَلَدَ','')),
+  v(4, ql('لَقَدْ','قلقلة الدال'), md('خَلَقْنَا',''), qm('الْإِنسَانَ','لام قمرية'), md('فِي',''), md('كَبَدٍ','')),
+  v(5, md('أَيَحْسَبُ',''), md('أَن',''), md('لَّن',''), md('يَقْدِرَ','راء مفخمة'), md('عَلَيْهِ',''), md('أَحَدٌ','')),
+  v(6, md('يَقُولُ','مد'), md('أَهْلَكْتُ',''), md('مَالًا','مد'), md('لُّبَدًا','')),
+  v(7, md('أَيَحْسَبُ',''), md('أَن',''), md('لَّمْ',''), md('يَرَهُ','راء مفخمة'), md('أَحَدٌ','')),
+  v(8, md('أَلَمْ',''), ql('نَجْعَل','قلقلة الجيم'), md('لَّهُ',''), md('عَيْنَيْنِ','مد')),
+  v(9, md('وَلِسَانًا','مد'), md('وَشَفَتَيْنِ','مد')),
+  v(10, md('وَهَدَيْنَاهُ',''), sh('النَّجْدَيْنِ','لام شمسية + غنة + مد')),
+  v(11, md('فَلَا',''), md('اقْتَحَمَ',''), qm('الْعَقَبَةَ','لام قمرية')),
+  v(12, md('وَمَا',''), md('أَدْرَاكَ','مد'), md('مَا',''), qm('الْعَقَبَةُ','لام قمرية')),
+  v(13, md('فَكُّ',''), md('رَقَبَةٍ','راء مفخمة + مد')),
+  v(14, md('أَوْ',''), md('إِطْعَامٌ','مد'), md('فِي',''), md('يَوْمٍ','')),
+  v(15, id('ذِي مَسْغَبَةٍ','إدغام'), md('مَسْغَبَةٍ','مد')),
+  v(16, md('يَتِيمًا','مد'), id('ذَا مَقْرَبَةٍ','إدغام'), md('مَقْرَبَةٍ','راء مفخمة + مد')),
+  v(17, md('أَوْ',''), md('مِسْكِينًا','مد'), id('ذَا مَتْرَبَةٍ','إدغام'), md('مَتْرَبَةٍ','راء مفخمة + مد')),
+  v(18, gh('ثُمَّ','غنة'), md('كَانَ',''), id('مِنَ الَّذِينَ',''), md('آمَنُوا','مد بدل'), md('وَتَوَاصَوْا',''), ql('بِالصَّبْرِ','قلقلة الباء + الصاد استعلاء + راء مفخمة'), md('وَتَوَاصَوْا',''), ql('بِالْمَرْحَمَةِ','قلقلة الباء + راء مفخمة')),
+  v(19, md('أُولَئِكَ','مد'), md('أَصْحَابُ',''), md('الْمَيْمَنَةِ','مد')),
+  v(20, sh('وَالَّذِينَ','لام شمسية'), md('كَفَرُوا','راء مفخمة'), ql('بِآيَاتِنَا','قلقلة الباء'), md('هُمْ',''), md('أَصْحَابُ',''), qm('الْمَشْأَمَةِ','لام قمرية + مد'))
+]};
+A[91]={nm:'الشمس',vs:[
+  v(1, sh('وَالشَّمْسِ','لام شمسية + مد'), md('وَضُحَاهَا','')),
+  v(2, qm('وَالْقَمَرِ','لام قمرية + راء مفخمة'), md('إِذَا',''), md('تَلَاهَا','')),
+  v(3, sh('وَالنَّهَارِ','لام شمسية + راء مفخمة'), md('إِذَا',''), md('جَلَّاهَا','')),
+  v(4, sh('وَاللَّيْلِ','لام شمسية'), md('إِذَا',''), md('يَغْشَاهَا','')),
+  v(5, sh('وَالسَّمَاءِ','لام شمسية + مد متصل'), md('وَمَا',''), md('بَنَاهَا','')),
+  v(6, qm('وَالْأَرْضِ','لام قمرية'), md('وَمَا',''), md('طَحَاهَا','')),
+  v(7, md('وَنَفْسٍ',''), md('وَمَا',''), md('سَوَّاهَا','')),
+  v(8, md('فَأَلْهَمَهَا',''), md('فُجُورَهَا','راء مفخمة'), md('وَتَقْوَاهَا','مد')),
+  v(9, ql('قَدْ','قلقلة الدال - صغرى'), md('أَفْلَحَ',''), id('مَن زَكَّاهَا','إخفاء النون عند الزاي')),
+  v(10, ql('وَقَدْ','قلقلة الدال - صغرى'), md('خَابَ','مد'), id('مَن دَسَّاهَا','إخفاء النون عند الدال')),
+  v(11, md('كَذَّبَتْ',''), md('ثَمُودُ',''), ql('بِطَغْوَاهَا','قلقلة الباء + مد')),
+  v(12, md('إِذِ',''), id('انبَعَثَ','إخفاء - ب عند ع؟ لا انبعث: نون + ب = إقلاب'), md('أَشْقَاهَا','مد')),
+  v(13, md('فَقَالَ',''), md('لَهُمْ',''), md('رَسُولُ','راء مفخمة + مد'), tf('اللَّهِ','لفظ الجلالة'), md('نَاقَةَ','مد'), tf('اللَّهِ','لفظ الجلالة'), md('وَسُقْيَاهَا','مد')),
+  v(14, md('فَكَذَّبُوهُ',''), md('فَعَقَرُوهَا','راء مفخمة'), md('فَدَمْدَمَ',''), md('عَلَيْهِمْ',''), tf('رَبُّهُم','راء مفخمة'), ql('بِذَنبِهِمْ','قلقلة الباء'), md('فَسَوَّاهَا','')),
+  v(15, md('وَلَا',''), md('يَخَافُ','مد'), md('عُقْبَاهَا','مد'))
+]};
+A[92]={nm:'الليل',vs:[
+  v(1, sh('وَاللَّيْلِ','لام شمسية + مد'), md('إِذَا',''), md('يَغْشَى','')),
+  v(2, sh('وَالنَّهَارِ','لام شمسية + راء مفخمة'), md('إِذَا',''), md('تَجَلَّى','')),
+  v(3, md('وَمَا',''), md('خَلَقَ',''), sh('الذَّكَرَ','لام شمسية'), qm('وَالْأُنثَى','لام قمرية')),
+  v(4, gh('إِنَّ','غنة'), md('سَعْيَكُمْ',''), md('لَشَتَّى','')),
+  v(5, md('فَأَمَّا',''), id('مَنْ أَعْطَى','إظهار - الهمزة حلقية'), md('وَاتَّقَى','')),
+  v(6, md('وَصَدَّقَ',''), qm('بِالْحُسْنَى','لام قمرية + مد')),
+  v(7, md('فَسَنُيَسِّرُهُ','راء مفخمة'), md('لِلْيُسْرَى','مد')),
+  v(8, md('وَأَمَّا',''), iq2('مَن بَخِلَ','إقلاب النون عند الباء'), md('وَاسْتَغْنَى','')),
+  v(9, md('وَكَذَّبَ',''), qm('بِالْحُسْنَى','لام قمرية + مد')),
+  v(10, md('فَسَنُيَسِّرُهُ','راء مفخمة'), md('لِلْعُسْرَى','مد')),
+  v(11, md('وَمَا',''), md('يُغْنِي',''), iz('عَنْهُ','إظهار النون عند الهاء'), md('مَالُهُ',''), md('إِذَا',''), md('تَرَدَّى','')),
+  v(12, gh('إِنَّ','غنة'), md('عَلَيْنَا',''), md('لَلْهُدَى','')),
+  v(13, md('وَإِنَّ',''), md('لَنَا',''), md('لَلْآخِرَةَ','لام قمرية + مد متصل'), qm('وَالْأُولَى','لام قمرية + مد')),
+  v(14, md('فَأَنذَرْتُكُمْ',''), md('نَارًا',''), md('تَلَظَّى','')),
+  v(15, md('لَا',''), md('يَصْلَاهَا','مد'), md('إِلَّا',''), qm('الْأَشْقَى','لام قمرية + مد')),
+  v(16, sh('الَّذِي','لام شمسية'), md('كَذَّبَ',''), md('وَتَوَلَّى','مد')),
+  v(17, md('وَسَيُجَنَّبُهَا',''), qm('الْأَتْقَى','لام قمرية + مد')),
+  v(18, sh('الَّذِي','لام شمسية'), md('يُؤْتِي','مد'), md('مَالَهُ','مد'), md('يَتَزَكَّى','')),
+  v(19, md('وَمَا',''), md('لِأَحَدٍ',''), iz('عِندَهُ',''), id('مِن نِّعْمَةٍ','إدغام في النون بغنة'), md('تُجْزَى','راء مفخمة + مد')),
+  v(20, md('إِلَّا',''), qm('ابْتِغَاءَ','لام قمرية + مد متصل'), md('وَجْهِ',''), tf('رَبِّهِ','راء مفخمة'), qm('الْأَعْلَى','لام قمرية + مد')),
+  v(21, md('وَلَسَوْفَ',''), md('يَرْضَى','راء مفخمة + مد'))
+]};
+A[96]={nm:'العلق',vs:[
+  v(1, md('اقْرَأْ','مد'), ql('بِاسْمِ','قلقلة الباء'), tf('رَبِّكَ','راء مفخمة'), sh('الَّذِي','لام شمسية'), md('خَلَقَ','')),
+  v(2, md('خَلَقَ',''), qm('الْإِنسَانَ','لام قمرية'), id('مِنْ عَلَقٍ','إظهار - العين حلقية')),
+  v(3, md('اقْرَأْ','مد'), md('وَرَبُّكَ',''), qm('الْأَكْرَمُ','لام قمرية + راء مفخمة')),
+  v(4, sh('الَّذِي','لام شمسية'), md('عَلَّمَ',''), qm('بِالْقَلَمِ','لام قمرية + قلقلة القاف')),
+  v(5, md('عَلَّمَ',''), qm('الْإِنسَانَ','لام قمرية'), md('مَا لَمْ',''), md('يَعْلَمْ','')),
+  v(6, md('كَلَّا',''), gh('إِنَّ','غنة'), qm('الْإِنسَانَ','لام قمرية'), md('لَيَطْغَى','')),
+  v(7, id('أَن رَّآهُ','إدغام بدون غنة + مد متصل'), md('اسْتَغْنَى','')),
+  v(8, gh('إِنَّ','غنة'), md('إِلَى',''), tf('رَبِّكَ','راء مفخمة'), sh('الرُّجْعَى','لام شمسية + مد')),
+  v(9, md('أَرَأَيْتَ',''), sh('الَّذِي','لام شمسية'), md('يَنْهَى','')),
+  v(10, md('عَبْدًا',''), md('إِذَا',''), md('صَلَّى','')),
+  v(11, md('أَرَأَيْتَ',''), md('إِن',''), md('كَانَ',''), md('عَلَى',''), md('الْهُدَى','')),
+  v(12, md('أَوْ',''), md('أَمَرَ',''), ql('بِالتَّقْوَى','قلقلة الباء + مد')),
+  v(13, md('أَرَأَيْتَ',''), md('إِن',''), md('كَذَّبَ',''), md('وَتَوَلَّى','مد')),
+  v(14, md('أَلَمْ',''), md('يَعْلَمْ',''), gh('بِأَنَّ','غنة + قلقلة الباء'), tf('اللَّهَ','لفظ الجلالة'), md('يَرَى','راء مفخمة')),
+  v(15, md('كَلَّا',''), md('لَئِن',''), id('لَّمْ يَنتَهِ','إدغام اللام في اللام'), md('لَنَسْفَعًا',''), sh('بِالنَّاصِيَةِ','قلقلة الباء + لام شمسية + غنة + مد')),
+  v(16, md('نَاصِيَةٍ','مد'), md('كَاذِبَةٍ','مد'), md('خَاطِئَةٍ','مد')),
+  v(17, md('فَلْيَدْعُ','مد'), md('نَادِيَهُ','مد')),
+  v(18, md('سَنَدْعُ','مد'), sh('الزَّبَانِيَةَ','لام شمسية + مد')),
+  v(19, md('كَلَّا',''), md('لَا',''), md('تُطِعْهُ',''), md('وَاسْجُدْ',''), md('وَاقْتَرِبْ',''))
+]};
+A[98]={nm:'البينة',vs:[
+  v(1, md('لَمْ',''), md('يَكُنِ',''), sh('الَّذِينَ','لام شمسية'), md('كَفَرُوا','راء مفخمة'), id('مِنْ أَهْلِ','إظهار - الهمزة حلقية'), qm('الْكِتَابِ','لام قمرية + مد'), md('وَالْمُشْرِكِينَ','راء مفخمة + مد'), md('مُنفَكِّينَ','مد'), md('حَتَّى',''), md('تَأْتِيَهُمُ','مد'), qm('الْبَيِّنَةُ','لام قمرية + مد')),
+  v(2, md('رَسُولٌ','راء مفخمة + مد'), id('مِّنَ اللَّهِ','لفظ الجلالة'), md('يَتْلُو',''), md('صُحُفًا',''), md('مُّطَهَّرَةً','مد')),
+  v(3, md('فِيهَا',''), md('كُتُبٌ',''), md('قَيِّمَةٌ','مد')),
+  v(4, md('وَمَا',''), md('تَفَرَّقَ','راء مفخمة'), sh('الَّذِينَ','لام شمسية'), md('أُوتُوا','مد'), qm('الْكِتَابَ','لام قمرية + مد'), md('إِلَّا',''), id('مِن بَعْدِ','إقلاب النون عند الباء'), md('مَا',''), md('جَاءَتْهُمُ','مد متصل'), qm('الْبَيِّنَةُ','لام قمرية + مد')),
+  v(5, md('وَمَا',''), md('أُمِرُوا','راء مفخمة + مد'), md('إِلَّا',''), md('لِيَعْبُدُوا','مد'), tf('اللَّهَ','لفظ الجلالة'), md('مُخْلِصِينَ','مد'), md('لَهُ',''), sh('الدِّينَ','لام شمسية + مد'), md('حُنَفَاءَ','مد متصل'), md('وَيُقِيمُوا','مد'), tf('الصَّلَاةَ','الصاد استعلاء + مد'), md('وَيُؤْتُوا','مد'), sh('الزَّكَاةَ','لام شمسية + مد'), md('وَذَلِكَ',''), md('دِينُ',''), qm('الْقَيِّمَةِ','لام قمرية + مد')),
+  v(6, gh('إِنَّ','غنة'), sh('الَّذِينَ','لام شمسية'), md('كَفَرُوا','راء مفخمة'), id('مِنْ أَهْلِ','إظهار'), qm('الْكِتَابِ','لام قمرية + مد'), qm('وَالْمُشْرِكِينَ','لام قمرية + مد'), md('فِي',''), md('نَارِ','راء مفخمة'), md('جَهَنَّمَ',''), md('خَالِدِينَ','مد'), md('فِيهَا',''), md('أُولَئِكَ','مد'), md('هُمْ',''), tf('شَرُّ','راء مفخمة'), qm('الْبَرِيَّةِ','لام قمرية + راء مفخمة + مد')),
+  v(7, gh('إِنَّ','غنة'), sh('الَّذِينَ','لام شمسية'), md('آمَنُوا','مد بدل'), md('وَعَمِلُوا',''), tf('الصَّالِحَاتِ','الصاد استعلاء'), md('أُولَئِكَ','مد'), md('هُمْ',''), md('خَيْرُ',''), qm('الْبَرِيَّةِ','لام قمرية + راء مفخمة + مد')),
+  v(8, md('جَزَاؤُهُمْ','مد'), iz('عِندَ',''), tf('رَبِّهِمْ','راء مفخمة'), md('جَنَّاتُ',''), md('عَدْنٍ',''), md('تَجْرِي','راء مفخمة'), id('مِن تَحْتِهَا','إخفاء'), qm('الْأَنْهَارُ','لام قمرية + مد'), md('خَالِدِينَ','مد'), md('فِيهَا',''), md('أَبَدًا',''), md('رَّضِيَ','راء مفخمة'), tf('اللَّهُ','لفظ الجلالة'), iz('عَنْهُمْ','إظهار'), md('وَرَضُوا','راء مفخمة'), iz('عَنْهُ','إظهار'), md('ذَلِكَ',''), id('لِمَنْ خَشِيَ','إخفاء النون عند الخاء'), tf('رَبَّهُ','راء مفخمة'))
+]};
+A[100]={nm:'العاديات',vs:[
+  v(1, qm('وَالْعَادِيَاتِ','لام قمرية + مد'), md('ضَبْحًا','')),
+  v(2, qm('فَالْمُورِيَاتِ','لام قمرية + مد'), md('قَدْحًا','')),
+  v(3, id('فَالْمُغِيرَاتِ','لام قمرية + راء مفخمة'), md('صُبْحًا','')),
+  v(4, md('فَأَثَرْنَ','راء مفخمة'), ql('بِهِ','قلقلة الباء'), md('نَقْعًا','')),
+  v(5, md('فَوَسَطْنَ',''), ql('بِهِ','قلقلة الباء'), md('جَمْعًا','')),
+  v(6, gh('إِنَّ','غنة'), qm('الْإِنسَانَ','لام قمرية'), tf('لِرَبِّهِ','راء مفخمة'), md('لَكَنُودٌ','مد')),
+  v(7, md('وَإِنَّهُ',''), md('عَلَى',''), md('ذَلِكَ',''), md('لَشَهِيدٌ','مد')),
+  v(8, md('وَإِنَّهُ',''), md('لِحُبِّ',''), qm('الْخَيْرِ','لام قمرية + راء مفخمة'), md('لَشَدِيدٌ','مد')),
+  v(9, md('أَفَلَا',''), md('يَعْلَمُ',''), md('إِذَا',''), md('بُعْثِرَ','راء مفخمة')),
+  v(10, md('مَا',''), md('فِي',''), qm('الْقُبُورِ','لام قمرية + مد')),
+  v(11, md('وَحُصِّلَ',''), md('مَا',''), md('فِي',''), tf('الصُّدُورِ','الصاد استعلاء + مد'))
+]};
+A[101]={nm:'القارعة',vs:[
+  v(1, qm('الْقَارِعَةُ','لام قمرية + راء مفخمة + مد')),
+  v(2, md('مَا',''), qm('الْقَارِعَةُ','لام قمرية + راء مفخمة + مد')),
+  v(3, md('وَمَا',''), md('أَدْرَاكَ','مد'), md('مَا',''), qm('الْقَارِعَةُ','لام قمرية + راء مفخمة + مد')),
+  v(4, md('يَوْمَ',''), md('يَكُونُ','مد'), sh('النَّاسُ','لام شمسية + غنة'), md('كَالْفَرَاشِ','راء مفخمة'), qm('الْمَبْثُوثِ','لام قمرية + مد')),
+  v(5, md('وَتَكُونُ','مد'), qm('الْجِبَالُ','لام قمرية'), md('كَالْعِهْنِ',''), qm('الْمَنفُوشِ','لام قمرية + مد')),
+  v(6, md('فَأَمَّا',''), id('مَن ثَقُلَتْ','إخفاء النون عند الثاء'), md('مَوَازِينُهُ','مد')),
+  v(7, md('فَهُوَ',''), md('فِي',''), md('عِيشَةٍ','مد'), md('رَّاضِيَةٍ','راء مفخمة + مد')),
+  v(8, md('وَأَمَّا',''), id('مَنْ خَفَّتْ','إخفاء النون عند الخاء'), md('مَوَازِينُهُ','مد')),
+  v(9, md('فَأُمُّهُ',''), md('هَاوِيَةٌ','مد')),
+  v(10, md('وَمَا',''), md('أَدْرَاكَ','مد'), md('مَا',''), md('هِيَهْ','')),
+  v(11, md('نَارٌ',''), md('حَامِيَةٌ','مد'))
+]};
+// ── الفاتحة ──
+A[1]={nm:'الفاتحة',vs:[
+  v(1, md('بِسْمِ','مد طبيعي'), w('ٱللَّهِ','لفظ الجلالة مرقق',C.gh,'بعد كسر - مرقق'), sh('ٱلرَّحْمَٰنِ','راء مفخمة + لام شمسية'), md('ٱلرَّحِيمِ','مد طبيعي - حركتان')),
+  v(2, qm('ٱلْحَمْدُ','الحاء من حروف الإظهار - لام قمرية'), w('لِلَّهِ','لفظ الجلالة مرقق',C.gh,'بعد كسر'), tf('رَبِّ','راء مفتوحة مفخمة'), md('ٱلْعَٰلَمِينَ','مد طبيعي - الياء')),
+  v(3, md('ٱلرَّحْمَٰنِ',''), md('ٱلرَّحِيمِ','مد عارض للسكون عند الوقف - ٢ أو ٤ أو ٦ حركات')),
+  v(4, md('مَٰلِكِ','مد طبيعي'), md('يَوْمِ','مد طبيعي'), sh('ٱلدِّينِ','لام شمسية - الدال + مد')),
+  v(5, md('إِيَّاكَ','مد طبيعي'), iz('نَعْبُدُ','العين حلقية'), md('وَإِيَّاكَ',''), md('نَسْتَعِينُ','')),
+  v(6, ot('ٱهْدِنَا','همزة وصل'), tf('ٱلصِّرَٰطَ','لام شمسية + الصاد حرف استعلاء'), md('ٱلْمُسْتَقِيمَ','لام قمرية + مد الياء')),
+  v(7, tf('صِرَٰطَ','تفخيم الصاد'), sh('ٱلَّذِينَ','لام شمسية'), ix('أَنْعَمْتَ','إخفاء النون عند العين'), md('عَلَيْهِمْ',''), tf('غَيْرِ','الغين حرف استعلاء'), tf('ٱلْمَغْضُوبِ','الغين والضاد استعلاء'), md('عَلَيْهِمْ',''), md('وَلَا',''), tf('ٱلضَّآلِّينَ','ضاد مفخمة + مد لازم ٦ حركات'))
+]};
+
+// ── العصر ──
+A[103]={nm:'العصر',vs:[
+  v(1, qm('وَالْعَصْرِ','العين من حروف الإظهار - لام قمرية')),
+  v(2, gh('إِنَّ','غنة النون المشددة'), md('الْإِنسَانَ','لام قمرية + مد'), md('لَفِي',''), iz('خُسْرٍ','إظهار التنوين عند الوقف')),
+  v(3, md('إِلَّا',''), sh('الَّذِينَ','لام شمسية'), md('آمَنُوا','مد بدل'), md('وَعَمِلُوا',''), tf('الصَّالِحَاتِ','لام شمسية + الصاد استعلاء'), md('وَتَوَاصَوْا',''), ql('بِالْحَقِّ','لام قمرية + قلقلة القاف - صغرى'), md('وَتَوَاصَوْا',''), ql('بِالصَّبْرِ','لام شمسية + قلقلة الباء - صغرى'))
+]};
+
+// ── الكوثر ──
+A[108]={nm:'الكوثر',vs:[
+  v(1, gh('إِنَّا','غنة النون المشددة + مد'), tf('أَعْطَيْنَاكَ','الطاء استعلاء'), qm('الْكَوْثَرَ','الكاف - لام قمرية')),
+  v(2, tf('فَصَلِّ','الصاد استعلاء'), tf('لِرَبِّكَ','راء مفخمة'), ix('وَانْحَرْ','إخفاء النون عند الحاء عند بعض العلماء')),
+  v(3, gh('إِنَّ','غنة'), md('شَانِئَكَ',''), md('هُوَ',''), qm('الْأَبْتَرُ','لام قمرية + قلقلة الباء'))
+]};
+
+// ── الكافرون ──
+A[109]={nm:'الكافرون',vs:[
+  v(1, ot('قُلْ','لام ساكنة'), md('يَا',''), md('أَيُّهَا',''), md('الْكَافِرُونَ','لام قمرية + مد')),
+  v(2, md('لَا',''), iz('أَعْبُدُ','العين حلقية'), md('مَا',''), md('تَعْبُدُونَ','')),
+  v(3, md('وَلَا',''), md('أَنتُمْ',''), md('عَابِدُونَ',''), md('مَا',''), iz('أَعْبُدُ','')),
+  v(4, md('وَلَا',''), md('أَنَا',''), md('عَابِدٌ',''), md('مَّا',''), md('عَبَدتُّمْ','')),
+  v(5, md('وَلَا',''), md('أَنتُمْ',''), md('عَابِدُونَ',''), md('مَا',''), iz('أَعْبُدُ','')),
+  v(6, iz('لَكُمْ','إظهار الميم عند الدال - إظهار شفوي'), md('دِينُكُمْ',''), md('وَلِيَ',''), md('دِينِ','مد عارض للسكون عند الوقف'))
+]};
+
+// ── النصر ──
+A[110]={nm:'النصر',vs:[
+  v(1, md('إِذَا',''), md('جَاءَ','مد واجب متصل - ٤ أو ٥ حركات'), tf('نَصْرُ','الصاد استعلاء'), tf('اللَّهِ','لفظ الجلالة مفخم بعد فتح'), qm('وَالْفَتْحُ','الفاء - لام قمرية')),
+  v(2, md('وَرَأَيْتَ',''), sh('النَّاسَ','لام شمسية + غنة'), ql('يَدْخُلُونَ','قلقلة الدال - صغرى'), md('فِي',''), md('دِينِ',''), tf('اللَّهِ','لفظ الجلالة مفخم'), md('أَفْوَاجاً','')),
+  v(3, ql('فَسَبِّحْ','قلقلة الباء - صغرى'), iz('بِحَمْدِ','إظهار الميم عند الدال'), tf('رَبِّكَ','راء مفخمة'), tf('وَاسْتَغْفِرْهُ','الغين استعلاء'), gh('إِنَّهُ','غنة النون المشددة'), md('كَانَ',''), md('تَوَّاباً','مد + تنوين'))
+]};
+
+// ── الإخلاص ──
+A[112]={nm:'الإخلاص',vs:[
+  v(1, ot('قُلْ','لام ساكنة لا قلقلة فيها'), md('هُوَ',''), tf('اللَّهُ','لفظ الجلالة مفخم بعد ضم'), iz('أَحَدٌ','تنوين إظهار عند الوقف')),
+  v(2, tf('اللَّهُ','لفظ الجلالة مفخم'), tf('الصَّمَدُ','لام شمسية + الصاد استعلاء')),
+  v(3, iz('لَمْ','إظهار الميم عند اللام'), ql('يَلِدْ','قلقلة الدال - صغرى'), iz('وَلَمْ',''), ql('يُولَدْ','قلقلة الدال - صغرى')),
+  v(4, iz('وَلَمْ',''), ot('يَكُن',''), id('لَّهُۥ','إدغام النون في اللام بدون غنة'), md('كُفُوًا',''), ql('أَحَدٌ','قلقلة الدال كبرى عند الوقف'))
+]};
+
+// ── الفلق ──
+A[113]={nm:'الفلق',vs:[
+  v(1, ot('قُلْ',''), md('أَعُوذُ','مد الواو - طبيعي'), tf('بِرَبِّ','راء مضمومة مفخمة'), ql('الْفَلَقِ','لام قمرية + قلقلة القاف كبرى عند الوقف')),
+  v(2, ot('مِن',''), ix('شَرِّ','إخفاء النون عند الشين'), md('مَا',''), ql('خَلَقَ','قلقلة القاف كبرى عند الوقف')),
+  v(3, ot('وَمِن',''), ix('شَرِّ','إخفاء'), tf('غَاسِقٍ','الغين استعلاء + تنوين إخفاء عند الواو? لا - إظهار'), md('إِذَا',''), ql('وَقَبَ','قلقلة القاف والباء عند الوقف')),
+  v(4, ot('وَمِن',''), ix('شَرِّ','إخفاء'), gh('النَّفَّٰثَاتِ','لام شمسية + غنة النون المشددة'), md('فِي',''), ql('الْعُقَدِ','لام قمرية + قلقلة الدال كبرى')),
+  v(5, ot('وَمِن',''), ix('شَرِّ','إخفاء'), iz('حَاسِدٍ','إظهار التنوين - الحاء حلقي'), md('إِذَا',''), ql('حَسَدَ','قلقلة الدال كبرى عند الوقف'))
+]};
+
+// ── الناس ──
+A[114]={nm:'الناس',vs:[
+  v(1, ot('قُلْ',''), md('أَعُوذُ',''), tf('بِرَبِّ','راء مفخمة'), gh('النَّاسِ','لام شمسية + غنة النون المشددة')),
+  v(2, ot('مَلِكِ',''), gh('النَّاسِ','لام شمسية + غنة')),
+  v(3, md('إِلَٰهِ','مد طبيعي'), gh('النَّاسِ','لام شمسية + غنة')),
+  v(4, ot('مِن',''), ix('شَرِّ','إخفاء النون عند الشين'), md('الْوَسْوَاسِ','لام قمرية + مد'), gh('الْخَنَّاسِ','لام قمرية + غنة النون المشددة')),
+  v(5, sh('الَّذِي','لام شمسية'), md('يُوَسْوِسُ',''), md('فِي',''), tf('صُدُورِ','الصاد استعلاء + مد'), gh('النَّاسِ','لام شمسية + غنة')),
+  v(6, ot('مِنَ',''), gh('الْجِنَّةِ','لام قمرية + غنة'), gh('وَالنَّاسِ','لام شمسية + غنة'))
+]};
+
+// ── الضحى ──
+A[93]={nm:'الضحى',vs:[
+  v(1, tf('وَالضُّحَى','الضاد استعلاء + مد طبيعي')),
+  v(2, sh('وَاللَّيْلِ','لام شمسية'), md('إِذَا',''), md('سَجَى','مد الألف المقصورة')),
+  v(3, md('مَا',''), md('وَدَّعَكَ',''), tf('رَبُّكَ','راء مفخمة'), md('وَمَا',''), md('قَلَى','مد')),
+  v(4, md('وَلَلْآخِرَةُ','مد متصل - الهمزة بعد الألف'), md('خَيْرٌ',''), md('لَّكَ',''), ot('مِنَ',''), md('الْأُولَى','لام قمرية + مد')),
+  v(5, md('وَلَسَوْفَ',''), md('يُعْطِيكَ','مد'), tf('رَبُّكَ','راء مفخمة'), md('فَتَرْضَى','مد')),
+  v(6, md('أَلَمْ',''), ql('يَجِدْكَ','قلقلة الدال - صغرى'), md('يَتِيماً',''), md('فَآوَى','مد متصل - الهمزة بعد الألف')),
+  v(7, md('وَوَجَدَكَ',''), tf('ضَآلًّا','ضاد مفخمة + مد'), md('فَهَدَى','')),
+  v(8, md('وَوَجَدَكَ',''), iz('عَائِلًا','مد متصل + إظهار'), md('فَأَغْنَى','تفخيم الغين')),
+  v(9, gh('فَأَمَّا','غنة الميم المشددة'), qm('الْيَتِيمَ','لام قمرية'), md('فَلَا',''), tf('تَقْهَرْ','القاف استعلاء')),
+  v(10, gh('وَأَمَّا','غنة الميم المشددة'), sh('السَّائِلَ','لام شمسية'), md('فَلَا',''), md('تَنْهَرْ','')),
+  v(11, gh('وَأَمَّا','غنة'), ix('بِنِعْمَةِ','إخفاء النون عند الميم؟ لا: الميم ساكنة فيكون إدغام شفوي... هنا نعمة = النون مع العين فهو إخفاء النون السابقة لا هنا'), tf('رَبِّكَ','راء مفخمة'), ql('فَحَدِّثْ','قلقلة الدال - صغرى'))
+]};
+
+// ── الشرح ──
+A[94]={nm:'الشرح',vs:[
+  v(1, md('أَلَمْ',''), ix('نَشْرَحْ','إخفاء النون عند الشين'), md('لَكَ',''), tf('صَدْرَكَ','الصاد استعلاء')),
+  v(2, md('وَوَضَعْنَا',''), ix('عَنكَ','إخفاء النون عند الكاف'), md('وِزْرَكَ','')),
+  v(3, sh('الَّذِي','لام شمسية'), ix('أَنقَضَ','إخفاء النون عند القاف'), tf('ظَهْرَكَ','الظاء استعلاء')),
+  v(4, md('وَرَفَعْنَا',''), md('لَكَ',''), md('ذِكْرَكَ','راء مفخمة')),
+  v(5, gh('فَإِنَّ','غنة'), qm('مَعَ الْعُسْرِ','لام قمرية'), ix('يُسْراً','إخفاء التنوين عند اليسر؟ لا، تنوين ضم عند الوقف')),
+  v(6, gh('إِنَّ','غنة'), qm('مَعَ الْعُسْرِ','لام قمرية'), md('يُسْراً','')),
+  v(7, md('فَإِذَا',''), tf('فَرَغْتَ','الغين استعلاء'), ix('فَانصَبْ','إخفاء النون عند الصاد + قلقلة الباء')),
+  v(8, md('وَإِلَى',''), tf('رَبِّكَ','راء مفخمة'), ql('فَارْغَب','قلقلة الباء كبرى عند الوقف'))
+]};
+
+// ── التين ──
+A[95]={nm:'التين',vs:[
+  v(1, sh('وَالتِّينِ','لام شمسية + مد'), sh('وَالزَّيْتُونِ','لام شمسية + مد')),
+  v(2, tf('وَطُورِ','الطاء استعلاء + مد'), md('سِينِينَ','مد طبيعي')),
+  v(3, md('وَهَذَا',''), qm('الْبَلَدِ','لام قمرية'), md('الْأَمِينِ','لام قمرية + مد')),
+  v(4, ql('لَقَدْ','قلقلة الدال - صغرى'), tf('خَلَقْنَا','الخاء استعلاء + قلقلة القاف'), qm('الْإِنسَانَ','لام قمرية'), md('فِي',''), md('أَحْسَنِ',''), tf('تَقْوِيمٍ','تنوين التقويم + القاف استعلاء')),
+  v(5, gh('ثُمَّ','غنة الميم المشددة'), tf('رَدَدْنَاهُ','راء مفخمة + قلقلة الدالين'), md('أَسْفَلَ',''), md('سَافِلِينَ','مد طبيعي')),
+  v(6, md('إِلَّا',''), sh('الَّذِينَ','لام شمسية'), md('آمَنُوا','مد بدل'), md('وَعَمِلُوا',''), sh('الصَّالِحَاتِ','لام شمسية + الصاد استعلاء')),
+  v(7, md('فَمَا',''), ql('يُكَذِّبُكَ','قلقلة الباء - صغرى'), md('بَعْدُ',''), sh('بِالدِّينِ','لام شمسية + مد')),
+  v(8, md('أَلَيْسَ',''), tf('اللَّهُ','لفظ الجلالة مفخم'), tf('بِأَحْكَمِ','الحاء ليست استعلاء'), qm('الْحَاكِمِينَ','لام قمرية + مد'))
+]};
+
+// ── القدر ──
+A[97]={nm:'القدر',vs:[
+  v(1, gh('إِنَّا','غنة'), ix('أَنزَلْنَاهُ','إخفاء النون عند الزاي'), md('فِي',''), md('لَيْلَةِ',''), qm('الْقَدْرِ','لام قمرية + تفخيم القاف')),
+  v(2, md('وَمَا',''), md('أَدْرَاكَ',''), md('مَا',''), md('لَيْلَةُ',''), qm('الْقَدْرِ','لام قمرية + تفخيم القاف')),
+  v(3, md('لَيْلَةُ',''), qm('الْقَدْرِ','لام قمرية + تفخيم القاف'), md('خَيْرٌ',''), ix('مِّنْ','إخفاء التنوين عند الميم... لا التنوين خير + من = تنوين إدغام في الميم'), md('أَلْفِ',''), md('شَهْرٍ','')),
+  v(4, md('تَنَزَّلُ',''), qm('الْمَلَائِكَةُ','لام قمرية + مد متصل'), md('وَالرُّوحُ',''), md('فِيهَا',''), ql('بِإِذْنِ','قلقلة الباء - صغرى'), tf('رَبِّهِم','راء مفخمة'), ix('مِّن','إخفاء ثم'), md('كُلِّ',''), md('أَمْرٍ','')),
+  v(5, md('سَلَامٌ',''), md('هِيَ',''), md('حَتَّى',''), md('مَطْلَعِ',''), qm('الْفَجْرِ','لام قمرية + راء مفخمة'))
+]};
+
+// ── الزلزلة ──
+A[99]={nm:'الزلزلة',vs:[
+  v(1, md('إِذَا',''), md('زُلْزِلَتِ',''), qm('الْأَرْضُ','لام قمرية'), md('زِلْزَالَهَا','مد طبيعي')),
+  v(2, md('وَأَخْرَجَتِ',''), qm('الْأَرْضُ','لام قمرية'), md('أَثْقَالَهَا','مد طبيعي')),
+  v(3, ql('وَقَالَ','قلقلة القاف - صغرى'), qm('الْإِنسَانُ','لام قمرية'), md('مَا لَهَا','')),
+  v(4, md('يَوْمَئِذٍ',''), md('تُحَدِّثُ',''), md('أَخْبَارَهَا','راء مفخمة')),
+  v(5, gh('بِأَنَّ','غنة النون المشددة'), tf('رَبَّكَ','راء مفخمة'), md('أَوْحَى',''), md('لَهَا','')),
+  v(6, md('يَوْمَئِذٍ',''), id('يَصْدُرُ',''), sh('النَّاسُ','لام شمسية + غنة'), md('أَشْتَاتاً','')),
+  v(7, id('فَمَن يَعْمَلْ','إدغام النون في الياء بغنة'), md('مِثْقَالَ',''), tf('ذَرَّةٍ','راء مفخمة'), md('خَيْراً',''), md('يَرَهُ','راء مفخمة')),
+  v(8, id('وَمَن يَعْمَلْ','إدغام النون في الياء'), md('مِثْقَالَ',''), tf('ذَرَّةٍ','راء مفخمة'), md('شَرّاً',''), md('يَرَهُ','راء مفخمة'))
+]};
+
+// ── التكاثر ──
+A[102]={nm:'التكاثر',vs:[
+  v(1, md('أَلْهَاكُمُ',''), sh('التَّكَاثُرُ','لام شمسية + مد')),
+  v(2, md('حَتَّى',''), md('زُرْتُمُ','راء مفخمة'), qm('الْمَقَابِرَ','لام قمرية + راء مفخمة')),
+  v(3, md('كَلَّا',''), md('سَوْفَ',''), md('تَعْلَمُونَ','')),
+  v(4, gh('ثُمَّ','غنة الميم المشددة'), md('كَلَّا',''), md('سَوْفَ',''), md('تَعْلَمُونَ','')),
+  v(5, md('كَلَّا',''), md('لَوْ',''), md('تَعْلَمُونَ',''), qm('عِلْمَ الْيَقِينِ','لام قمرية + مد')),
+  v(6, md('لَتَرَوُنَّ',''), qm('الْجَحِيمَ','لام قمرية + مد')),
+  v(7, gh('ثُمَّ','غنة'), md('لَتَرَوُنَّهَا',''), qm('عَيْنَ الْيَقِينِ','لام قمرية + مد')),
+  v(8, gh('ثُمَّ','غنة'), md('لَتُسْأَلُنَّ',''), md('يَوْمَئِذٍ',''), ix('عَنِ',''), sh('النَّعِيمِ','لام شمسية + مد'))
+]};
+
+// ── الهمزة ──
+A[104]={nm:'الهمزة',vs:[
+  v(1, md('وَيْلٌ',''), ix('لِّكُلِّ','إخفاء التنوين عند اللام'), md('هُمَزَةٍ',''), md('لُّمَزَةٍ','')),
+  v(2, sh('الَّذِي','لام شمسية'), ql('جَمَعَ','قلقلة الجيم - صغرى'), md('مَالاً',''), ql('وَعَدَّدَهُ','قلقلة الدال - صغرى')),
+  v(3, md('يَحْسَبُ',''), gh('أَنَّ','غنة'), md('مَالَهُ',''), ql('أَخْلَدَهُ','قلقلة الدال - صغرى')),
+  v(4, md('كَلَّا',''), ix('لَيُنبَذَنَّ','إخفاء النون عند الباء'), md('فِي',''), qm('الْحُطَمَةِ','لام قمرية')),
+  v(5, md('وَمَا',''), md('أَدْرَاكَ',''), md('مَا',''), qm('الْحُطَمَةُ','لام قمرية')),
+  v(6, tf('نَارُ',''), tf('اللَّهِ','لفظ الجلالة مفخم'), qm('الْمُوقَدَةُ','لام قمرية + قلقلة الدال')),
+  v(7, sh('الَّتِي','لام شمسية'), tf('تَطَّلِعُ','الطاء استعلاء'), qm('الْأَفْئِدَةِ','لام قمرية')),
+  v(8, gh('إِنَّهَا','غنة'), md('عَلَيْهِم',''), tf('مُّؤْصَدَةٌ','الصاد استعلاء + قلقلة الدال')),
+  v(9, md('فِي',''), id('عَمَدٍ',''), gh('مُّمَدَّدَةٍ','غنة الميم المشددة + قلقلة الدال كبرى'))
+]};
+
+// ── الفيل ──
+A[105]={nm:'الفيل',vs:[
+  v(1, md('أَلَمْ',''), md('تَرَ','راء مفخمة'), md('كَيْفَ',''), tf('فَعَلَ',''), tf('رَبُّكَ','راء مفخمة'), tf('بِأَصْحَابِ','الصاد استعلاء'), qm('الْفِيلِ','لام قمرية + مد')),
+  v(2, md('أَلَمْ',''), ql('يَجْعَلْ','قلقلة الجيم - صغرى'), md('كَيْدَهُمْ',''), md('فِي',''), md('تَضْلِيلٍ','مد')),
+  v(3, md('وَأَرْسَلَ',''), md('عَلَيْهِمْ',''), tf('طَيْراً','الطاء استعلاء + تنوين'), md('أَبَابِيلَ','مد')),
+  v(4, tf('تَرْمِيهِم','راء مفخمة'), ix('بِحِجَارَةٍ','الميم ساكنة عند الباء إخفاء شفوي'), tf('مِّن سِجِّيلٍ','إخفاء + مد')),
+  v(5, ql('فَجَعَلَهُمْ','قلقلة الجيم - صغرى'), md('كَعَصْفٍ',''), id('مَّأْكُولٍ','إدغام التنوين في الميم بغنة + مد'))
+]};
+
+// ── قريش ──
+A[106]={nm:'قريش',vs:[
+  v(1, md('لِإِيلَافِ','مد متصل - الياء + همزة لكن: الياء ساكنة + همزة = مد متصل'), tf('قُرَيْشٍ','تنوين إظهار')),
+  v(2, md('إِيلَافِهِمْ','مد'), tf('رِحْلَةَ','راء مفخمة'), sh('الشِّتَاءِ','لام شمسية + مد متصل'), sh('وَالصَّيْفِ','لام شمسية + الصاد استعلاء')),
+  v(3, md('فَلْيَعْبُدُوا',''), tf('رَبَّ','راء مفخمة'), md('هَذَا',''), qm('الْبَيْتِ','لام قمرية')),
+  v(4, sh('الَّذِي','لام شمسية'), tf('أَطْعَمَهُم','الطاء استعلاء'), id('مِّن جُوعٍ','إدغام في الجيم؟ لا، الجيم ليست من حروف الإدغام - إخفاء عند الجيم'), md('وَآمَنَهُم','مد بدل'), ix('مِّنْ خَوْفٍ','إخفاء النون عند الخاء'))
+]};
+
+// ── الماعون ──
+A[107]={nm:'الماعون',vs:[
+  v(1, md('أَرَأَيْتَ',''), sh('الَّذِي','لام شمسية'), ql('يُكَذِّبُ','قلقلة الباء - صغرى'), sh('بِالدِّينِ','لام شمسية + مد')),
+  v(2, sh('فَذَلِكَ','لام شمسية'), sh('الَّذِي','لام شمسية'), md('يَدُعُّ',''), qm('الْيَتِيمَ','لام قمرية + مد')),
+  v(3, md('وَلَا',''), md('يَحُضُّ',''), md('عَلَى',''), tf('طَعَامِ','الطاء استعلاء'), qm('الْمِسْكِينِ','لام قمرية + مد')),
+  v(4, md('فَوَيْلٌ',''), ix('لِّلْمُصَلِّينَ','إخفاء التنوين عند اللام + الصاد استعلاء + مد')),
+  v(5, sh('الَّذِينَ','لام شمسية'), iz('هُمْ','إظهار الميم'), ix('عَن صَلَاتِهِمْ','إخفاء النون عند الصاد'), tf('سَاهُونَ','مد')),
+  v(6, sh('الَّذِينَ','لام شمسية'), md('هُمْ',''), md('يُرَاءُونَ','مد متصل - الهمزة بعد الألف')),
+  v(7, md('وَيَمْنَعُونَ',''), qm('الْمَاعُونَ','لام قمرية + مد'))
+]};
+
+// ── المسد ──
+A[111]={nm:'المسد',vs:[
+  v(1, ql('تَبَّتْ','قلقلة الباء - صغرى'), md('يَدَا',''), md('أَبِي',''), md('لَهَبٍ',''), ql('وَتَبَّ','قلقلة الباء كبرى')),
+  v(2, md('مَا',''), iz('أَغْنَى عَنْهُ','إظهار النون عند الهاء'), md('مَالُهُ',''), md('وَمَا',''), ql('كَسَبَ','قلقلة الباء كبرى')),
+  v(3, tf('سَيَصْلَى','الصاد استعلاء'), md('نَاراً',''), ix('ذَاتَ','إخفاء التنوين عند الذال'), md('لَهَبٍ','')),
+  v(4, md('وَامْرَأَتُهُ','مد متصل - الهمزة بعد الألف'), gh('حَمَّالَةَ','غنة الميم المشددة'), qm('الْحَطَبِ','لام قمرية + قلقلة الباء - صغرى')),
+  v(5, md('فِي',''), ql('جِيدِهَا','قلقلة الجيم - صغرى + مد'), md('حَبْلٌ',''), id('مِّن','إدغام التنوين في الميم بغنة'), id('مَّسَدٍ','قلقلة الدال كبرى عند الوقف'))
+]};
+
+// ── الأعلى (أول ٧ آيات) ──
+const SURAH_PAGES={1:1,2:2,3:50,4:77,5:106,6:128,7:151,8:177,9:187,10:208,11:221,12:235,13:249,14:255,15:262,16:267,17:282,18:293,19:305,20:312,21:322,22:332,23:342,24:350,25:359,26:367,27:377,28:385,29:396,30:404,31:411,32:415,33:418,34:428,35:434,36:440,37:446,38:453,39:458,40:467,41:477,42:483,43:489,44:496,45:499,46:502,47:507,48:511,49:515,50:518,51:520,52:523,53:526,54:528,55:531,56:534,57:537,58:542,59:545,60:549,61:551,62:553,63:554,64:556,65:558,66:560,67:562,68:564,69:566,70:568,71:570,72:572,73:574,74:575,75:577,76:578,77:580,78:582,79:583,80:585,81:586,82:587,83:587,84:589,85:590,86:591,87:591,88:592,89:593,90:594,91:595,92:595,93:596,94:596,95:597,96:597,97:598,98:598,99:599,100:599,101:600,102:600,103:601,104:601,105:601,106:602,107:602,108:602,109:603,110:603,111:603,112:604,113:604,114:604};
+const VS=[1,8,294,494,670,790,955,1161,1236,1365,1474,1597,1708,1751,1803,1902,2030,2141,2251,2349,2484,2596,2674,2792,2856,2933,3160,3253,3341,3410,3470,3504,3534,3607,3661,3706,3789,3971,4059,4134,4219,4273,4326,4415,4474,4511,4546,4584,4613,4631,4676,4736,4785,4847,4902,4980,5076,5105,5127,5151,5164,5178,5189,5200,5218,5230,5242,5272,5324,5376,5420,5448,5476,5496,5552,5592,5623,5673,5713,5759,5801,5830,5849,5885,5910,5932,5949,5968,5994,6024,6044,6059,6080,6091,6099,6107,6126,6131,6139,6147,6158,6169,6177,6180,6189,6194,6198,6205,6208,6214,6217,6222,6226,6231];
+const TJ_SET=new Set(Object.keys(A).map(Number));
+
+// ══════════════════════════════════════
+//  QUIZ DATA
+// ══════════════════════════════════════
+const QDB={
+noon:[
+  {q:'ما حكم النون الساكنة عند الهاء؟',ar:'مَنْ هَدَاهُم',o:['الإظهار الحلقي','الإدغام بغنة','الإخفاء الحقيقي','الإقلاب'],c:0,e:'الهاء من حروف الحلق الستة - يجب الإظهار'},
+  {q:'ما حكم التنوين عند الباء؟',ar:'كِتَابٌ بَيِّنٌ',o:['الإظهار','الإدغام بغنة','الإقلاب','الإخفاء'],c:2,e:'التنوين عند الباء إقلاب - تُقلب النون ميماً مع الغنة'},
+  {q:'ما حكم النون الساكنة عند الياء في كلمتين؟',ar:'مِنْ يَقُولُ',o:['الإظهار','الإدغام بغنة','الإدغام بدون غنة','الإخفاء'],c:1,e:'الياء من حروف الإدغام بغنة (ينمو)'},
+  {q:'ما حكم النون الساكنة عند الراء؟',ar:'مِنْ رَبِّكَ',o:['إدغام بغنة','إدغام بدون غنة','إخفاء','إظهار'],c:1,e:'الراء واللام يُدغم فيهما بدون غنة'},
+  {q:'كم حرفاً للإخفاء الحقيقي؟',ar:'',o:['٦ حروف','١٤ حرفاً','١٥ حرفاً','٢٨ حرفاً'],c:2,e:'حروف الإخفاء الحقيقي خمسة عشر حرفاً'},
+  {q:'ما حكم التنوين عند الميم؟',ar:'عَلِيمٌ مُبِينٌ',o:['إظهار','إدغام بغنة','إقلاب','إخفاء'],c:1,e:'الميم من حروف الإدغام بغنة (ينمو)'},
+  {q:'ما حكم النون في كلمة (بُنيان)؟',ar:'بُنيَان',o:['إدغام واجب','إظهار واجب','إخفاء','يجوز الوجهان'],c:1,e:'إذا كانت النون والحرف في كلمة واحدة وجب الإظهار'},
+  {q:'ما حرف الإقلاب الوحيد؟',ar:'',o:['الميم','الواو','الباء','الفاء'],c:2,e:'حرف الإقلاب الوحيد هو الباء'},
+  {q:'ما حكم النون الساكنة عند الصاد؟',ar:'أَنصَارَ',o:['إظهار','إدغام','إقلاب','إخفاء حقيقي'],c:3,e:'الصاد من حروف الإخفاء الحقيقي الخمسة عشر'},
+  {q:'ما علامة الإقلاب في المصحف؟',ar:'',o:['شدة فوق الباء','سكون فوق النون','ميم صغيرة فوق النون','لا علامة'],c:2,e:'علامة الإقلاب ميم صغيرة فوق النون أو التنوين'}
+],
+meem:[
+  {q:'ما حكم الميم الساكنة عند الباء؟',ar:'هُمْ بِمُؤمِنِين',o:['إظهار شفوي','إدغام شفوي','إخفاء شفوي','قلقلة'],c:2,e:'الميم الساكنة عند الباء إخفاء شفوي مع الغنة'},
+  {q:'ما حكم الميم الساكنة عند الميم؟',ar:'وَهُمْ مُهتَدُونَ',o:['إظهار شفوي','إدغام شفوي','إخفاء شفوي','إقلاب'],c:1,e:'الميم الساكنة عند الميم إدغام شفوي مع غنة'},
+  {q:'ما حكم الميم الساكنة عند الدال؟',ar:'لَكُمْ دِينُكُمْ',o:['إظهار شفوي','إدغام شفوي','إخفاء شفوي','إقلاب'],c:0,e:'الدال ليست باء ولا ميماً فيجب الإظهار الشفوي'},
+  {q:'لماذا سمي الإخفاء شفوياً؟',ar:'',o:['يخرج من الأنف','الميم والباء من الشفتين','لأنه خفي','الباء مرققة'],c:1,e:'سمي شفوياً لأن الميم والباء كلتيهما يخرجان من الشفتين'},
+  {q:'ما الاسم الآخر للإدغام الشفوي؟',ar:'',o:['إدغام المتجانسين','إدغام المتقاربين','إدغام المثلين الصغير','الإقلاب'],c:2,e:'يسمى إدغام المثلين الصغير'},
+  {q:'كم حرفاً للإظهار الشفوي؟',ar:'',o:['٢٦ حرفاً','٢ حرف','١٤ حرفاً','٦ حروف'],c:0,e:'الإظهار الشفوي عند جميع الحروف ٢٦ ما عدا الباء والميم'},
+  {q:'ما حكم الميم الساكنة عند الفاء؟',ar:'أَمْ فَعَلُوا',o:['إخفاء شفوي','إظهار شفوي','إدغام شفوي','إقلاب'],c:1,e:'الفاء ليست باء ولا ميماً فيجب الإظهار الشفوي'},
+  {q:'هل تبقى الغنة في الإدغام الشفوي؟',ar:'',o:['نعم تبقى','لا تبقى','أحياناً','يتخير القارئ'],c:0,e:'الإدغام الشفوي مع بقاء الغنة'}
+],
+madd:[
+  {q:'ما مقدار المد الطبيعي؟',ar:'قَالَ',o:['حركة واحدة','حركتان','أربع حركات','ست حركات'],c:1,e:'المد الطبيعي مقداره حركتان'},
+  {q:'ما نوع المد في (جَاءَ)؟',ar:'جَاءَ',o:['طبيعي','واجب متصل','جائز منفصل','لازم'],c:1,e:'مد واجب متصل - الهمزة بعد حرف المد في نفس الكلمة'},
+  {q:'ما مقدار المد الواجب المتصل؟',ar:'',o:['حركتان','٣ حركات','٤ أو ٥ حركات','٦ حركات'],c:2,e:'المد الواجب المتصل مقداره أربع أو خمس حركات'},
+  {q:'ما الفرق بين المتصل والمنفصل؟',ar:'',o:['لا فرق','المتصل في كلمة والمنفصل في كلمتين','المتصل أقل مداً','المنفصل أوجب'],c:1,e:'المتصل: حرف المد والهمزة في كلمة واحدة. المنفصل: في كلمتين'},
+  {q:'ما مقدار المد اللازم؟',ar:'',o:['حركتان','٤ حركات','٦ حركات وجوباً','بالتخيير'],c:2,e:'المد اللازم ست حركات وجوباً'},
+  {q:'ما نوع المد عند الوقف على (الرَّحِيمِ)؟',ar:'ٱلرَّحِيمِ',o:['طبيعي','واجب متصل','عارض للسكون','لازم'],c:2,e:'مد عارض للسكون - السكون جاء بسبب الوقف'},
+  {q:'ما مقدار المد العارض للسكون؟',ar:'',o:['٢ فقط','٤ فقط','٦ فقط','٢ أو ٤ أو ٦ بالتخيير'],c:3,e:'المد العارض للسكون يجوز فيه ٢ أو ٤ أو ٦ حركات'},
+  {q:'ما نوع المد في (يَا أَيُّهَا)؟',ar:'يَآ أَيُّهَا',o:['طبيعي','متصل','منفصل','لازم'],c:2,e:'مد جائز منفصل - حرف المد في كلمة والهمزة في كلمة أخرى'},
+  {q:'ما حروف المد الثلاثة؟',ar:'',o:['ن م ل','أ و ي (الألف والواو والياء)','ء هـ ع','ق ط ب'],c:1,e:'حروف المد: الألف والواو والياء'},
+  {q:'المد اللازم يكون عند؟',ar:'',o:['الهمزة بعد المد','السكون الأصلي بعد المد','التنوين','الإدغام'],c:1,e:'المد اللازم يكون عند مجيء سكون أصلي ثابت بعد حرف المد'}
+],
+qalqala:[
+  {q:'ما حروف القلقلة؟',ar:'',o:['ق ط ب ج د','ن م ل ر','ء هـ ع غ ح خ','خ ص ض غ ط'],c:0,e:'حروف القلقلة خمسة: ق ط ب ج د - في (قُطبُ جَدٍّ)'},
+  {q:'أين تقع القلقلة الكبرى؟',ar:'',o:['وسط الكلمة','آخر الكلمة عند الوقف','في المشدد وسطاً','أول الكلمة'],c:1,e:'القلقلة الكبرى عند الوقف على حرف القلقلة آخر الكلمة'},
+  {q:'ما نوع القلقلة في (يَقطَعون)؟',ar:'يَقْطَعُونَ',o:['كبرى','صغرى','كبرى جداً','لا قلقلة'],c:1,e:'قلقلة صغرى - القاف ساكنة في وسط الكلمة'},
+  {q:'ما أقوى درجات القلقلة؟',ar:'',o:['الصغرى','الكبرى','الكبرى جداً (المشدد موقوف)','كلها سواء'],c:2,e:'أقوى القلقلة عند الوقف على حرف مشدد من حروف القلقلة'},
+  {q:'أيهما فيه قلقلة صغرى؟',ar:'',o:['قَالَ','يَبْطِشُ','الحَق (وقف)','وَقَبَ (وقف)'],c:1,e:'(يَبطِش) فيها الباء ساكنة وسط الكلمة - قلقلة صغرى'},
+  {q:'هل الحرف المتحرك فيه قلقلة؟',ar:'قَالَ',o:['نعم','لا، القلقلة للساكن فقط','أحياناً','عند الوقف'],c:1,e:'القلقلة خاصة بحروفها الخمسة عند سكونها فقط'},
+  {q:'ما نوع القلقلة في (الحَقّ) عند الوقف؟',ar:'ٱلْحَقّ',o:['صغرى','كبرى','كبرى جداً','لا قلقلة'],c:2,e:'كبرى جداً لأن القاف مشددة ووقفنا عليها'},
+  {q:'كم حرفاً للقلقلة؟',ar:'',o:['٣','٤','٥','٦'],c:2,e:'حروف القلقلة خمسة حروف: ق ط ب ج د'}
+],
+ghunna:[
+  {q:'ما تعريف الغنة؟',ar:'',o:['صوت من الفم','صوت من الخيشوم (الأنف)','صوت من الحلق','صوت من الشفتين'],c:1,e:'الغنة صوت يخرج من الخيشوم (الأنف) لا عمل للسان فيه'},
+  {q:'ما مقدار الغنة الكاملة؟',ar:'',o:['حركة','حركتان','ثلاث','أربع'],c:1,e:'الغنة الكاملة مقدارها حركتان'},
+  {q:'أين تكون الغنة في أعلى درجاتها؟',ar:'',o:['النون المتحركة','الميم الساكنة','النون والميم المشددتان','الإخفاء'],c:2,e:'النون والميم المشددتان المرتبة الأولى - أعلى درجات الغنة'},
+  {q:'هل للسان دور في الغنة؟',ar:'',o:['نعم دور أساسي','نعم دور ثانوي','لا عمل للسان','أحياناً'],c:2,e:'لا عمل للسان في الغنة إطلاقاً، تخرج من الخيشوم فقط'},
+  {q:'ما حروف الغنة؟',ar:'',o:['النون فقط','الميم فقط','النون والميم','النون والميم والواو'],c:2,e:'حروف الغنة هما النون والميم فقط'},
+  {q:'مقدار الغنة في الإدغام بغنة؟',ar:'مِنْ يَقُولُ',o:['حركة','حركتان','ثلاث','أربع'],c:1,e:'الغنة في الإدغام بغنة حركتان'},
+  {q:'الغنة الأضعف درجةً؟',ar:'',o:['النون المشددة','الميم الساكنة','النون والميم المتحركتان','الإخفاء'],c:2,e:'النون والميم المتحركتان أضعف درجات الغنة'},
+  {q:'في أي حالة لا تكون غنة واضحة للنون؟',ar:'',o:['الإدغام بغنة','الإخفاء','الإظهار الحلقي','الإقلاب'],c:2,e:'في الإظهار الحلقي تُقرأ النون بدون غنة واضحة'}
+],
+lam:[
+  {q:'ما حكم اللام في (الْكِتَاب)؟',ar:'ٱلْكِتَابَ',o:['شمسية','قمرية','مدغمة','لا حكم'],c:1,e:'الكاف من حروف اللام القمرية - تُظهر اللام'},
+  {q:'ما حكم اللام في (الشَّمس)؟',ar:'ٱلشَّمسُ',o:['شمسية','قمرية','قلقلة','إخفاء'],c:0,e:'الشين من حروف اللام الشمسية - تُدغم اللام في الشين'},
+  {q:'كم حرفاً للام القمرية؟',ar:'',o:['١٤','١٥','٦','٢٨'],c:0,e:'اللام القمرية أربعة عشر حرفاً (ابغ حجك وخف عقيمه)'},
+  {q:'لماذا سميت قمرية؟',ar:'',o:['صوتها كالقمر','أول مثال عليها القمر','لأنها قوية','القمر يمد'],c:1,e:'سميت قمرية لأن أول مثال يُضرب لها (الْقَمَرُ)'},
+  {q:'ما علامة اللام الشمسية في المصحف؟',ar:'',o:['سكون على اللام','شدة على الحرف التالي','لا علامة','مدة'],c:1,e:'علامة اللام الشمسية الشدة على الحرف الذي بعدها'},
+  {q:'ما حكم اللام في (الرَّحمَن)؟',ar:'ٱلرَّحمَٰن',o:['قمرية','شمسية','إظهار','إقلاب'],c:1,e:'الراء من حروف اللام الشمسية - تُدغم اللام في الراء'},
+  {q:'ما حكم اللام في (الْحَمد)؟',ar:'ٱلْحَمدُ',o:['شمسية','قمرية','مدغمة','لا تعريف'],c:1,e:'الحاء من حروف الإظهار الحلقي وهي قمرية - تُظهر اللام'},
+  {q:'كيف تنطق (الشمس) في التجويد؟',ar:'',o:['اَلْشَمس مع إظهار اللام','اَشَّمس بإدغام اللام','اَلشمس','اَلشَّمس'],c:1,e:'اللام تُدغم في الشين فيصير النطق اَشَّمسُ بشدة على الشين'}
+],
+tafkhim:[
+  {q:'ما حروف الاستعلاء؟',ar:'',o:['ق ط ب ج د','خ ص ض غ ط ق ظ','ن م ل ر','ء هـ ع غ'],c:1,e:'حروف الاستعلاء سبعة: خ ص ض غ ط ق ظ (خُصَّ ضَغطٍ قِظ)'},
+  {q:'متى تُفخَّم الراء؟',ar:'',o:['دائماً','عند الكسر','عند الفتح أو الضم','عند السكون فقط'],c:2,e:'الراء تُفخم إذا كانت مفتوحة أو مضمومة'},
+  {q:'لفظ الجلالة يُرقق إذا جاء؟',ar:'',o:['بعد مستأنف','بعد مضموم','بعد مفتوح','بعد مكسور'],c:3,e:'لفظ الجلالة يُرقق إذا جاء بعد حرف مكسور - بِسمِ الله'},
+  {q:'ما حكم الراء في (رَبُّكَ)؟',ar:'رَبُّكَ',o:['مرققة','مفخمة','يجوز الوجهان','لا حكم'],c:1,e:'الراء المفتوحة مفخمة دائماً'},
+  {q:'ما أقوى حروف الاستعلاء تفخيماً؟',ar:'',o:['الخاء','الصاد','الطاء والقاف والضاد','الظاء'],c:2,e:'أقوى حروف الاستعلاء: الطاء والقاف والضاد'},
+  {q:'ما معنى التفخيم؟',ar:'',o:['ترقيق الصوت','سِمَن يمتلئ به الفم','سرعة النطق','مد الصوت'],c:1,e:'التفخيم سِمَن يدخل على الحرف حتى يمتلئ الفم بصداه'},
+  {q:'لفظ الجلالة في (قَالَ اللهُ)؟',ar:'قَالَ ٱللَّهُ',o:['مرقق','مفخم','يجوز الوجهان','لا حكم'],c:1,e:'يُفخم لأنه جاء بعد حرف مفتوح (اللام)'},
+  {q:'ما حكم الراء في (رِزقاً)؟',ar:'رِزقاً',o:['مرققة','مفخمة','يجوز الوجهان','لا حكم'],c:0,e:'الراء المكسورة ترقق دائماً'}
+],
+waqf:[
+  {q:'ما معنى الوقف التام؟',ar:'',o:['وقف ضروري','تم الكلام لفظاً ومعنى','وقف في آخر الآية','وقف عند النقطة'],c:1,e:'الوقف التام ما تم الكلام عنده وانقطع ما بعده لفظاً ومعنى'},
+  {q:'ما الذي يشير إليه رمز (م)؟',ar:'',o:['مد لازم','وقف لازم','ميم الإقلاب','معانقة الوقف'],c:1,e:'رمز (م) في المصحف يعني الوقف اللازم لا يجوز الوصل'},
+  {q:'ما معنى رمز (لا) في المصحف؟',ar:'',o:['لام شمسية','وقف ممنوع يجب الوصل','وقف لازم','وقف جائز'],c:1,e:'رمز (لا) يعني عدم جواز الوقف، يجب الوصل'},
+  {q:'ما الوقف القبيح؟',ar:'',o:['الوقف آخر الآية','الذي يوهم معنى فاسداً','الوقف بعد (لا)','الوقف الطويل'],c:1,e:'الوقف القبيح ما أوهم معنى فاسداً أو لم يتم فيه الكلام'},
+  {q:'ما الذي يشير إليه رمز (ج)؟',ar:'',o:['جيم الإدغام','وقف جائز يجوز الوجهان','وقف لازم','مد جائز'],c:1,e:'رمز (ج) يعني الوقف الجائز - يجوز فيه الوقف أو الوصل'},
+  {q:'ما معنى الوقف الكافي؟',ar:'',o:['واجب لا يترك','تم الكلام لفظاً ويتعلق بما بعده معنى','لم يتم الكلام','كلاهما جائز'],c:1,e:'الوقف الكافي ما تم لفظاً وارتبط ما بعده معنى لا لفظاً'},
+  {q:'ما الذي يشير إليه (صلى)؟',ar:'',o:['الوقف أولى','الوصل أولى','وقف لازم','وقف ممنوع'],c:1,e:'رمز (صلى) يعني الوصل أولى من الوقف'}
+],
+mixed:[]
+};
+function buildMixed(){let all=[];Object.keys(QDB).forEach(k=>{if(k!=='mixed')all.push(...QDB[k])});QDB.mixed=all.sort(()=>Math.random()-0.5).slice(0,20)}
+buildMixed();
+
+// ══════════════════════════════════════
+//  NAV
+// ══════════════════════════════════════
+function go(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('on'));
+  document.getElementById('p-'+page).classList.add('on');
+  const nb=document.getElementById('n-'+page);if(nb)nb.classList.add('on');
+  window.scrollTo(0,0);
+  if(page==='quran')renderGrid();
+  if(page==='quiz'){document.getElementById('q-sel').style.display='grid';document.getElementById('q-wrap').style.display='none'}
+}
+function goRule(rule,inPage){
+  if(!inPage)go('tj');
+  document.querySelectorAll('.rc2').forEach(r=>r.classList.remove('on'));
+  document.querySelectorAll('.rtab').forEach(t=>t.classList.remove('on'));
+  const el=document.getElementById('r-'+rule);if(el)el.classList.add('on');
+  const MAP={noon:'① النون الساكنة',meem:'② الميم الساكنة',madd:'③ المدود',qalqala:'④ القلقلة',ghunna:'⑤ الغنة',lam:'⑥ لام التعريف',tafkhim:'⑦ التفخيم والترقيق',waqf:'⑧ الوقف والابتداء'};
+  document.querySelectorAll('.rtab').forEach(t=>{if(t.textContent.trim()===MAP[rule])t.classList.add('on')});
+  window.scrollTo(0,80);
+}
+
+// ══════════════════════════════════════
+//  SURAH GRID
+// ══════════════════════════════════════
+function renderGrid(){
+  const g=document.getElementById('sq-grid');
+  g.innerHTML=SURAHS.map(s=>`<div class="sqi${TJ_SET.has(s.n)?' has-tj':''}" onclick="showSurah(${s.n})"><div class="sqnum">${s.n}</div><div><div class="sqname">${s.nm}</div><div class="sqmeta">${s.t} · ${s.a} آية${TJ_SET.has(s.n)?' ✨':''}</div></div></div>`).join('');
+}
+
+// ══════════════════════════════════════
+//  SURAH PAGED VIEW
+// ══════════════════════════════════════
+const VPP=3;
+let svNum=0,svPage=0;
+
+function showSurah(num){
+  svNum=num;svPage=0;go('surah');
+  const s=SURAHS.find(x=>x.n===num);
+  const con=document.getElementById('sv-content');
+  if(!A[num]){
+    const avail=Object.keys(A).map(k=>SURAHS.find(x=>x.n===+k)).filter(Boolean).sort((a,b)=>a.n-b.n);
+    con.innerHTML='<div class="no-ann-page"><div class="no-ann-icon">📖</div><h3>سورة '+s.nm+'</h3>'
+      +'<p>'+s.t+' · '+s.a+' آية</p><p>سيتم إضافة هذه السورة قريباً. السور المتاحة:</p>'
+      +'<div class="tj-list">'+avail.map(x=>'<span class="tj-pill" onclick="showSurah('+x.n+')">'+x.nm+'</span>').join('')+'</div></div>';
+    return;
+  }
+  renderPage();
+}
+
+// ── مشغّل الصوت ──────────────────────────────────────────────────
+function surahAudioHtml(num,nm){
+  return '<div class="surah-audio-bar">'
+    +'<div class="sab-left"><div class="sab-label">🎙 تلاوة الشيخ مشاري العفاسي</div>'
+    +'<div class="sab-name">سورة '+nm+'</div></div>'
+    +'<audio class="sab-audio" controls preload="none" '
+    +'onplay="document.querySelectorAll(\'audio\').forEach(function(a){if(a!==this)a.pause();}.bind(this))">'
+    +'<source src="https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/'+num+'.mp3" type="audio/mpeg">'
+    +'</audio></div>';
+}
+
+// ── عرض التجويد الملوّن (الوضع الوحيد) ─────────────────────────
+// ══ PER-SURAH CUSTOM IMAGE STORAGE ══
+const CUSTOM_IMGS = {};
+
+function handleUpload(e, surahNum) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(ev) {
+    CUSTOM_IMGS[surahNum] = ev.target.result;
+    // Update the displayed image immediately
+    const imgEl = document.getElementById('surah-display-img-' + surahNum);
+    if (imgEl) imgEl.src = ev.target.result;
+    // Show clear button
+    const clrBtn = document.getElementById('upload-clear-' + surahNum);
+    if (clrBtn) clrBtn.classList.add('show');
+    // Update hint text
+    const hint = document.getElementById('upload-hint-' + surahNum);
+    if (hint) hint.textContent = '✓ تم رفع صورة مخصصة';
+  };
+  reader.readAsDataURL(file);
+}
+
+function clearCustomImg(surahNum) {
+  delete CUSTOM_IMGS[surahNum];
+  // Restore original image
+  const origImg = document.getElementById('mimg-' + surahNum);
+  const imgEl = document.getElementById('surah-display-img-' + surahNum);
+  if (imgEl && origImg) imgEl.src = origImg.src;
+  const clrBtn = document.getElementById('upload-clear-' + surahNum);
+  if (clrBtn) clrBtn.classList.remove('show');
+  const hint = document.getElementById('upload-hint-' + surahNum);
+  if (hint) hint.textContent = 'ارفعي صورة لتحديث عرض السورة';
+}
+
+// ══════════════════════════════════════════════════════════════════
+//  📁 تحميل صور السور من المجلد تلقائياً
+// ══════════════════════════════════════════════════════════════════
+//  ذاكرة مؤقتة لتفادي إعادة الفحص لكل سورة
+const IMG_CACHE = {};
+
+// فحص وجود صورة عن طريق تحميلها
+function imageExists(url){
+  return new Promise(resolve=>{
+    const img = new Image();
+    img.onload  = () => resolve(true);
+    img.onerror = () => resolve(false);
+    img.src = url;
+  });
+}
+
+// توليد كل صيغ التسمية الممكنة لصورة سورة معينة
+//   n     = رقم السورة (1..114)
+//   part  = رقم الجزء (null للصورة الواحدة، 1/2/3 لأجزاء)
+function buildCandidatePaths(n, part){
+  const ext = IMG_EXT;
+  const nPad = String(n).padStart(3, '0');   // مثال: 002
+  const nStr = String(n);                    // مثال: 2
+  const paths = [];
+  if(part === null){
+    // صورة واحدة للسورة
+    paths.push(`${IMG_FOLDER}/${nStr}.${ext}`);       // 2.jpg
+    paths.push(`${IMG_FOLDER}/${nPad}.${ext}`);       // 002.jpg
+  } else {
+    // جزء من عدة أجزاء
+    paths.push(`${IMG_FOLDER}/${nStr}-${part}.${ext}`);      // 2-1.jpg
+    paths.push(`${IMG_FOLDER}/${nPad}-${part}.${ext}`);      // 002-1.jpg
+    paths.push(`${IMG_FOLDER}/${nStr} (${part}).${ext}`);    // 2 (1).jpg
+    paths.push(`${IMG_FOLDER}/${nPad} (${part}).${ext}`);    // 002 (1).jpg
+    paths.push(`${IMG_FOLDER}/${nStr}_${part}.${ext}`);      // 2_1.jpg
+    paths.push(`${IMG_FOLDER}/${nPad}_${part}.${ext}`);      // 002_1.jpg
+  }
+  return paths;
+}
+
+// إيجاد أول رابط صورة موجود من قائمة مرشحين
+async function findFirstExisting(paths){
+  for(const p of paths){
+    if(await imageExists(p)) return p;
+  }
+  return null;
+}
+
+// تحميل كل صور السورة (1 أو 2 أو 3 صور)
+async function loadSurahImages(num){
+  if(IMG_CACHE[num]) return IMG_CACHE[num];
+  const found = [];
+
+  // أولاً: نبحث عن أجزاء متعددة (1، 2، 3)
+  for(let part = 1; part <= 3; part++){
+    const url = await findFirstExisting(buildCandidatePaths(num, part));
+    if(url){
+      found.push(url);
+    } else {
+      break; // إذا لم يوجد جزء N فلن يوجد ما بعده
+    }
+  }
+
+  // إن لم توجد أجزاء، نبحث عن صورة واحدة كاملة للسورة
+  if(found.length === 0){
+    const single = await findFirstExisting(buildCandidatePaths(num, null));
+    if(single) found.push(single);
+  }
+
+  IMG_CACHE[num] = found;
+  return found;
+}
+
+// عدّاد لتفادي التعارض عند تغيير السورة قبل انتهاء التحميل
+let _pageLoadId = 0;
+
+async function renderPage(){
+  const myId = ++_pageLoadId;
+  const ann=A[svNum];
+  const s=SURAHS.find(x=>x.n===svNum);
+  const currentNum = svNum;
+
+  // نعرض الهيكل أولاً مع رسالة تحميل، ثم نحمّل الصور لاحقاً
+  document.getElementById('sv-content').innerHTML=
+    `<div class="book-header">
+       <div class="bh-name">سورة ${ann.nm}</div>
+       <div style="color:rgba(255,255,255,.7);font-size:13px">${s.t} · ${s.a} آية</div>
+       ${currentNum!==1?'<div class="bh-bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>':''}
+    </div>`
+    +surahAudioHtml(currentNum,ann.nm)
+    +`<div class="mushaf-card-simple" id="msc-${currentNum}">
+        <div style="text-align:center;padding:40px 20px;color:#666;font-size:14px">
+          <div style="font-size:32px;margin-bottom:10px">📖</div>
+          جارٍ تحميل صور السورة...
+        </div>
+      </div>`
+    +`<div style="text-align:center;padding:14px 0">
+       <button class="bp" onclick="startQuiz('mixed')">✏️ اختبر نفسك</button>
+     </div>`;
+
+  // تحميل الصور من المجلد
+  const urls = await loadSurahImages(currentNum);
+
+  // إذا انتقل المستخدم لسورة أخرى قبل انتهاء التحميل نتوقف
+  if(myId !== _pageLoadId) return;
+
+  const container = document.getElementById('msc-'+currentNum);
+  if(!container) return;
+
+  if(urls.length > 0){
+    container.innerHTML = urls.map((u,i)=>
+      `<img src="${u}" alt="سورة ${ann.nm}${urls.length>1?' - الجزء '+(i+1):''}" loading="lazy"/>`
+    ).join('');
+  } else {
+    container.innerHTML =
+      `<div style="text-align:center;padding:40px 20px;color:#8a6f28;font-size:14px;line-height:2">
+         <div style="font-size:36px;margin-bottom:12px">📁</div>
+         <b>لم يتم العثور على صور لسورة ${ann.nm}</b><br>
+         <small style="color:#666">
+           تأكدي من وجود مجلد <b style="color:#0a3d1f">"${IMG_FOLDER}"</b> بجانب البرنامج<br>
+           وأن الصور مسماة بصيغة: <code>${currentNum}.${IMG_EXT}</code>
+           أو <code>${currentNum}-1.${IMG_EXT}</code> ، <code>${currentNum}-2.${IMG_EXT}</code> ...
+         </small>
+       </div>`;
+  }
+}
+function changePage(dir){void(dir);}
+
+// ══════════════════════════════════════
+//  QUIZ ENGINE
+// ══════════════════════════════════════
+let CQ=[],QI=0,QS=0;
+const AR2=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+const toAr2=n=>String(n).split('').map(d=>AR2[+d]||d).join('');
+
+function startQuiz(type){
+  go('quiz');
+  setTimeout(()=>{
+    CQ=[...QDB[type]].sort(()=>Math.random()-0.5);
+    QI=0;QS=0;
+    document.getElementById('q-sel').style.display='none';
+    document.getElementById('q-wrap').style.display='block';
+    document.getElementById('q-res').style.display='none';
+    document.getElementById('q-card').style.display='block';
+    document.getElementById('q-next').style.display='none';
+    renderQ();
+  },50);
+}
+
+function renderQ(){
+  const q=CQ[QI],tot=CQ.length;
+  document.getElementById('q-pfill').style.width=Math.round((QI/tot)*100)+'%';
+  document.getElementById('q-num').textContent=`السؤال ${toAr2(QI+1)} من ${toAr2(tot)}`;
+  document.getElementById('q-sc').textContent=`النقاط: ${toAr2(QS)}`;
+  document.getElementById('q-next').style.display='none';
+  const L=['أ','ب','ج','د'];
+  const ops=q.o.map((o,i)=>`<button class="opt" id="op${i}" onclick="pick(${i},${q.c},'${q.e.replace(/'/g,"&#39;")}')"><span class="oi">${L[i]}</span>${o}</button>`).join('');
+  document.getElementById('q-card').innerHTML=`<div class="qtxt">${q.q}</div>${q.ar?`<div class="qarab">${q.ar}</div>`:''}<div class="opts">${ops}</div><div class="expbox" id="exp"></div>`;
+}
+
+function pick(ch,cor,exp){
+  document.querySelectorAll('.opt').forEach(b=>b.disabled=true);
+  document.getElementById('op'+ch).classList.add(ch===cor?'cor':'wrg');
+  if(ch!==cor)document.getElementById('op'+cor).classList.add('cor');
+  if(ch===cor)QS++;
+  const eb=document.getElementById('exp');eb.innerHTML='💡 '+exp;eb.style.display='block';
+  document.getElementById('q-next').style.display='inline-flex';
+}
+
+function nextQ(){QI++;if(QI>=CQ.length)showRes();else renderQ();}
+
+function showRes(){
+  document.getElementById('q-card').style.display='none';
+  document.getElementById('q-next').style.display='none';
+  document.getElementById('q-pfill').style.width='100%';
+  const res=document.getElementById('q-res');res.style.display='block';
+  const tot=CQ.length,pct=Math.round((QS/tot)*100);
+  document.getElementById('r-scr').textContent=toAr2(QS);
+  document.getElementById('r-tot').textContent=`من ${toAr2(tot)} سؤال`;
+  document.getElementById('r-pct').textContent=`النسبة: ${toAr2(pct)}%`;
+  let st='📖',msg='';
+  if(pct===100){st='🌟🌟🌟';msg='ممتاز! أحسنتِ جميع الإجابات 🎉';}
+  else if(pct>=80){st='⭐⭐⭐';msg='جيد جداً! أداء رائع وفقكِ الله';}
+  else if(pct>=60){st='⭐⭐';msg='جيد! استمري في المراجعة والتدريب';}
+  else if(pct>=40){st='⭐';msg='تحتاج إلى مزيد من المراجعة والاستذكار';}
+  else{st='📖';msg='راجعي الأحكام ثم أعيدي الاختبار';}
+  document.getElementById('r-stars').textContent=st;
+  document.getElementById('r-msg').textContent=msg;
+}
+
+function retryQ(){
+  QI=0;QS=0;
+  CQ=[...CQ].sort(()=>Math.random()-0.5);
+  document.getElementById('q-res').style.display='none';
+  document.getElementById('q-card').style.display='block';
+  document.getElementById('q-next').style.display='none';
+  renderQ();
+}
+
+// INIT
+renderGrid();
+</script>
+<div id="mushaf-imgs" style="display:none"></div>
+</body>
+</html>
